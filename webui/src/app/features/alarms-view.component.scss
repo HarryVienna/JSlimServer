@@ -1,0 +1,125 @@
+// the styles of this component only; the tokens and shared patterns are global (src/styles)
+
+/* Alarms; the settings of all alarms are a strip of the server's fields (app-schema-form compact) */
+.alarm-general {
+  padding: 0.9rem 1.2rem;
+  margin-bottom: 1rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.alarms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1rem;
+
+  /* all alarms of the player are off: the single ones do not ring either */
+  &.all-off { opacity: 0.6; }
+}
+
+.alarm-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 1.2rem;
+
+  &.disabled {
+    opacity: 0.55;
+  }
+
+  .alarm-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.6rem;
+  }
+
+  .alarm-time {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 2rem;
+    font-weight: 700;
+
+    input[type="time"] {
+      background: transparent;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      color: inherit;
+      font-size: 1.5rem;
+      font-weight: 700;
+      padding: 0.2rem 0.5rem;
+    }
+
+    .uhr { font-size: 0.9rem; color: var(--text-secondary); font-weight: 500; }
+  }
+
+  /* on, off and delete */
+  .alarm-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .alarm-sound,
+  .alarm-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.35rem;
+
+    select {
+      flex: 1;
+      min-width: 0;
+      padding: 0.4rem 0.6rem;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-base);
+      color: var(--text-primary);
+      font-size: 0.82rem;
+    }
+  }
+
+  .alarm-sound {
+    .sound-name {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+  }
+
+  .alarm-row {
+    input[type="range"] { flex: 1; min-width: 0; accent-color: var(--accent); }
+    input[type="checkbox"] { accent-color: var(--accent); }
+    .row-value { min-width: 2.6rem; text-align: right; font-variant-numeric: tabular-nums; }
+
+    &.check { cursor: pointer; margin-bottom: 0.85rem; }
+  }
+
+  .alarm-days {
+    display: flex;
+    gap: 0.35rem;
+  }
+
+  .day-chip {
+    padding: 0.25rem 0.5rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.74rem;
+    line-height: inherit;
+    background: var(--bg-base);
+    color: var(--text-muted);
+    cursor: pointer;
+
+    &.active {
+      background: var(--accent);
+      color: #090d16;
+      font-weight: 700;
+    }
+  }
+}

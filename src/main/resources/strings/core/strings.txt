@@ -1,0 +1,8606 @@
+# Main Logitech Media Server strings file
+
+#
+# This tab-delimited file contains all the text strings used in Logitech Media Server
+# The format should be self explanatory. To submit a new language, or a better
+# translation of an existing string, please email your changes to
+# <translate (at) slimdevices (dot) com>
+# diff files are the preferred format, but any improvements are most welcome
+#
+# Also, when submitting changes, please use the latest version in CVS
+#
+# NOTE: Please keep the languages in alphabetical order by two-letter identifier.
+#
+# The two letter codes are defined by ISO 639-1
+# http://en.wikipedia.org/wiki/List_of_ISO_639_codes
+
+LANGUAGE_CHOICES
+# SLT: please do not translate "English", but put your language in here (eg. "Deutsch", "Français" etc.)
+	CS	Česky
+	DA	Dansk
+	DE	Deutsch
+	EN	English
+	EN_GB	English (British) *
+	ES	Español
+	FI	Suomi
+	FR	Français
+	HE	עברית *
+	IT	Italiano
+	JA	日本語 *
+	NL	Nederlands
+	NO	Norsk
+	PL	Polski
+	PT	Português *
+	RU	Русский
+	SV	Svenska
+	ZH_CN	简体中文 *
+
+VERSION
+	CS	Verze 8.3.0 / r%s
+	DA	Version 8.3.0 / r%s
+	DE	Version 8.3.0 / r%s
+	EN	Version 8.3.0 / r%s
+	ES	Versión 8.3.0 / r%s
+	FI	Versio 8.3.0 / r%s
+	FR	Version 8.3.0 / r%s
+	IT	Versione 8.3.0/r%s
+	NL	Versie 8.3.0 / r%s
+	NO	Versjon 8.3.0 / r%s
+	PL	Wersja 8.3.0 / r%s
+	RU	Версия 8.3.0 / r%s
+	SV	Version 8.3.0 / r%s
+
+DEFAULT_MAP
+	CS	Standardní
+	DA	Standard
+	DE	Standard
+	EN	Standard
+	ES	Estándar
+	FI	Standardi
+	FR	Standard
+	HE	רגיל
+	IT	Standard
+	JA	スタンダード
+	NL	Standaard
+	NO	Standard
+	PL	Standardowe
+	PT	Padrão
+	RU	Стандартный
+	SV	Standard
+	ZH_CN	标准
+
+SERVER_VERSION
+	CS	Verze Logitech Media Serveru
+	DA	Logitech Media Server version
+	DE	Logitech Media Server-Version
+	EN	Logitech Media Server Version
+	ES	Versión de Logitech Media Server
+	FR	Version du Logitech Media Server
+	HE	גרסת Logitech Media Server‏
+	IT	Versione Logitech Media Server
+	JA	スリムサーバー・バージョン
+	NL	Logitech Media Server versie
+	NO	Logitech Media Server-versjon
+	PL	Wersja Logitech Media Server
+	PT	Versão do Logitech Media Server
+	SV	Logitech Media Server-version
+	ZH_CN	Logitech Media Server版本
+
+PERL_VERSION
+	CS	Verze Perl
+	DA	Perl-version
+	DE	Perl-Version
+	EN	Perl Version
+	ES	Versión de Perl
+	FI	Perl-versio
+	FR	Version de Perl
+	HE	גרסת Perl‏
+	IT	Versione Perl
+	NL	Perl versie
+	NO	Perl-versjon
+	PL	Wersja Perl
+	PT	Versão do Perl
+	RU	Версия Perl
+	SV	Perl-version
+	ZH_CN	Perl版本
+
+DATABASE_VERSION
+	CS	Verze databáze
+	DA	Databaseversion
+	DE	Datenbankversion
+	EN	Database Version
+	ES	Versión de base de datos
+	FI	Tietokantaversio
+	FR	Version de la base de données
+	IT	Versione database
+	NL	Database versie
+	NO	Databaseversjon
+	PL	Wersja bazy danych
+	RU	Версия базы данных
+	SV	Databasversion
+
+SQUEEZEBOX_HOME
+	CS	Squeezebox - Doma
+	DA	Squeezebox Hovedmenu
+	DE	Squeezebox-Hauptmenü
+	EN	Squeezebox Home
+	ES	Inicio de Squeezebox
+	FI	Squeezebox - koti
+	FR	Menu Squeezebox
+	HE	Squeezebox - ראשי
+	IT	Pagina iniziale Squeezebox
+	JA	Squeezebox ホーム
+	NL	Squeezebox Hoofdmenu
+	NO	Squeezebox hovedmeny
+	PL	Squeezebox — strona główna
+	PT	Início Squeezebox
+	RU	Главное меню Squeezebox
+	SV	Squeezebox Hem
+	ZH_CN	Squeezebox主页
+
+TRANSPORTER_HOME
+	CS	Transporter - Doma
+	DA	Transporter Hovedmenu
+	DE	Transporter-Hauptmenü
+	EN	Transporter Home
+	ES	Inicio de Transporter
+	FI	Transporter - koti
+	FR	Menu Transporter
+	HE	Transporter - ראשי
+	IT	Pagina iniziale Transporter
+	JA	Transporter �ーム
+	NL	Transporter Hoofdmenu
+	NO	Transporter hovedmeny
+	PL	Transporter - strona główna
+	PT	Início Transporter
+	RU	Главное меню Transporter
+	SV	Transporter Hem
+
+SOFTSQUEEZE_HOME
+	CS	SoftSqueeze - Doma
+	DA	SoftSqueeze Hovedmenu
+	DE	SoftSqueeze-Hauptmenü
+	EN	SoftSqueeze Home
+	ES	Inicio de SoftSqueeze
+	FI	SoftSqueeze - koti
+	FR	Menu SoftSqueeze
+	HE	SoftSqueeze - ראשי
+	IT	Pagina iniziale SoftSqueeze
+	JA	SoftSqueeze ホーム
+	NL	SoftSqueeze Hoofdmenu
+	NO	SoftSqueeze hovedmeny
+	PL	SoftSqueeze - strona główna
+	PT	Início SoftSqueeze
+	RU	Главное меню SoftSqueeze
+	SV	SoftSqueeze huvudmeny
+	ZH_CN	SoftSqueeze主页
+
+HOMEMENU
+	CS	Doma
+	DA	Hovedmenu
+	DE	Hauptmenü
+	EN	Home
+	ES	Inicio
+	FI	Koti
+	FR	Accueil
+	HE	ראשי
+	IT	Pagina iniziale
+	JA	ホーム
+	NL	Hoofdmenu
+	NO	Hovedmeny
+	PL	Strona główna
+	PT	Início
+	RU	Главное меню
+	SV	Hem
+	ZH_CN	主页
+
+MUSIC
+	CS	Hudba
+	DA	Musik
+	DE	Musik
+	EN	Music
+	ES	Música
+	FI	Musiikki
+	FR	Musique
+	IT	Musica
+	NL	Muziek
+	NO	Musikk
+	PL	Muzyka
+	PT	Música
+	RU	Музыка
+	SV	Musik
+
+VIDEO
+	CS	Video
+	DA	Video
+	DE	Video
+	EN	Video
+	ES	Vídeo
+	FI	Video
+	FR	Vidéo
+	IT	Video
+	NL	Video
+	NO	Video
+	PL	Wideo
+	RU	Видео
+	SV	Video
+
+PICTURE
+	CS	Obrázek
+	DA	Billede
+	DE	Bild
+	EN	Picture
+	ES	Imagen
+	FI	Kuva
+	FR	Photo
+	IT	Immagine
+	NL	Foto
+	NO	Bilde
+	PL	Obraz
+	RU	Фото
+	SV	Bild
+
+SETTINGS
+	CS	Nastavení
+	DA	Indstillinger
+	DE	Einstellungen
+	EN	Settings
+	ES	Configuración
+	FI	Asetukset
+	FR	Paramètres
+	HE	הגדרות
+	IT	Impostazioni
+	JA	セッティング
+	NL	Instellingen
+	NO	Innstillinger
+	PL	Ustawienia
+	PT	Configurações
+	RU	Настройки
+	SV	Inställningar
+	ZH_CN	设置
+
+EMPTY
+	CS	Prázdné
+	DA	Tom
+	DE	Leer
+	EN	Empty
+	ES	Vacío
+	FI	Tyhjä
+	FR	Vide
+	HE	ריק
+	IT	Vuoto
+	JA	空
+	NL	Leeg
+	NO	Tomt
+	PL	Puste
+	PT	Vazio
+	RU	Пусто
+	SV	Tom
+	ZH_CN	空
+
+NOTHING
+	CS	Žádná
+	DA	Intet
+	DE	Nichts
+	EN	Nothing
+	ES	Nada
+	FI	Ei mitään
+	FR	Rien
+	HE	ללא
+	IT	Niente
+	JA	なし
+	NL	Niets
+	NO	Ingenting
+	PL	Brak
+	PT	Nada
+	RU	Ничего
+	SV	Ingenting
+	ZH_CN	无
+
+SCREENSAVERS
+	CS	Spořiče obrazovky
+	DA	Pauseskærme
+	DE	Bildschirmschoner
+	EN	Screensavers
+	ES	Protectores de pantalla
+	FI	Näytönsäästäjät
+	FR	Ecrans de veille
+	HE	שומרי מסך
+	IT	Screen saver
+	JA	スクリーンセーバー
+	NL	Screensaver
+	NO	Skjermsparere
+	PL	Wygaszacze ekranu
+	RU	Экранные заставки
+	SV	Skärmsläckare
+	ZH_CN	屏幕保护程序
+
+RADIO
+	CS	Rádio
+	DA	Radio
+	DE	Radio
+	EN	Radio
+	ES	Radio
+	FI	Radio
+	FR	Radio
+	IT	Radio
+	NL	Radio
+	NO	Radio
+	PL	Radio
+	RU	Радиостанция
+	SV	Radio
+
+MY_MUSIC
+	CS	Moje hudba
+	DA	Musik
+	DE	Eigene Musik
+	EN	My Music
+	ES	Mi música
+	FI	Omat musiikkitiedostot
+	FR	Ma musique
+	IT	Musica
+	NL	Mijn Muziek
+	NO	Min musikk
+	PL	Moja muzyka
+	RU	Моя музыка
+	SV	Min musik
+
+PLAYLIST
+	CS	Seznam skladeb
+	DA	Afspilningsliste
+	DE	Wiedergabeliste
+	EN	Playlist
+	ES	Lista de reproducción
+	FI	Soittoluettelo
+	FR	Liste de lecture
+	HE	רשימת השמעה
+	IT	Playlist
+	JA	プレイ リスト
+	NL	Afspeellijst
+	NO	Spilleliste
+	PL	Lista odtwarzania
+	PT	Playlist
+	RU	Плей-лист
+	SV	Spellista
+	ZH_CN	播放表
+
+PLAYLIST_SHORT
+#SLT: please keep this _very_ short. The German "Wiedergabeliste" is by far too long. This should be shorter than the English Playlist, as it's being used togethe with "Repeat" on one line of the small Controller display.
+	CS	Seznam
+	DA	liste
+	DE	Liste
+	EN	Playlist
+	ES	Lista
+	FI	Soittoluet.
+	FR	Liste
+	IT	Playlist
+	NL	Playlist
+	NO	Liste
+	PL	Lista
+	PT	Playlist
+	RU	Плей-лист
+	SV	Lista
+
+CURRENT_PLAYLIST
+	CS	Aktuální seznam skladeb
+	DA	Aktiv afspilningsliste
+	DE	Aktuelle Wiedergabeliste
+	EN	The current playlist
+	ES	Lista de reproducción actual
+	FI	Nykyinen soittoluettelo.
+	FR	Liste de lecture en cours
+	HE	רשימת ההשמעה הנוכחית
+	IT	Playlist in uso
+	JA	現在のプレイリスト
+	NL	De huidige afspeellijst
+	NO	Aktiv spilleliste
+	PL	Aktualna lista odtwarzania
+	PT	Playlist Actual
+	RU	Текущий плей-лист
+	SV	Aktuell spellista
+	ZH_CN	当前播放表
+
+PLAYLISTS
+	CS	Seznamy skladeb
+	DA	Afspilningslister
+	DE	Wiedergabelisten
+	EN	Playlists
+	ES	Listas de reproducción
+	FI	Soittoluettelot
+	FR	Listes de lecture
+	HE	רשימות השמעה
+	IT	Playlist
+	NL	Afspeellijsten
+	NO	Spillelister
+	PL	Listy odtwarzania
+	RU	Плей-листы
+	SV	Spellistor
+	ZH_CN	播放表
+
+NOW_PLAYING
+	CS	Právě hraje
+	DA	Nu spiller
+	DE	Aktueller Titel
+	EN	Now Playing
+	ES	Reproduciendo
+	FI	Nyt soi
+	FR	Lecture en cours
+	HE	מושמע כעת
+	IT	Riproduzione in corso
+	JA	再生中
+	NL	Speelt Nu
+	NO	Spilles nå
+	PL	Teraz odtwarzane
+	PT	A tocar...
+	RU	Воспроизводится
+	SV	Nu spelas
+	ZH_CN	播放中
+
+EVERYTHING
+	CS	Vše
+	DA	Alt
+	DE	Alles
+	EN	Everything
+	ES	Todo
+	FI	Kaikki
+	FR	Tout
+	HE	הכל
+	IT	Tutto
+	JA	すべて
+	NL	Alles
+	NO	Alt
+	PL	Wszystko
+	PT	Tudo
+	RU	Все
+	SV	Allt
+	ZH_CN	全部
+
+PLAYING
+	CS	Právě hraje
+	DA	Nu spiller
+	DE	Aktueller Titel
+	EN	Now Playing
+	ES	Reproduciendo
+	FI	Nyt soi
+	FR	Lecture en cours
+	HE	מושמע כעת
+	IT	Riproduzione in corso
+	JA	再生中
+	NL	Speelt Nu
+	NO	Spilles nå
+	PL	Teraz odtwarzane
+	PT	A tocar
+	RU	Воспроизводится
+	SV	Nu spelas
+	ZH_CN	播放中
+
+OUT_OF
+	CS	z
+	DA	af
+	DE	von
+	EN	of
+	ES	de
+	FI	/
+	FR	de
+	HE	מתוך
+	IT	di
+	JA	の
+	NL	van
+	NO	av
+	PL	z
+	PT	de
+	RU	из
+	SV	av
+	ZH_CN	的
+
+PAUSED
+	CS	Pozastaveno
+	DA	Pause
+	DE	Pause
+	EN	Paused
+	ES	En pausa
+	FI	Tauotettu
+	FR	En pause
+	HE	מושהה
+	IT	In pausa
+	JA	一時停止
+	NL	Gepauzeerd
+	NO	Pause
+	PL	Wstrzymane
+	PT	Pausado
+	RU	Пауза
+	SV	Pausad
+	ZH_CN	已暂停
+
+SQUEEZEBOX_SERVER
+	CS	Logitech Media Server
+	DA	Logitech Media Server
+	DE	Logitech Media Server
+	EN	Logitech Media Server
+	ES	Logitech Media Server
+	FI	Logitech Media Server
+	FR	Logitech Media Server
+	HE	Logitech Media Server
+	IT	Logitech Media Server
+	NL	Logitech Media Server
+	NO	Logitech Media Server
+	PL	Logitech Media Server
+	RU	Logitech Media Server
+	SV	Logitech Media Server
+	ZH_CN	Logitech Media Server
+
+REMOVING_FROM_PLAYLIST
+	CS	Odstraňování ze seznamu skladeb:
+	DA	Fjerner fra afspilningslisten:
+	DE	Titel wird aus Wiedergabeliste entfernt:
+	EN	Removing from playlist:
+	ES	Quitando de la lista de reproducción:
+	FI	Poistetaan soittoluettelosta:
+	FR	Supprime de la liste de lecture :
+	HE	הסרה מרשימת ההשמעה:
+	IT	Rimozione dalla playlist:
+	JA	プレイ リストから削除する:
+	NL	Uit afspeellijst verwijderen:
+	NO	Fjerner fra spilleliste:
+	PL	Usuwanie z listy odtwarzania:
+	PT	Remover da playlist
+	RU	Удаление из плей-листа:
+	SV	Tar bort från spellistan:
+	ZH_CN	正在从播放表中删除：
+
+ZAPPING_FROM_PLAYLIST
+	CS	Přesun do seznamu přepínaných skladeb:
+	DA	Flytter til afspilningslisten med numre der er sprunget over:
+	DE	In die Liste 'Gezappte Titel' verschieben:
+	EN	Moving to Zapped Songs playlist:
+	ES	Moviendo a la lista de reproducción de canciones descartadas:
+	FI	Siirretään Zapped Songs -soittoluetteloon:
+	FR	Déplace dans la liste de lecture des morceaux ignorés :
+	HE	העברה לרשימת ההשמעה 'דילוג':
+	IT	Passaggio alla playlist dei brani scelti con zapping:
+	JA	プレイ リストから消去:
+	NL	Verplaatsen naar gezapte nummers afspeellijst:
+	NO	Flytter til spillelisten «Zappede sanger»:
+	PL	Przenoszenie do schowka:
+	PT	Mover para a playlist rápida de músicas
+	RU	В плей-лист "Стертые песни":
+	SV	Flyttar till spellistan med ignorerade låtar.
+	ZH_CN	迁往废弃播放表中：
+
+ZAPPED_SONGS
+	CS	Přepnuté skladby
+	DA	Numre der er sprunget over
+	DE	Gezappte Titel
+	EN	Zapped Songs
+	ES	Canciones descartadas
+	FI	Lempatut kappaleet
+	FR	Morceaux ignorés
+	HE	דילוג
+	IT	Brani scelti con zapping
+	JA	消去された曲
+	NL	Gezapte nummers
+	NO	Zappede sanger
+	PL	Schowek
+	PT	Playlist Rápida de Músicas
+	RU	Стертые песни
+	SV	Ignorerade låtar
+	ZH_CN	已废弃的歌曲
+
+ADDING_TO_PLAYLIST
+	CS	Přidávání na konec seznamu skladeb:
+	DA	Føjer til slutningen af afspilningslisten:
+	DE	Am Ende der Wiedergabeliste hinzufügen:
+	EN	Adding to end of playlist:
+	ES	Agregando al final de la lista de reproducción:
+	FI	Lisätään soittoluettelon loppuun:
+	FR	Ajout à la fin de la liste de lecture :
+	HE	הוספה לסוף רשימת ההשמעה:
+	IT	Aggiunta a playlist:
+	JA	プレイ リストに追加:
+	NL	Aan einde afspeellijst toevoegen:
+	NO	Legger til sist i spilleliste:
+	PL	Dodawanie na końcu listy odtwarzania:
+	PT	Adicionar ao fim da playlist
+	RU	Добавление в конец плей-листа:
+	SV	Läggs till sist i spellistan:
+	ZH_CN	列入播放表中：
+
+INSERT_TO_PLAYLIST
+	CS	Přidávání na přehrání jako další:
+	DA	Føjer til afspil næste gang:
+	DE	Einfügen und als nächstes spielen:
+	EN	Adding to play next:
+	ES	Agregando para reproducir a continuación:
+	FI	Lisätään seuraavaksi soitettavaksi:
+	FR	Ajoute après le morceau en cours :
+	HE	הוספה להשמעה לאחר פריט זה:
+	IT	Aggiunta brano successivo:
+	JA	プレイ リストの次の曲に追加:
+	NL	Toevoegen om als volgende af te spelen:
+	NO	Legger til som neste låt:
+	PL	Dodawanie do odtworzenia jako następny:
+	PT	Adicionar e tocar a seguir
+	RU	Добавление для воспроизведения:
+	SV	Lägger till som nästa låt:
+	ZH_CN	列入并紧接在下一首播放
+
+STOPPING
+	CS	Zastavování
+	DA	Stopper
+	DE	Anhalten
+	EN	Stopping
+	ES	Deteniendo
+	FI	Pysäytetään
+	FR	Arrêt
+	HE	עוצר
+	IT	Arresto
+	JA	停止
+	NL	Bezig met stoppen
+	NO	Stopper
+	PL	Zatrzymywanie
+	PT	Parado
+	RU	Остановка
+	SV	Stoppar
+	ZH_CN	停止中
+
+PLAYING_RANDOMLY_FROM
+	CS	Přehrávání v náhodném pořadí z:
+	DA	Afspiller vilkårligt fra:
+	DE	Zufällige Wiedergabe von:
+	EN	Playing shuffled from:
+	ES	Reproducción aleatoria de:
+	FI	Soitetaan sekoitettuna kohteesta:
+	FR	Lecture aléatoire à partir de :
+	HE	השמעה בסדר אקראי מתוך:
+	IT	Riproduzione in ordine casuale da:
+	JA	シャッフル:
+	NL	Willekeurig afspelen vanaf:
+	NO	Spiller i vilkårlig rekkefølge fra:
+	PL	Odtwarzanie losowe z:
+	PT	A tocar aleatoriamente de
+	RU	Перемешать начиная с:
+	SV	Spelar blandat från:
+	ZH_CN	随机抽样播放中：
+
+CLEARING_PLAYLIST
+	CS	Čištění seznamu skladeb...
+	DA	Rydder afspilningsliste...
+	DE	Wiedergabeliste wird geleert ...
+	EN	Clearing Playlist...
+	ES	Borrando lista de reproducción...
+	FI	Tyhjennetään soittoluetteloa...
+	FR	Vidage de la liste de lecture...
+	HE	מנקה את רשימת ההשמעה...
+	IT	Svuotamento playlist in corso...
+	JA	プレイ リストを消去しています...
+	NL	Afspeellijst wordt gewist...
+	NO	Tømmer spillelisten...
+	PL	Czyszczenie listy odtwarzania...
+	PT	A limpar a playlist...
+	RU	Очистка плей-листа...
+	SV	Rensar spellistan...
+	ZH_CN	正在清除播放表...
+
+PLAYLIST_EMPTY
+	CS	Seznam skladeb je prázdný
+	DA	Afspilningslisten er tom
+	DE	Wiedergabeliste ist leer
+	EN	Playlist Empty
+	ES	Lista de reproducción vacía
+	FI	Soittoluettelo on tyhjä
+	FR	Liste de lecture vide
+	HE	רשימת ההשמעה ריקה
+	IT	Playlist vuota
+	JA	プレイ リストがありません
+	NL	Afspeellijst is leeg
+	NO	Spillelisten er tom
+	PL	Lista odtwarzania jest pusta
+	PT	Playlist Vazia
+	RU	Плей-лист пуст
+	SV	Spellistan är tom
+	ZH_CN	播放表为空
+
+NOW_PLAYING_FROM
+	CS	Právě hraje z:
+	DA	Spiller nu fra:
+	DE	Aktuelle Wiedergabe von:
+	EN	Now playing from:
+	ES	Reproduciendo de:
+	FI	Soitetaan kohteesta:
+	FR	Lecture de :
+	HE	מושמע כעת מתוך:
+	IT	Riproduzione da:
+	JA	現在再生中:
+	NL	Speelt Nu van:
+	NO	Spiller av fra:
+	PL	Teraz odtwarzane z:
+	PT	A tocar de
+	RU	Воспроизводится с:
+	SV	Nu spelas från:
+	ZH_CN	播放中：
+
+NOW_PLAYING_FROM_DBL
+	CS	Přehrávání
+	DA	Afspiller
+	DE	Wiedergabe läuft
+	EN	Playing
+	ES	Reproduciendo
+	FI	Toistaa
+	FR	Lecture
+	HE	השמעה
+	IT	In riproduzione
+	NL	Bezig met afspelen
+	NO	Spiller av
+	PL	Odtwarzanie
+	RU	Воспроизведение
+	SV	Spelar
+	ZH_CN	播放中
+
+REPEAT_OFF
+	CS	Opakování vypnuto
+	DA	Gentag ikke
+	DE	Wiederholung aus
+	EN	Repeat off
+	ES	No repetir
+	FI	Toisto ei käytössä
+	FR	Répétition désactivée
+	HE	ללא השמעה חוזרת
+	IT	Ripetizione disattiva
+	JA	リピート オフ
+	NL	Herhalen uit
+	NO	Repetisjon av
+	PL	Powtarzanie wyłączone
+	PT	Sem repetição
+	RU	Откл. повтор
+	SV	Repetition avaktiverat
+	ZH_CN	关闭重复模式
+
+CHOICE_OFF
+	CS	Vypnuto
+	DA	Fra
+	DE	Aus
+	EN	Off
+	ES	Apagado
+	FI	Ei käytössä
+	FR	Désactivé
+	IT	Disattivato
+	NL	Uit
+	NO	Av
+	PL	Wył.
+	RU	Выкл
+	SV	Av
+
+REPEAT_ONE
+	CS	Opakovat aktuální skladbu
+	DA	Gentag dette nummer
+	DE	Aktuellen Titel wiederholen
+	EN	Repeat current song
+	ES	Repetir canción actual
+	FI	Toista soitettu kappale
+	FR	Répète le morceau en cours
+	HE	השמעה חוזרת של השיר הנוכחי
+	IT	Ripeti il brano corrente
+	JA	1曲リピート
+	NL	Huidig nummer herhalen
+	NO	Gjenta sang
+	PL	Powtórz bieżący utwór
+	PT	A repetir a música actual
+	RU	Повторить текущую песню
+	SV	Repetera aktuell låt
+	ZH_CN	重复一曲模式
+
+REPEAT_ONE_ABBR
+	CS	Opakovat skladbu
+	DA	Gentag nummer
+	DE	Titel wiederholen
+	EN	Repeat Song
+	ES	Repetir canción
+	FI	Soita kappale uudelleen
+	FR	Répéter le morceau
+	IT	Ripeti brano
+	NL	Nummer herhalen
+	NO	Gjenta sang
+	PL	Powtórz utwór
+	RU	Повторить песню
+	SV	Upprepa låt
+
+REPEAT_ALL
+	CS	Opakovat seznam skladeb
+	DA	Gentag afspilningsliste
+	DE	Wiedergabeliste wiederholen
+	EN	Repeat playlist
+	ES	Repetir lista de reproducción
+	FI	Toista soittoluettelo
+	FR	Répète la liste de lecture
+	HE	השמעה חוזרת של רשימת ההשמעה
+	IT	Ripeti playlist
+	JA	すべてリピート
+	NL	Afspeellijst herhalen
+	NO	Gjenta spilleliste
+	PL	Powtórz listę odtwarzania
+	PT	A repetir a playlist toda
+	RU	Повтор плей-листа
+	SV	Upprepa spellista
+	ZH_CN	重复播放表
+
+CANCEL_SLEEP
+	CS	Usínání zrušeno.
+	DA	Slumrefunktion annulleret.
+	DE	Schlafmodus abgebrochen
+	EN	Sleep cancelled.
+	ES	Suspensión cancelada.
+	FI	Uniajastin peruutettiin
+	FR	Mise en veille annulée
+	HE	הגדרת שינה מבוטלת.
+	IT	Sospensione annullata
+	JA	スリープ キャンセル
+	NL	Sluimermodus uit.
+	NO	Hvilemodus avbrutt
+	PL	Uśpienie anulowane
+	PT	Inactividade cancelada
+	RU	Спящий режим отменен.
+	SV	Viloläge avbrutet.
+	ZH_CN	倒数关机功能已消除
+
+SLEEP_CANCEL
+	CS	Zrušit usínání
+	DA	Annuller slumrefunktion
+	DE	Schlafmodus abbrechen
+	EN	Cancel sleep
+	ES	Cancelar suspensión
+	FI	Peruuta lepotila
+	FR	Annuler la mise en veille
+	IT	Annulla sospensione
+	NL	Sluimermodus annuleren
+	NO	Avbryt hvilemodus
+	PL	Anuluj uśpienie
+	RU	Отменить спящий режим
+	SV	Avbryt viloläge
+
+SLEEPING_IN_X_MINUTES
+	CS	Usínání za %s minut
+	DA	Slumrer om %s minutter
+	DE	Schlafmodus in %s Minuten
+	EN	Sleeping in %s minutes
+	ES	Suspensión dentro de %s minutos
+	FI	Uniajastin %s minuuttia
+	FR	%s minutes avant la mise en veille
+	IT	Sospendi fra %s minuti
+	NL	Sluimermodus over %s minuten
+	NO	Hvilemodus om %s minutter
+	PL	Uśpienie za %s min
+	RU	Спящий режим через %s мин.
+	SV	Växlar till viloläge om %s minuter.
+
+X_MINUTES
+	CS	%s minut
+	DA	%s minutter
+	DE	%s Minuten
+	EN	%s minutes
+	ES	%s minutos
+	FI	%s minuuttia
+	FR	%s minutes
+	IT	%s minuti
+	NL	%s minuten
+	NO	%s minutter
+	PL	%s min
+	RU	%s мин
+	SV	%s minuter
+
+SLEEPING_IN
+	CS	Usínání
+	DA	Slumrefunktion aktiveres om
+	DE	Schlafmodus in
+	EN	Sleeping in
+	ES	Suspensión en
+	FI	Nukun myöhään
+	FR	Mise en veille dans
+	HE	מצב שינה ב
+	IT	Sospendi fra
+	JA	スリープ
+	NL	Sluimermodus in
+	NO	Hvilemodus om
+	PL	Uśpienie za
+	PT	Inactivo dentro de
+	RU	Спящий режим после
+	SV	Viloläge aktiveras om
+	ZH_CN	关机倒数进行中
+
+SLEEP_AT_END_OF_SONG
+	CS	Usnout na konci skladby
+	DA	Slumrefunktion når nummeret er slut
+	DE	Schlafmodus bei Titelende
+	EN	Sleep at end of song
+	ES	Suspender al final de canción
+	FI	Nuku kappaleen lopussa
+	FR	Veille à la fin du morceau
+	IT	Sospendi al termine del brano
+	NL	Sluimermodus aan einde van nummer
+	NO	Hvilemodus etter avsluttet sang
+	PL	Włącz uśpienie po zakończeniu utworu
+	RU	Спящий режим в конце песни
+	SV	Viloläge när låten har tagit slut
+
+SLEEPING_AT_END_OF_SONG
+	CS	Usnout na konci skladby
+	DA	Slumrefunktion når nummeret er slut
+	DE	Schlafmodus bei Titelende
+	EN	Sleeping at end of song
+	ES	Suspensión al final de canción
+	FI	Unessa kappaleen lopussa
+	FR	Veille à la fin du morceau
+	IT	Sospensione al termine del brano
+	NL	Sluimermodus aan einde van nummer
+	NO	Går i hvilemodus etter avsluttet sang
+	PL	Usypianie po zakończeniu utworu
+	RU	Спящий режим в конце песни
+	SV	Viloläge när låten har tagit slut
+
+NOTHING_CURRENTLY_PLAYING
+	CS	Nyní se nic nepřehrává
+	DA	Der afspilles ikke noget i øjeblikket
+	DE	Keine Wiedergabe
+	EN	Nothing currently playing
+	ES	No se está reproduciendo nada
+	FI	Tällä hetkellä ei soi mikään
+	FR	Aucun morceau en cours de lecture
+	IT	Nessun elemento in corso di riproduzione
+	NL	Momenteel wordt niets afgespeeld
+	NO	Ingenting spilles for øyeblikket
+	PL	Brak aktualnie odtwarzanych elementów
+	RU	Сейчас воспроизведение остановлено
+	SV	Just nu spelas inget upp
+
+SLEEP
+	CS	Usínání
+	DA	Slumre
+	DE	Schlafmodus
+	EN	Sleep
+	ES	Suspender
+	FI	Lepotila
+	FR	Veille
+	HE	מצב שינה
+	IT	Sospendi
+	NL	Sluimermodus
+	NO	Hvilemodus
+	PL	Uśpienie
+	RU	Спящий режим
+	SV	Viloläge
+	ZH_CN	睡眠状态
+
+POWER
+#SLT: This is "power" as in the "Power on/off" button
+	CS	Napájení
+	DA	Tænd/sluk
+	DE	Ein/Aus
+	EN	Power
+	ES	Encendido
+	FI	Virta
+	FR	Mise sous tension
+	HE	מתח
+	IT	Accensione
+	JA	パワー
+	NL	Aan/Uit
+	NO	Av/på
+	PL	Zasilanie
+	RU	Питание
+	SV	Av/på
+	ZH_CN	电源开关
+
+ALARM
+	CS	Budík
+	DA	Vækkeur
+	DE	Wecker
+	EN	Alarm Clock
+	ES	Reloj despertador
+	FI	Herätyskello
+	FR	Réveil
+	HE	שעון מעורר
+	IT	Sveglia
+	JA	アラーム
+	NL	Wekker
+	NO	Vekkerklokke
+	PL	Budzik
+	PT	Alarme
+	RU	Будильник
+	SV	Alarmfunktion
+	ZH_CN	闹钟
+
+ALARM_ALARM
+	CS	Budík
+	DA	Vækkeur
+	DE	Wecker
+	EN	Alarm
+	ES	Alarma
+	FI	Herätys
+	FR	Réveil
+	IT	Sveglia
+	NL	Wekker
+	NO	Alarm
+	PL	Budzik
+	RU	Будильник
+	SV	Alarm
+
+ALARM_ON
+	CS	Zapnuto
+	DA	Til
+	DE	Ein
+	EN	On
+	ES	Activada
+	FI	Päällä
+	FR	Activé
+	HE	מופעל (עבור ימינה לכיבוי)
+	IT	Attivato
+	JA	アラーム オン
+	NL	Aan
+	NO	På
+	PL	Wł.
+	PT	Ligad
+	RU	Вкл
+	SV	På
+	ZH_CN	启用
+
+ALARM_OFF
+	CS	Vypnuto
+	DA	Fra
+	DE	Aus
+	EN	Off
+	ES	Desactivada
+	FI	Pois päältä
+	FR	Éteint
+	HE	כבוי (עבור ימינה להפעלה)
+	IT	Disattivato
+	JA	アラーム オフ）
+	NL	Uit
+	NO	Av
+	PL	Wył.
+	PT	Desligado
+	RU	Выкл
+	SV	Av
+	ZH_CN	撤销
+
+ALARM_SELECT_PLAYLIST
+	CS	Zvuk budíku
+	DA	Vækkelyd
+	DE	Weckton
+	EN	Alarm Sound
+	ES	Sonido de alarma
+	FI	Herätyksen ääni
+	FR	Son du réveil
+	IT	Suono sveglia
+	NL	Weksignaal
+	NO	Vekkerklokkelyd
+	PL	Dźwięk alarmu
+	RU	Сигнал будильника
+	SV	Larmsignal
+
+ALARM_USE_CURRENT_PLAYLIST
+	CS	Použít aktuální seznam skladeb
+	DA	Brug nuværende afspilningsliste
+	DE	Aktuelle Wiedergabeliste verwenden
+	EN	Use Current Playlist
+	ES	Usar lista de reproducción actual
+	FI	Käytä nykyistä soittoluetteloa
+	FR	Utiliser la liste de lecture en cours
+	IT	Utilizza playlist corrente
+	NL	Huidige afspeellijst gebruiken
+	NO	Bruk gjeldende spilleliste
+	PL	Użyj aktualnej listy odtwarzania
+	RU	Использовать текущий плей-лист
+	SV	Använd aktuell spellista
+
+ALARM_VOLUME
+	CS	Hlasitost budíku
+	DA	Lydstyrke for vækkeur
+	DE	Weckerlautstärke
+	EN	Alarm Volume
+	ES	Volumen de alarma
+	FI	Herätyskellon äänenvoimakkuus
+	FR	Volume du réveil
+	IT	Volume sveglia
+	NL	Volume weksignaal
+	NO	Vekkerklokkevolum
+	PL	Głośność alarmu
+	RU	Громкость будильника
+	SV	Alarmvolym
+
+ALARM_NEXT_ALARM
+	CS	Další budík:
+	DA	Næste vækkeur:
+	DE	Nächster Wecker:
+	EN	Next Alarm:
+	ES	Alarma siguiente:
+	FI	Seuraava herätys:
+	FR	Prochain réveil :
+	IT	Sveglia successiva:
+	NL	Volgende wekker:
+	NO	Neste vekking:
+	PL	Następny alarm:
+	RU	Следующий будильник:
+	SV	Nästa alarm:
+
+ALARM_ADD
+	CS	Přidat budík
+	DA	Tilføj vækkeur
+	DE	Wecker hinzufügen
+	EN	Add Alarm
+	ES	Agregar alarma
+	FI	Lisää herätys
+	FR	Ajouter un réveil
+	IT	Aggiungi sveglia
+	NL	Wekker toevoegen
+	NO	Legg til vekking
+	PL	Dodaj alarm
+	RU	Добавить будильник
+	SV	Lägg till alarm
+
+ALARM_DELETE
+	CS	Odstranit budík
+	DA	Slet vækkeur
+	DE	Wecker entfernen
+	EN	Remove Alarm
+	ES	Quitar alarma
+	FI	Poista herätys
+	FR	Supprimer le réveil
+	IT	Rimuovi sveglia
+	NL	Wekker verwijderen
+	NO	Fjern vekking
+	PL	Usuń alarm
+	RU	Удалить будильник
+	SV	Ta bort alarm
+
+ALARM_ALARM_ENABLED
+	CS	Povoleno
+	DA	Aktiveret
+	DE	Aktiviert
+	EN	Enabled
+	ES	Activada
+	FI	Käytössä
+	FR	Activé
+	IT	Abilitato
+	NL	Ingeschakeld
+	NO	Aktivert
+	PL	Włączony
+	RU	Включено
+	SV	Aktiverat
+
+ALARM_ALARM_REPEAT
+	CS	Opakovaný budík
+	DA	Gentag vækning
+	DE	Wecker wiederholen
+	EN	Repeat Alarm
+	ES	Repetir alarma
+	FI	Toista herätys
+	FR	Répéter le réveil
+	IT	Ripeti sveglia
+	NL	Wekker herhalen
+	NO	Gjenta vekking
+	PL	Powtórz alarm
+	RU	Повторить будильник
+	SV	Upprepa alarm
+
+ALARM_ALARM_ONETIME
+	CS	Jednorázový budík
+	DA	Engangsvækning
+	DE	Einmaliger Alarm
+	EN	One Time Alarm
+	ES	Alarma única
+	FI	Kertahälytys
+	FR	Alarme ponctuelle
+	IT	Sveglia non ripetuta
+	NL	Eénmalige wekker
+	NO	Engangsvekking
+	PL	Alarm jednorazowy
+	RU	Одноразовый будильник
+	SV	Engångsalarm
+
+ALARM_ALL_ALARMS
+	CS	Všechny budíky
+	DA	Alle vækkeure
+	DE	Alle Wecker
+	EN	All Alarms
+	ES	Todas las alarmas
+	FI	Kaikki herätykset
+	FR	Tous les réveils
+	IT	Tutte le sveglie
+	NL	Alle wekkers
+	NO	Alle vekkinger
+	PL	Wszystkie alarmy
+	RU	Все будильники
+	SV	Alla alarm
+
+ALARM_FADE
+	CS	Zesilování budíku
+	DA	Skru langsomt op for vækkeur
+	DE	Weckerwiedergabe einblenden
+	EN	Fade Alarms In
+	ES	Alarmas con fundido de entrada
+	FI	Herätyksen alkuhäivytys
+	FR	Volume progressif
+	HE	התחזקות הדרגתית של ההתראות
+	IT	Sveglia graduale
+	NL	Weksignaal infaden
+	NO	Skru vekkerklokken på gradvis
+	PL	Stopniowo zwiększaj głośność
+	RU	Усиление сигналов будильников
+	SV	Tona in alarm
+	ZH_CN	闹钟缓慢切入
+
+ALARM_SET_TIME
+	CS	Nastavte čas
+	DA	Indstil uret
+	DE	Zeit einrichten
+	EN	Set Time
+	ES	Configurar hora
+	FI	Aseta aika
+	FR	Régler l'heure
+	IT	Imposta l'ora
+	NL	Tijd instellen
+	NO	Still klokken
+	PL	Ustaw godzinę
+	RU	Установка времени
+	SV	Ställ klockan
+
+ALARM_SET_DAYS
+	CS	Vyberte dny
+	DA	Vælg dage
+	DE	Tage wählen
+	EN	Choose Days
+	ES	Elegir días
+	FI	Valitse päivät
+	FR	Choisissez les jours
+	IT	Scegli giorni
+	NL	Dagen kiezen
+	NO	Velg dager
+	PL	Wybierz dni
+	RU	Выбрать дни
+	SV	Välj dagar
+
+ALARM_SAVING
+	CS	Ukládání budíku...
+	DA	Gemmer vækkeur...
+	DE	Wecker wird gespeichert...
+	EN	Saving Alarm...
+	ES	Guardando alarma...
+	FI	Herätys tallennetaan...
+	FR	Enregistrement du réveil...
+	IT	Salvataggio sveglia...
+	NL	Wekker wordt opgeslagen...
+	NO	Lagrer alarm...
+	PL	Zapisywanie alarmu...
+	RU	Сохранение будильника...
+	SV	Sparar alarm...
+
+ALARM_DELETING
+	CS	Odstraňování budíku...
+	DA	Sletter vækkeur...
+	DE	Wecker wird entfernt...
+	EN	Removing Alarm...
+	ES	Quitando alarma...
+	FI	Herätys poistetaan...
+	FR	Suppression du réveil...
+	IT	Rimozione sveglia...
+	NL	Wekker wordt verwijderd...
+	NO	Fjerner vekking...
+	PL	Usuwanie alarmu...
+	RU	Удаление будильника...
+	SV	Tar bort alarm...
+
+ALARM_NOW_PLAYING
+	CS	Budík "Právě hraje"
+	DA	Vækkeuret spiller nu
+	DE	Aktuelle Wecker-Wiedergabe
+	EN	Alarm Clock Now Playing
+	ES	Reloj despertador reproduciendo
+	FI	Herätyskellon toistama musiikki
+	FR	Le réveil est en marche
+	HE	שעון מעורר - מושמע כעת
+	IT	Sveglia in funzione
+	JA	アラーム再生中
+	NL	Weksignaal speelt nu
+	NO	Vekkerklokken spiller nå
+	PL	Budzik - teraz odtwarzane
+	PT	A Tocar o Alarme
+	RU	Звонящий будильник
+	SV	Alarmfunktionen Nu spelas
+	ZH_CN	闹钟播放中
+
+ALARM_SNOOZE
+	CS	Opakovaný budík...
+	DA	Slumrer...
+	DE	Weckwiederholung aktiv...
+	EN	Snoozing Alarm...
+	ES	Repitiendo alarma...
+	FI	Torkkuherätys...
+	FR	Activation de la répétition du réveil...
+	IT	Snooze sveglia in corso...
+	NL	Weksignaal wordt gesnoozed...
+	NO	Slumrer vekkerklokken ...
+	PL	Drzemka...
+	RU	В режим повтора сигнала...
+	SV	Aktiverar snoozefunktion...
+
+ALARM_SNOOZE_ENDED
+	CS	Opakovaný budík ukončen
+	DA	Slumrefunktionen er slut
+	DE	Weckwiederholung beendet
+	EN	Snooze Ended
+	ES	Repetición terminada
+	FI	Torkkutila päättyi
+	FR	Répétition arrêtée
+	IT	Snooze interrotto
+	NL	Snooze beëindigd
+	NO	Slumring over
+	PL	Drzemka zakończona
+	RU	Выход из режима повторения сигнала
+	SV	Snoozefunktion avslutad
+
+ALARM_STOPPED
+	CS	Budík zastaven
+	DA	Vækkeuret er stoppet
+	DE	Wecker angehalten
+	EN	Alarm Stopped
+	ES	Alarma detenida
+	FI	Herätyskello pysäytetty
+	FR	Réveil arrêté
+	IT	Sveglia interrotta
+	NL	Wekker gestopt
+	NO	Alarm stanset
+	PL	Alarm zatrzymany
+	RU	Будильники остановлены
+	SV	Alarm stoppat
+
+ALARM_EVERY_DAY
+	CS	Každý den
+	DA	Dagligt
+	DE	Täglich
+	EN	Every Day
+	ES	Todos los días
+	FI	Joka päivä
+	FR	Tous les jours
+	HE	מדי יום
+	IT	Ogni giorno
+	NL	Elke dag
+	NO	Hver dag
+	PL	Codziennie
+	RU	Ежедневно
+	SV	Varje dag
+	ZH_CN	每一天
+
+ALARM_DAY0
+	CS	Neděle
+	DA	Søndag
+	DE	Sonntag
+	EN	Sunday
+	ES	Domingo
+	FI	sunnuntai
+	FR	Dimanche
+	HE	יום ראשון
+	IT	Domenica
+	NL	Zondag
+	NO	søndag
+	PL	Niedziela
+	RU	Воскресенье
+	SV	Söndag
+	ZH_CN	星期日
+
+ALARM_DAY1
+	CS	Pondělí
+	DA	Mandag
+	DE	Montag
+	EN	Monday
+	ES	Lunes
+	FI	maanantai
+	FR	Lundi
+	HE	יום שני
+	IT	Lunedì
+	NL	Maandag
+	NO	Mandag
+	PL	Poniedziałek
+	RU	Понедельник
+	SV	Måndag
+	ZH_CN	星期一
+
+ALARM_DAY2
+	CS	Úterý
+	DA	Tirsdag
+	DE	Dienstag
+	EN	Tuesday
+	ES	Martes
+	FI	tiistai
+	FR	Mardi
+	HE	יום שלישי
+	IT	Martedì
+	NL	Dinsdag
+	NO	Tirsdag
+	PL	Wtorek
+	RU	Вторник
+	SV	Tisdag
+	ZH_CN	星期二
+
+ALARM_DAY3
+	CS	Středa
+	DA	Onsdag
+	DE	Mittwoch
+	EN	Wednesday
+	ES	Miércoles
+	FI	Keskiviikko
+	FR	Mercredi
+	HE	יום רביעי
+	IT	Mercoledì
+	NL	Woensdag
+	NO	Onsdag
+	PL	Środa
+	RU	Среда
+	SV	Onsdag
+	ZH_CN	星期三
+
+ALARM_DAY4
+	CS	Čtvrtek
+	DA	Torsdag
+	DE	Donnerstag
+	EN	Thursday
+	ES	Jueves
+	FI	torstai
+	FR	Jeudi
+	HE	יום חמישי
+	IT	Giovedì
+	NL	Donderdag
+	NO	torsdag
+	PL	Czwartek
+	RU	Четверг
+	SV	Torsdag
+	ZH_CN	星期四
+
+ALARM_DAY5
+	CS	Pátek
+	DA	Fredag
+	DE	Freitag
+	EN	Friday
+	ES	Viernes
+	FI	perjantai
+	FR	Vendredi
+	HE	יום שישי
+	IT	Venerdì
+	NL	Vrijdag
+	NO	Fredag
+	PL	Piątek
+	RU	Пятница
+	SV	Fredag
+	ZH_CN	星期五
+
+ALARM_DAY6
+	CS	Sobota
+	DA	Lørdag
+	DE	Samstag
+	EN	Saturday
+	ES	Sábado
+	FI	lauantai
+	FR	Samedi
+	HE	יום שבת
+	IT	Sabato
+	NL	Zaterdag
+	NO	Lørdag
+	PL	Sobota
+	RU	Суббота
+	SV	Lördag
+	ZH_CN	星期六
+
+ALARM_SHORT_DAY_0
+	CS	Ne
+	DA	Søn
+	DE	So
+	EN	Su
+	ES	Do
+	FI	su
+	FR	Di
+	IT	Do
+	NL	zo
+	NO	søn
+	PL	Ni
+	RU	Вс
+	SV	Sö
+
+ALARM_SHORT_DAY_1
+	CS	Po
+	DA	Man
+	DE	Mo
+	EN	Mo
+	ES	Lu
+	FI	ma
+	FR	Lu
+	IT	Lu
+	NL	ma
+	NO	man
+	PL	Po
+	RU	Пн
+	SV	Må
+
+ALARM_SHORT_DAY_2
+	CS	Út
+	DA	Tir
+	DE	Di
+	EN	Tu
+	ES	Ma
+	FI	ti
+	FR	Ma
+	IT	Ma
+	NL	di
+	NO	tirs
+	PL	Wt
+	RU	Вт
+	SV	Ti
+
+ALARM_SHORT_DAY_3
+	CS	St
+	DA	Ons
+	DE	Mi
+	EN	We
+	ES	Mi
+	FI	ke
+	FR	Me
+	IT	Me
+	NL	wo
+	NO	ons
+	PL	Śr
+	RU	Ср
+	SV	On
+
+ALARM_SHORT_DAY_4
+	CS	Čt
+	DA	Tor
+	DE	Do
+	EN	Th
+	ES	Ju
+	FI	to
+	FR	Je
+	IT	Gi
+	NL	do
+	NO	tors
+	PL	Czw
+	RU	Чт
+	SV	To
+
+ALARM_SHORT_DAY_5
+	CS	Pá
+	DA	Fre
+	DE	Fr
+	EN	Fr
+	ES	Vi
+	FI	pe
+	FR	Ve
+	IT	Ve
+	NL	vr
+	NO	fre
+	PL	Pi
+	RU	Пт
+	SV	Fr
+
+ALARM_SHORT_DAY_6
+	CS	So
+	DA	Lør
+	DE	Sa
+	EN	Sa
+	ES	Sá
+	FI	la
+	FR	Sa
+	IT	Sa
+	NL	za
+	NO	lør
+	PL	So
+	RU	Сб
+	SV	Lö
+
+SLIMP3
+	CS	SLIMP3
+	DA	SLIMP3
+	DE	SLIMP3
+	EN	SLIMP3
+	ES	SLIMP3
+	FI	SLIMP3
+	FR	SLIMP3
+	HE	SLIMP3
+	IT	SLIMP3
+	NL	SLIMP3
+	NO	SLIMP3
+	PL	SLIMP3
+	RU	SLIMP3
+	SV	SLIMP3
+
+SQUEEZEBOX
+	CS	Squeezebox
+	DA	Squeezebox
+	DE	Squeezebox
+	EN	Squeezebox
+	ES	Squeezebox
+	FI	Squeezebox
+	FR	Squeezebox
+	HE	Squeezebox
+	IT	Squeezebox
+	NL	Squeezebox
+	NO	Squeezebox
+	PL	Squeezebox
+	RU	Squeezebox
+	SV	Squeezebox
+
+SQUEEZEBOX2
+	CS	Squeezebox2/v3
+	DA	Squeezebox2/v3
+	DE	Squeezebox2/v3
+	EN	Squeezebox2/v3
+	ES	Squeezebox2/v3
+	FI	Squeezebox2/v3
+	FR	Squeezebox2/v3
+	HE	Squeezebox2/v3
+	IT	Squeezebox2/v3
+	NL	Squeezebox2/v3
+	NO	Squeezebox2/v3
+	PL	Squeezebox2/v3
+	RU	Squeezebox2/v3
+	SV	Squeezebox 2/v3
+
+TRANSPORTER
+	CS	Transporter
+	DA	Transporter
+	DE	Transporter
+	EN	Transporter
+	ES	Transporter
+	FI	Transporter
+	FR	Transporter
+	HE	Transporter
+	IT	Transporter
+	NL	Transporter
+	NO	Transporter
+	PL	Transporter
+	RU	Transporter
+	SV	Transporter
+
+SOFTSQUEEZE
+	CS	SoftSqueeze
+	DA	SoftSqueeze
+	DE	SoftSqueeze
+	EN	SoftSqueeze
+	ES	SoftSqueeze
+	FI	SoftSqueeze
+	FR	SoftSqueeze
+	HE	SoftSqueeze
+	IT	SoftSqueeze
+	NL	SoftSqueeze
+	NO	SoftSqueeze
+	PL	SoftSqueeze
+	RU	SoftSqueeze
+	SV	SoftSqueeze
+
+WELCOME_TO_SLIMP3
+	CS	Vítejte v SLIMP3
+	DA	Velkommen til SLIMP3
+	DE	Willkommen bei SLIMP3!
+	EN	Welcome to SLIMP3
+	ES	Bienvenido a SLIMP3
+	FI	Tervetuloa SLIMP3:n pariin
+	FR	Bienvenue sur le SLIMP3
+	HE	ברוך הבא ל-SLIMP3
+	IT	Benvenuti in SLIMP3
+	JA	SLIMP3へようこそ
+	NL	Welkom bij SLIMP3
+	NO	Velkommen til SLIMP3
+	PL	SLIMP3 — Zapraszamy
+	PT	Bem-vindo ao SLIMP3
+	RU	Добро пожаловать в SLIMP3!
+	SV	Välkommen till SLIMP3!
+	ZH_CN	欢迎使用SLIMP3
+
+WELCOME_TO_SQUEEZEBOX_SERVER
+	CS	Vítejte v Logitech Media Serveru
+	DA	Velkommen til Logitech Media Server
+	DE	Willkommen bei Logitech Media Server
+	EN	Welcome to Logitech Media Server
+	ES	Bienvenido a Logitech Media Server
+	FI	Tervetuloa Logitech Media Serveriin
+	FR	Bienvenue dans le Logitech Media Server
+	HE	ברוך הבא ל-Logitech Media Server
+	IT	Benvenuti in Logitech Media Server
+	JA	Logitech Media Serverへようこそ
+	NL	Welkom bij Logitech Media Server
+	NO	Velkommen til Logitech Media Server
+	PL	Logitech Media Server — Zapraszamy
+	PT	Bem-vindo ao Logitech Media Server
+	RU	Добро пожаловать в Logitech Media Server
+	SV	Välkommen till Logitech Media Server
+	ZH_CN	欢迎使用Logitech Media Server
+
+WELCOME_TO_SQUEEZEBOX
+	CS	Vítejte ve Squeezeboxu
+	DA	Velkommen til Squeezebox
+	DE	Willkommen bei Squeezebox
+	EN	Welcome to Squeezebox
+	ES	Bienvenido a Squeezebox
+	FI	Tervetuloa Squeezeboxiin
+	FR	Bienvenue dans la Squeezebox
+	HE	ברוך הבא ל-Squeezebox
+	IT	Benvenuti in Squeezebox
+	JA	Squeezeboxへようこそ
+	NL	Welkom bij Squeezebox
+	NO	Velkommen til Squeezebox
+	PL	Squeezebox — Zapraszamy
+	PT	Bem-vindo ao Squeezebox
+	RU	Добро пожаловать в Squeezebox
+	SV	Välkommen till Squeezebox!
+	ZH_CN	欢迎使用Squeezebox
+
+WELCOME_TO_SQUEEZEBOX2
+	CS	Vítejte ve Squeezeboxu
+	DA	Velkommen til Squeezebox
+	DE	Willkommen bei Squeezebox
+	EN	Welcome to Squeezebox
+	ES	Bienvenido a Squeezebox
+	FI	Tervetuloa Squeezeboxiin
+	FR	Bienvenue dans la Squeezebox
+	HE	ברוך הבא ל-Squeezebox
+	IT	Benvenuti in Squeezebox
+	JA	Squeezeboxへようこそ
+	NL	Welkom bij Squeezebox
+	NO	Velkommen til Squeezebox
+	PL	Squeezebox — Zapraszamy
+	PT	Bem-vindo ao Squeezebox
+	RU	Добро пожаловать в Squeezebox
+	SV	Välkommen till Squeezebox!
+	ZH_CN	欢迎使用Squeezebox
+
+WELCOME_TO_TRANSPORTER
+	CS	Vítejte v Transporteru
+	DA	Velkommen til Transporter
+	DE	Willkommen bei Transporter
+	EN	Welcome to Transporter
+	ES	Bienvenido a Transporter
+	FI	Tervetuloa Transporteriin
+	FR	Bienvenue sur Transporter
+	HE	ברוך הבא ל-Transporter
+	IT	Benvenuti in Transporter
+	JA	Transporterへようこそ
+	NL	Welkom bij Transporter
+	NO	Velkommen til Transporter
+	PL	Transporter - Zapraszamy
+	PT	Bem-vindo ao Transporter
+	RU	Добро пожаловать в Transporter!
+	SV	Välkommen till Transporter!
+	ZH_CN	欢迎使用Transporter
+
+WELCOME_TO_SOFTSQUEEZE
+	CS	Vítejte v SoftSqueeze
+	DA	Velkommen til SoftSqueeze
+	DE	Willkommen bei SoftSqueeze
+	EN	Welcome to SoftSqueeze
+	ES	Bienvenido a SoftSqueeze
+	FI	Tervetuloa SoftSqueezen pariin
+	FR	Bienvenue sur SoftSqueeze
+	HE	ברוך הבא ל-SoftSqueeze
+	IT	Benvenuti in SoftSqueeze
+	JA	SoftSqueezeへようこそ
+	NL	Welkom bij SoftSqueeze
+	NO	Velkommen til SoftSqueeze
+	PL	SoftSqueeze - Zapraszamy
+	PT	Bem-vindo ao SoftSqueeze
+	RU	Добро пожаловать в SoftSqueeze!
+	SV	Välkommen till SoftSqueeze!
+	ZH_CN	欢迎使用SoftSqueeze
+
+WELCOME_TO_RECEIVER
+	CS	Vítejte ve Squeezeboxu
+	DA	Velkommen til Squeezebox
+	DE	Willkommen bei Squeezebox
+	EN	Welcome to Squeezebox
+	ES	Bienvenido a Squeezebox
+	FI	Tervetuloa Squeezeboxiin
+	FR	Bienvenue dans la Squeezebox
+	IT	Benvenuti in Squeezebox
+	NL	Welkom bij Squeezebox
+	NO	Velkommen til Squeezebox
+	PL	Squeezebox — Zapraszamy
+	RU	Добро пожаловать в Squeezebox
+	SV	Välkommen till Squeezebox!
+
+WELCOME_TO_SQUEEZESLAVE
+	CS	Vítejte ve SqueezeSlave
+	DA	Velkommen til SqueezeSlave
+	DE	Willkommen bei SqueezeSlave
+	EN	Welcome to SqueezeSlave
+	ES	Bienvenido a SqueezeSlave
+	FI	Tervetuloa SqueezeSlaveen
+	FR	Bienvenue dans SqueezeSlave
+	IT	Benvenuti in SqueezeSlave
+	NL	Welkom bij SqueezeSlave
+	NO	Velkommen til SqueezeSlave
+	PL	SqueezeSlave - Zapraszamy
+	RU	Добро пожаловать в SqueezeSlave!
+	SV	Välkommen till SqueezeSlave!
+
+WELCOME_TO_BOOM
+	CS	Vítejte ve Squeezeboxu
+	DA	Velkommen til Squeezebox
+	DE	Willkommen bei Squeezebox
+	EN	Welcome to Squeezebox
+	ES	Bienvenido a Squeezebox
+	FI	Tervetuloa Squeezeboxiin
+	FR	Bienvenue dans la Squeezebox
+	IT	Benvenuti in Squeezebox
+	NL	Welkom bij Squeezebox
+	NO	Velkommen til Squeezebox
+	PL	Squeezebox — Zapraszamy
+	RU	Добро пожаловать в Squeezebox
+	SV	Välkommen till Squeezebox!
+
+WELCOME_TO_SQUEEZEPLAY
+	CS	Vítejte ve SqueezePlay
+	DA	Velkommen til SqueezePlay
+	DE	Willkommen bei SqueezePlay!
+	EN	Welcome to SqueezePlay
+	ES	Bienvenido a SqueezePlay
+	FI	Tervetuloa SqueezePlayhin
+	FR	Bienvenue dans SqueezePlay
+	IT	Benvenuti in SqueezePlay
+	NL	Welkom bij SqueezePlay
+	NO	Velkommen til SqueezePlay
+	PL	SqueezePlay - Zapraszamy
+	RU	Добро пожаловать в SqueezePlay
+	SV	Välkommen till SqueezePlay
+
+WELCOME_TO_CONTROLLER
+	CS	Vítejte v Controlleru
+	DA	Velkommen til Controller
+	DE	Willkommen bei Controller!
+	EN	Welcome to Controller
+	ES	Bienvenido a Controller
+	FI	Tervetuloa Controllerhin
+	FR	Bienvenue dans Controller
+	IT	Benvenuti in Controller
+	NL	Welkom bij Controller
+	NO	Velkommen til Controller
+	PL	Controller - Zapraszamy
+	RU	Добро пожаловать в Controller
+	SV	Välkommen till Controller
+
+LOGIN
+	CS	Přihlásit se
+	DA	Log på
+	DE	Anmelden
+	EN	Sign In
+	ES	Iniciar sesión
+	FI	Kirjaudu sisään
+	FR	Se connecter
+	IT	Accedi
+	NL	Aanmelden
+	NO	Logg på
+	PL	Zarejestruj się
+	RU	Войти
+	SV	Logga in
+
+FREE_YOUR_MUSIC
+	CS	Odvaž svou hudbu
+	DA	Lyt til din musik!
+	DE	Befreien Sie Ihre Musik
+	EN	Free your music
+	ES	Libera tu música
+	FI	Vapauta musiikki
+	FR	Libérez votre musique
+	HE	Free Your Music
+	IT	Libera la tua musica!
+	JA	音楽を自由に！
+	NL	Geef muziek de vrijheid
+	NO	Sett musikken fri
+	PL	Swoboda słuchania muzyki
+	PT	Liberte a sua música
+	RU	Свободу музыке
+	SV	Släpp musiken fri!
+	ZH_CN	释放您的音乐！
+
+UPDATING_FIRMWARE_SQUEEZEBOX
+	CS	Aktualizování firmwaru Squeezeboxu.
+	DA	Opdaterer Squeezebox-firmware.
+	DE	Squeezebox-Firmware wird aktualisiert ...
+	EN	Updating Squeezebox firmware.
+	ES	Actualizando firmware de Squeezebox.
+	FI	Squeezeboxin laitteisto-ohjelmiston päivitys.
+	FR	Mise à jour du micrologiciel Squeezebox
+	HE	שדרוג הקושחה של Squeezebox.
+	IT	Aggiornamento firmware Squeezebox.
+	JA	ファームウェアをアップデートしています
+	NL	Squeezebox firmware wordt bijgewerkt.
+	NO	Oppdaterer Squeezebox-fastvare.
+	PL	Aktualizowanie oprogramowania układowego urządzenia Squeezebox.
+	PT	Atualizando firmware ...
+	RU	Обновление микропрограммы Squeezebox.
+	SV	Uppdaterar Squeezebox inbyggda programvara
+	ZH_CN	更新Squeezebox韧件
+
+UPDATING_FIRMWARE_SQUEEZEBOX2
+	CS	Aktualizování firmwaru Squeezeboxu.
+	DA	Opdaterer Squeezebox-firmware.
+	DE	Squeezebox-Firmware wird aktualisiert ...
+	EN	Updating Squeezebox firmware.
+	ES	Actualizando firmware de Squeezebox.
+	FI	Squeezeboxin laitteisto-ohjelmiston päivitys.
+	FR	Mise à jour du micrologiciel Squeezebox
+	HE	עדכון הקושחה של Squeezebox.
+	IT	Aggiornamento firmware Squeezebox.
+	JA	ファームウェアをアップデートしています
+	NL	Squeezebox firmware wordt bijgewerkt.
+	NO	Oppdaterer Squeezebox-fastvare.
+	PL	Aktualizowanie oprogramowania układowego urządzenia Squeezebox.
+	PT	Atualizando firmware ...
+	RU	Обновление микропрограммы Squeezebox.
+	SV	Uppdaterar Squeezebox inbyggda programvara
+	ZH_CN	更新Squeezebox韧件
+
+UPDATING_FIRMWARE_TRANSPORTER
+	CS	Aktualizace firmwaru Transporteru.
+	DA	Opdaterer Transporter-firmware.
+	DE	Transporter-Firmware wird aktualisiert...
+	EN	Updating Transporter firmware.
+	ES	Actualizando firmware de Transporter
+	FI	Transporterin laitteisto-ohjelmistoa päivitetään.
+	FR	Mise à jour du micrologiciel Transporter
+	HE	עדכון הקושחה של Transporter.
+	IT	Aggiornamento firmware Transporter.
+	JA	ファームウェアをアップデートしています
+	NL	Transporter firmware wordt bijgewerkt.
+	NO	Oppdaterer fastvaren i Transporter.
+	PL	Aktualizowanie oprogramowania układowego urządzenia Transporter.
+	PT	Atualizando firmware ...
+	RU	Обновление микропрограммы Transporter.
+	SV	Uppdaterar Transporters inbyggda programvara
+	ZH_CN	更新Transporter韧件
+
+UPDATING_FIRMWARE_RECEIVER
+	CS	Aktualizování firmwaru Squeezeboxu.
+	DA	Opdaterer Squeezebox-firmware.
+	DE	Squeezebox-Firmware wird aktualisiert...
+	EN	Updating Squeezebox Firmware.
+	ES	Actualizando firmware de Squeezebox.
+	FI	Squeezeboxin laitteisto-ohjelmiston päivitys.
+	FR	Mise à jour du micrologiciel Squeezebox
+	IT	Aggiornamento firmware Squeezebox.
+	NL	Squeezebox firmware wordt bijgewerkt.
+	NO	Oppdaterer Squeezebox-fastvare.
+	PL	Aktualizowanie oprogramowania układowego urządzenia Squeezebox.
+	RU	Обновление микропрограммы Squeezebox.
+	SV	Uppdaterar Squeezebox-spelarens inbyggda programvara.
+
+UPDATING_FIRMWARE_BOOM
+	CS	Aktualizace firmwaru.
+	DA	Opdaterer firmware.
+	DE	Firmware wird aktualisiert.
+	EN	Updating Firmware.
+	ES	Actualizando firmware.
+	FI	Laiteohjelmisto päivitetään.
+	FR	Mise à jour du micrologiciel.
+	IT	Aggiornamento firmware.
+	NL	Firmware wordt bijgewerkt.
+	NO	Oppdaterer fastvare.
+	PL	Aktualizowanie oprogramowania układowego.
+	RU	Обновление микропрограммы.
+	SV	Inbyggt program uppdateras
+
+FIRMWARE_MISSING
+	CS	Chyba: Chybí firmware
+	DA	Fejl: Manglende firmware
+	DE	Fehler: Firmware fehlt
+	EN	Error: Missing Firmware
+	ES	Error: Falta firmware
+	FI	Virhe: Laitteisto-ohjelmisto puuttuu
+	FR	Erreur : micrologiciel manquant
+	HE	שגיאה: קושחה חסרה
+	IT	Errore: firmware mancante
+	NL	Fout: Ontbrekende firmware
+	NO	Feil: Mangler fastvare
+	PL	Błąd: brak oprogramowania układowego
+	RU	Ошибка: отсутствует микропрограмма
+	SV	Fel: Inbyggd maskinvara saknas.
+	ZH_CN	失误：韧件丢失
+
+FIRMWARE_MISSING_DESC
+	CS	Server se nemůže připojit k Internetu a získat aktualizaci firmwaru.
+	DA	Serveren kan ikke etablere forbindelse til internettet og hente en opdatering af firmwaren.
+	DE	Der Server kann zum Laden eines Firmware-Update keine Internetverbindung herstellen.
+	EN	Server can't connect to Internet to obtain firmware update.
+	ES	El servidor no se puede conectar a Internet para obtener la actualización de firmware.
+	FI	Palvelin ei voi muodostaa internet-yhteyttä laitteisto-ohjelmistopäivityksen hakemista varten.
+	FR	Le serveur ne peut se connecter à Internet pour obtenir une mise à jour du micrologiciel.
+	HE	השרת לא מצליח להתחבר לאינטרנט על מנת להשיג עדכון לקושחה.
+	IT	Impossibile connettersi a Internet per ottenere il firmware aggiornato.
+	NL	Server kan geen verbinding maken met internet om bijgewerkte firmware op te halen.
+	NO	Serveren kan ikke kople seg til Internett for å oppdatere spillerens programvare.
+	PL	Serwer nie może połączyć się z Internetem w celu uzyskania aktualizacji oprogramowania układowego.
+	RU	Серверу не удается подключиться к Интернету для обновления микропрограммы.
+	SV	Servern kan inte ansluta till Internet och hämta spelarens inbyggda programvara.
+	ZH_CN	服务器无法连接互联网并取得韧件更新。
+
+GETTING_STREAM_INFO
+	CS	Získávání informací o datovém proudu...
+	DA	Henter oplysninger om stream...
+	DE	Streaminfos werden geladen...
+	EN	Getting stream info...
+	ES	Obteniendo información de secuencia...
+	FI	Haetaan virran tietoja...
+	FR	Obtention des informations sur le flux...
+	HE	מקבל פרטי זרימה...
+	IT	Recupero informazioni sullo stream in corso...
+	NL	Stream info ophalen...
+	NO	Henter informasjon om strøm ...
+	PL	Pobieranie informacji o strumieniu...
+	RU	Получение информации о потоке...
+	SV	Hämtar ströminformation...
+
+GETTING_TRACK_DETAILS
+	CS	Získávám podrobnosti o skladbě...
+	DA	Henter detaljer om nummer...
+	DE	Titelinfos werden geladen...
+	EN	Fetching track details...
+	ES	Obteniendo detalles de pista...
+	FI	Noudetaan raidan tietoja...
+	FR	Récupération des détails du morceau...
+	IT	Recupero informazioni sul brano in corso...
+	NL	Nummerdetails ophalen...
+	NO	Henter spordetaljer ...
+	PL	Pobieranie szczegółów utworu...
+	RU	Получение сведений о дорожке...
+	SV	Hämtar spårinformation...
+
+CONNECTING_FOR
+	CS	Připojování...
+	DA	Opretter forbindelse...
+	DE	Verbindung wird hergestellt ...
+	EN	Connecting...
+	ES	Conectando...
+	FI	Yhdistetään...
+	FR	Connexion...
+	HE	מתחבר...
+	IT	Connessione in corso...
+	JA	接続しています:
+	NL	Verbinden...
+	NO	Kopler til...
+	PL	Nawiązywanie połączenia...
+	PT	Ligando a
+	RU	Подключение...
+	SV	Ansluter...
+	ZH_CN	连接中：
+
+BUFFERING
+	CS	Načítání do vyrovnávací paměti
+	DA	Fylder buffer
+	DE	Puffer wird gefüllt ...
+	EN	Buffering
+	ES	Almacenando en búfer...
+	FI	Puskurointi
+	FR	Mise en tampon
+	HE	אגירה
+	IT	Buffering
+	NL	Opslaan in buffer
+	NO	Fyller bufferen
+	PL	Buforowanie
+	RU	Буферизация
+	SV	Buffrar
+	ZH_CN	缓冲装载中
+
+REBUFFERING
+	CS	Opakované načítání do vyrovnávací paměti...
+	DA	Fylder bufferlager...
+	DE	Puffer wird aktualisiert...
+	EN	Rebuffering...
+	ES	Volviendo a almacenar en búfer...
+	FI	Uudelleenpuskuroidaan...
+	FR	Remise en tampon...
+	HE	מבצע אגירה מחדש...
+	IT	Rebuffering...
+	NL	Opnieuw bufferen...
+	NO	Fyller bufferen på nytt...
+	PL	Ponowne buforowanie...
+	RU	Повторная буферизация...
+	SV	Buffrar om...
+
+REBUFFERING_FAILED
+	CS	Ukládání do vyrovnávací paměti selhalo
+	DA	Gendannelse af bufferlager mislykkedes
+	DE	Puffer-Aktualisierungsfehler
+	EN	Rebuffering failed
+	ES	Fallo al volver a almacenar en búfer
+	FI	Uudelleenpuskurointi epäonnistui
+	FR	Echec de la remise en tampon
+	IT	Rebuffering non riuscito
+	NL	Opnieuw bufferen mislukt
+	NO	Kunne ikke bufre på nytt
+	PL	Ponowne buforowanie nie powiodło się
+	RU	Сбой повторной буферизации
+	SV	Det gick inte att buffra om
+
+WAITING_TO_SYNC
+	CS	Čekám na synchronizaci...
+	DA	Venter på synkronisering...
+	DE	Synchronisierung wird vorbereitet ...
+	EN	Waiting to sync...
+	ES	Esperando sincronización...
+	FI	Odotetaan synkronointia...
+	FR	Attente de la synchronisation...
+	HE	ממתין לסינכרון...
+	IT	In attesa di sincronizzazione...
+	NL	Wachten op sync...
+	NO	Venter på synkronisering...
+	PL	Oczekiwanie na synchronizację...
+	RU	Ожидание синхронизации...
+	SV	Inväntar synkronisering...
+	ZH_CN	等待同步
+
+PROBLEM_CONNECTING
+	CS	Problém: Nelze se připojit k serveru pro:
+	DA	Problem: Der kan ikke etableres forbindelse til serveren for:
+	DE	Problem: Verbindung zum Server nicht möglich für:
+	EN	Problem: Can't connect to server for:
+	ES	Problema: No se puede conectar al servidor:
+	FI	Ongelma: ei voi muodostaa yhteyttä palvelimeen:
+	FR	Problème : impossible de joindre le serveur :
+	HE	בעיה: אין אפשרות להתחבר לשרת עבור:
+	IT	Problema: impossibile connettersi al server per:
+	JA	エラー: 接続できません:
+	NL	Probleem: Kan geen verbinding maken met server voor:
+	NO	Problem: Kan ikke kople til serveren for:
+	PL	Problem: nie można połączyć się z serwerem dla:
+	PT	Não foi possível ligar ao servidor para
+	RU	Проблема: сбой подключения к серверу в течение:
+	SV	Problem: Det går inte att ansluta till servern för:
+	ZH_CN	失误：无法连接上伺服器：
+
+PROBLEM_OPENING
+	CS	Problém: Nelze otevřít soubor pro:
+	DA	Problem: Kan ikke åbne filen:
+	DE	Problem: Datei kann nicht geöffnet werden für:
+	EN	Problem: Can't open file for:
+	ES	Problema: No se puede abrir el archivo:
+	FI	Ongelma: Ei voi avata tiedostoa:
+	FR	Problème : impossible d'ouvrir le fichier :
+	HE	בעיה: אין אפשרות לפתוח את הקובץ עבור:
+	IT	Problema: impossibile aprire il file per:
+	JA	エラー: ファイルを開けません:
+	NL	Probleem: Kan bestand niet openen voor:
+	NO	Problem: Kan ikke åpne fil for:
+	PL	Problem: nie można otworzyć pliku dla:
+	PT	Não foi possível abrir o ficheiro para
+	RU	Проблема: ошибка открытия файла для:
+	SV	Problem: Det går inte att öppna fil för:
+	ZH_CN	失误：无法打开文件：
+
+PROBLEM_CONVERT_FILE
+	CS	Problém: Nelze přehrát typ souboru pro:
+	DA	Problem: Kan ikke afspille filetypen for:
+	DE	Problem: Dateityp kann nicht wiedergegeben werden für:
+	EN	Problem: Unable to play file type for:
+	ES	Problema: Imposible reproducir tipo de archivo para:
+	FI	Ongelma: Tiedostotyyppiä ei voi soittaa kohteelle:
+	FR	Problème : impossible de lire le type de fichier pour :
+	IT	Problema. Impossibile riprodurre tipo di file per:
+	NL	Probleem: Kan bestandstype niet afspelen voor:
+	NO	Problem: Kan ikke spille av filtype for:
+	PL	Problem: nie można odtworzyć typu pliku dla:
+	RU	Проблема: сбой воспроизведения типа файла для:
+	SV	Problem: Det går inte att spela upp filtypen för:
+
+PROBLEM_CONVERT_STREAM
+	CS	Problém: Nelze převést proud:
+	DA	Problem: Streamen kan ikke konverteres:
+	DE	Fehler beim Konvertieren des Stream:
+	EN	Problem: Unable to convert stream:
+	ES	Problema: Imposible convertir secuencia:
+	FI	Ongelma: virran muuntaminen ei onnistu:
+	FR	Problème : impossible de convertir le flux :
+	IT	Problema. Impossibile convertire stream:
+	NL	Probleem: Kan stream niet converteren:
+	NO	Problem: Kan ikke konvertere strøm:
+	PL	Problem: nie można przekonwertować strumienia:
+	RU	Проблема: невозможно преобразовать поток:
+	SV	Problem: Det gick inte att konvertera strömmen:
+
+PLAYLIST_NO_ITEMS_FOUND
+	CS	Chyba: V seznamu skladeb nebyly nalezeny žádné položky
+	DA	Fejl: Der er ikke noget på afspilningslisten
+	DE	Fehler: Wiedergabeliste ist leer
+	EN	Error: No items found in playlist
+	ES	Error: No se encontraron elementos en la lista de reproducción
+	FI	Virhe: soittoluettelosta ei löytynyt kohteita
+	FR	Erreur : rien dans la liste de lecture
+	HE	שגיאה: לא נמצאו פריטים ברשימת ההשמעה
+	IT	Errore: nessun elemento trovato nella playlist
+	NL	Fout: Afspeellijst is leeg
+	NO	Feil: Spillelisten er tom
+	PL	Błąd: nie znaleziono elementów na liście odtwarzania
+	RU	Ошибка: не найдены элементы плей-листа
+	SV	Fel: Spellistan är tom.
+
+HOME
+	CS	Doma
+	DA	Hovedmenu
+	DE	Hauptmenü
+	EN	Home
+	ES	Inicio
+	FI	Koti
+	FR	Accueil
+	HE	תפריט ראשי
+	IT	Pagina iniziale
+	JA	メニュー
+	NL	Hoofdmenu
+	NO	Hovedmeny
+	PL	Strona główna
+	PT	Início
+	RU	Главное меню
+	SV	Hem
+	ZH_CN	主页
+
+STATUS
+	CS	Stav
+	DA	Status
+	DE	Status
+	EN	Status
+	ES	Estado
+	FI	Tila
+	FR	Etat
+	HE	מצב
+	IT	Stato
+	JA	ステータス
+	NL	Status
+	NO	Status
+	PL	Stan
+	RU	Статус
+	SV	Status
+	ZH_CN	状态
+
+SERVER
+	CS	Server
+	DA	Server
+	DE	Server
+	EN	Server
+	ES	Servidor
+	FI	Palvelin
+	FR	Serveur
+	HE	שרת
+	IT	Server
+	JA	サーバー
+	NL	Server
+	NO	Tjener
+	PL	Serwer
+	PT	Servidor
+	RU	Сервер
+	SV	Server
+	ZH_CN	服务器
+
+NUMBER_OF_LISTENERS
+	CS	Počet posluchačů
+	DA	Antal lyttere
+	DE	Anzahl Hörer
+	EN	Number of listeners
+	ES	Número de oyentes
+	FI	Kuuntelijoiden määrä
+	FR	Nombre de connectés
+	HE	מספר המאזינים
+	IT	Numero di ascoltatori
+	NL	Aantal luisteraars
+	NO	Antall lyttere
+	PL	Liczba słuchaczy
+	RU	Число слушателей
+	SV	Antal lyssnare
+	ZH_CN	听众数量
+
+DESCRIPTION
+	CS	Popis
+	DA	Beskrivelse
+	DE	Beschreibung
+	EN	Description
+	ES	Descripción
+	FI	Kuvaus
+	FR	Description
+	HE	תיאור
+	IT	Descrizione
+	NL	Beschrijving
+	NO	Beskrivelse
+	PL	Opis
+	RU	Описание
+	SV	Beskrivning
+	ZH_CN	陈述
+
+SOURCE
+	CS	Zdroj
+	DA	Kilde
+	DE	Quelle
+	EN	Source
+	ES	Origen
+	FI	Lähde
+	FR	Source
+	HE	מקור
+	IT	Sorgente
+	NL	Bron
+	NO	Kilde
+	PL	Źródło
+	RU	Источник
+	SV	Källa
+	ZH_CN	源头
+
+SETUP_GROUP_BRIGHTNESS
+	CS	Jas
+	DA	Lysstyrke
+	DE	Helligkeit
+	EN	Brightness
+	ES	Brillo
+	FI	Kirkkaus
+	FR	Luminosité
+	HE	בהירות
+	IT	Luminosità
+	JA	明るさ
+	NL	Helderheid
+	NO	Lysstyrke
+	PL	Jasność
+	PT	Brilho
+	RU	Яркость
+	SV	Ljusstyrka
+	ZH_CN	光亮度
+
+PLAYER_TYPE
+	CS	Typ přehrávače
+	DA	Afspillertype
+	DE	Gerätetyp
+	EN	Player Type
+	ES	Tipo de reproductor
+	FI	Soittimen tyyppi
+	FR	Type platine
+	HE	סוג הנגן
+	IT	Tipo lettore
+	JA	プレーヤー タイプ
+	NL	Type muziekspeler
+	NO	Spillertype
+	PL	Typ odtwarzacza
+	RU	Тип плеера
+	SV	Spelartyp
+	ZH_CN	播放机类别
+
+PLAYER_ID
+	CS	ID přehrávače
+	DA	Afspiller-id
+	DE	Player-ID
+	EN	Player ID
+	ES	ID de reproductor
+	FI	Soittimen tunnus
+	FR	ID platine
+	HE	מזהה נגן
+	IT	Identificativo lettore
+	JA	プレーヤーID
+	NL	Muziekspeler ID
+	NO	Spiller-ID
+	PL	Identyfikator odtwarzacza
+	RU	ID плеера
+	SV	Spelar-ID
+	ZH_CN	播放机身份证明
+
+COMMAND
+	CS	Příkaz
+	DA	Kommando
+	DE	Befehl
+	EN	Command
+	ES	Comando
+	FI	Komento
+	FR	Commande
+	HE	פקודה
+	IT	Comando
+	JA	コマンド
+	NL	Opdracht
+	NO	Kommando
+	PL	Polecenie
+	RU	Команда
+	SV	Kommando
+	ZH_CN	命令
+
+SETUP_POWERONBRIGHTNESS
+	CS	Jas při zapnutí
+	DA	Lysstyrke når den tændes
+	DE	Helligkeit im eingeschalteten Zustand
+	EN	Power On Brightness
+	ES	Brillo cuando está encendido
+	FI	Kirkkaus käynnistyessä
+	FR	Luminosité (allumé)
+	IT	Luminosità quando acceso
+	NL	Helderheid wanneer aan
+	NO	Lysstyrke når på
+	PL	Jasność po włączeniu
+	RU	Включить яркость
+	SV	Ljusstyrka när strömmen slås på
+
+SETUP_POWEROFFBRIGHTNESS
+	CS	Jas při vypnutí
+	DA	Lysstyrke når afspilleren er slukket
+	DE	Helligkeit im ausgeschalteten Zustand
+	EN	Power Off Brightness
+	ES	Brillo cuando está apagado
+	FI	Kirkkaus, kun virta katkaistaan
+	FR	Luminosité (éteint)
+	IT	Luminosità quando spento
+	NL	Helderheid wanneer uit
+	NO	Lysstyrke når av
+	PL	Jasność po wyłączeniu zasilania
+	RU	Выключить яркость
+	SV	Ljusstyrka i avstängt läge
+
+SETUP_IDLEBRIGHTNESS
+	CS	Jas při nečinnosti
+	DA	Lysstyrke når afspilleren ikke bruges
+	DE	Helligkeit im Standbymodus
+	EN	Idle Brightness
+	ES	Brillo en inactividad
+	FI	Kirkkaus käyttämättömänä
+	FR	Luminosité (inactif)
+	IT	Luminosità quando inattivo
+	NL	Helderheid in ruststand
+	NO	Lysstyrke i hvilemodus
+	PL	Jasność w trybie bezczynności
+	RU	Яркость при неактивности
+	SV	Ljusstyrka i viloläge
+
+SETUP_POWERONBRIGHTNESS_ABBR
+	CS	Pokud je aktivní
+	DA	Mens den er aktiv
+	DE	Wenn aktiv
+	EN	While Active
+	ES	Mientras está activo
+	FI	Aktiivisena
+	FR	En étant activé
+	IT	Se attivato
+	NL	Wanneer actief
+	NO	Når aktiv
+	PL	Gdy aktywne
+	RU	При активности
+	SV	I aktivt läge
+
+SETUP_POWEROFFBRIGHTNESS_ABBR
+	CS	Během vypnutí
+	DA	Mens den er slukket
+	DE	Wenn aus
+	EN	While Off
+	ES	Cuando esté desactivado
+	FI	Laitteen ollessa pois päältä
+	FR	En état éteint
+	IT	Quando disattivato
+	NL	Wanneer uit
+	NO	Når av
+	PL	Po wyłączeniu
+	RU	При выкл.
+	SV	I avstängt läge
+
+SETUP_IDLEBRIGHTNESS_ABBR
+	CS	Nečinný
+	DA	Ledig
+	DE	Inaktivität
+	EN	Idle
+	ES	Inactivo
+	FI	Vapaa
+	FR	Inactif
+	IT	Inattivo
+	NL	Inactief
+	NO	Inaktiv
+	PL	Bezczynne
+	RU	Неактивен
+	SV	Inaktiv
+
+SETUP_MINAUTOBRIGHTNESS
+	CS	Minimální jas (automaticky)
+	DA	Minimal lysstyrke (automatisk)
+	DE	Minimale Helligkeit (automatisch)
+	EN	Minimal Brightness (Automatic)
+	ES	Brillo mínimo (automático)
+	FI	Vähimmäiskirkkaus (automaattinen)
+	FR	Luminosité minimale (automatique)
+	IT	Luminosità minima (automatica)
+	NL	Minimale helderheid (automatisch)
+	NO	Minimal lysstyrke (Automatisk)
+	PL	Minimalna jasność (automatycznie)
+	RU	Минимальная яркость (Авто)
+	SV	Minimal ljusstyrka (automatiskt)
+
+SETUP_MINAUTOBRIGHTNESS_ABBR
+	CS	Min. jas (auto)
+	DA	Mindste lysstyrke (automatisk)
+	DE	Min. Helligkeit (Autom.)
+	EN	Min. Brightness (Auto)
+	ES	Brillo mínimo (automático)
+	FI	Minimikirkkaus (autom.)
+	FR	Luminosité min. (auto)
+	IT	Luminosità min. (auto)
+	NL	Min. helderheid (autom.)
+	NO	Min. lysstyrke (Auto)
+	PL	Min. jasność (auto)
+	RU	Мин. яркость (Авто)
+	SV	Min. ljusstyrka (auto)
+
+SETUP_SENSAUTOBRIGHTNESS
+	CS	Citlivost jasu (automaticky)
+	DA	Følsomhed for lysstyrke (automatisk)
+	DE	Empfindlichkeit der Helligkeit (automatisch)
+	EN	Brightness Sensitivity (Automatic)
+	ES	Sensibilidad de brillo (automático)
+	FI	Kirkkauden herkkyys (automaattinen)
+	FR	Sensibilité de la luminosité (automatique)
+	IT	Sensibilità luminosità (automatica)
+	NL	Helderheidsgevoeligheid (automatisch)
+	NO	Følsomhet for lysstyrke (Automatisk)
+	PL	Czułość jasności (automatyczna)
+	RU	Чувствительность яркости (Авто)
+	SV	Känslighet för ljusstyrka (automatiskt)
+
+SETUP_SENSAUTOBRIGHTNESS_ABBR
+	CS	Citl. jasu (auto)
+	DA	Lysstyrkesensor (automatisk)
+	DE	Empf. d. Helligkeit (Auto)
+	EN	Sens. Brightness (Auto)
+	ES	Sens. brillo (automático)
+	FI	Kirkkaussensorin herkkyys (autom.)
+	FR	Sensibilité de la luminosité (auto)
+	IT	Sens. luminosità (auto)
+	NL	Gev. helderheid (autom.)
+	NO	Føls. lysstyrke (Auto)
+	PL	Jasność czułości (auto)
+	RU	Чувст. яркости (Авто)
+	SV	Käns. för ljusstyrkan (auto)
+
+SETUP_PLAYINGDISPLAYMODE
+	CS	Informace o "Právě hraje"
+	DA	Oplysninger under afspilning
+	DE	Informationen zur aktuellen Wiedergabe
+	EN	Now Playing Information
+	ES	Información de lo que se está reproduciendo
+	FI	Toistotiedot
+	FR	Informations en mode Lecture
+	HE	מידע 'מושמע כעת'
+	IT	Informazioni sulla riproduzione in corso
+	JA	現在再生中の曲の情報
+	NL	Speelt Nu informatie
+	NO	Informasjon under avspilling
+	PL	Informacje o teraz odtwarzanych
+	RU	Информация о воспроизводимой дорожке
+	SV	Nu spelas-information
+	ZH_CN	播放中信息
+
+SETUP_PLAYINGDISPLAYMODE_ABBR
+	CS	Inf. o "Právě hraje"
+	DA	Oplysninger om nummer der spiller
+	DE	Aktueller Titel - Info
+	EN	Now Playing Info
+	ES	Información de reproducción actual
+	FI	Nyt soi - tiedot
+	FR	Lecture des informations en cours
+	IT	Informazioni brano in corso di riproduzione
+	NL	Speelt Nu info
+	NO	Informasjon om Spilles nå
+	PL	Informacje o teraz odtwarzanych
+	RU	Информация о воспроизводимой дорожке
+	SV	Nu spelas-information
+
+CONVERTED_TO
+	CS	Zkonvertováno do
+	DA	Konverteret til
+	DE	Konvertiert in
+	EN	Converted to
+	ES	Convertido a
+	FI	Muunnettu muotoon
+	FR	Converti en
+	HE	הומר ל-
+	IT	Convertito in
+	JA	以下のフォーマットに変換されました
+	NL	Geconverteerd naar
+	NO	Konvertert til
+	PL	Przekonwertowane na
+	RU	Преобразовано в
+	SV	Konverterad till
+	ZH_CN	已转换成
+
+REPLAYGAIN_DISABLED
+	CS	Žádná úprava hlasitosti
+	DA	Ingen lydstyrkeregulering
+	DE	Normalisierung deaktivieren
+	EN	No Volume Adjustment
+	ES	Desactivar ajuste de volumen
+	FI	Ei äänenvoimakkuuden säätämistä
+	FR	Désactiver l'ajustement du volume
+	HE	השבתת האפשרות לכוונון עוצמת הקול
+	IT	Disattiva correzione volume
+	NL	Geen volume aanpassing
+	NO	Skru av volumkontroll
+	PL	Brak regulacji głośności
+	RU	Без выравнивания громкости
+	SV	Ingen volymjustering
+	ZH_CN	关闭音量调整
+
+REPLAYGAIN_DISABLED_ABBR
+	CS	Žádná
+	DA	Ingen
+	DE	Keine
+	EN	None
+	ES	No
+	FI	Ei mitään
+	FR	Aucun
+	IT	Nessuna
+	NL	Geen
+	NO	Ingen
+	PL	Brak
+	RU	Нет
+	SV	Inget
+
+REPLAYGAIN_TRACK_GAIN
+	CS	Zesílení skladby
+	DA	Forstærkning af nummer
+	DE	Titel-Normalisierung verwenden (falls möglich)
+	EN	Track Gain
+	ES	Usar ganancia de pista (si está presente)
+	FI	Raidan äänenvoimakkuus
+	FR	Utiliser le gain morceau si présent
+	HE	שימוש בהגברת רצועות (אם האפשרות קיימת)
+	IT	Guadagno brano
+	NL	Volume aanpassing voor nummers
+	NO	Gain for spor
+	PL	Wzmocnienie utworu
+	RU	Выровнять по дорожкам
+	SV	Volymutjämning av spår
+	ZH_CN	利用音轨增益（如有）
+
+REPLAYGAIN_ALBUM_GAIN
+	CS	Zesílení alba
+	DA	Forstærkning af album
+	DE	Album-Normalisierung verwenden (falls möglich)
+	EN	Album Gain
+	ES	Usar ganancia de álbum (si está presente)
+	FI	Levyn äänenvoimakkuus
+	FR	Utiliser le gain album si présent
+	HE	שימוש בהגברת אלבום (אם האפשרות קיימת)
+	IT	Guadagno album
+	NL	Volume aanpassing voor albums
+	NO	Album gain
+	PL	Wzmocnienie albumu
+	RU	Выровнять по альбомам
+	SV	Volymutjämning av album
+	ZH_CN	利用专辑增益（如有）
+
+REPLAYGAIN_SMART_GAIN
+	CS	Inteligentní zesílení
+	DA	Dynamisk forstærkning
+	DE	'Intelligente' Normalisierung
+	EN	Smart Gain
+	ES	Selección de ganancia inteligente
+	FI	Älykäs äänenvoimakkuus
+	FR	Gain intelligent
+	HE	בחירת הגברה חכמה
+	IT	Guadagno intelligente
+	NL	Slimme volume aanpassing
+	NO	Smart gain
+	PL	Inteligentne wzmocnienie
+	RU	Интеллектуальное усиление
+	SV	Smart volymjustering
+	ZH_CN	智慧型增益选择
+
+REPLAYGAIN
+	CS	Úprava hlasitosti
+	DA	Justering af lydstyrken
+	DE	Lautstärken-Normalisierung
+	EN	Volume Adjustment
+	ES	Ajuste de volumen
+	FI	Äänenvoimakkuuden säätö
+	FR	Ajustement volume
+	HE	כוונון עוצמת הקול
+	IT	Correzione volume
+	NL	Volume aanpassing
+	NO	Lydstyrkekontroll
+	PL	Regulacja głośności
+	RU	Регулировка громкости
+	SV	Volymjustering
+	ZH_CN	音量调整
+
+ALBUMREPLAYGAIN
+	CS	Úprava hlasitosti alba
+	DA	Tilpasning af lydstyrke for album
+	DE	Album – Lautstärken-Normalisierung
+	EN	Album Volume Adjustment
+	ES	Ajuste de volumen de álbum
+	FI	Levyn äänenvoimakkuuden säätäminen
+	FR	Ajustement volume album
+	HE	כוונון עוצמת הקול של אלבומים
+	IT	Correzione volume album
+	NL	Volume aanpassing voor albums
+	NO	Volumjustering for album
+	PL	Regulacja głośności dla albumu
+	RU	Выравнивание громкости альбома
+	SV	Volymjustering för album
+	ZH_CN	专辑音量调整
+
+SETUP_TRANSITIONTYPE
+	CS	Prolínání
+	DA	Blød overgang
+	DE	Überblendung
+	EN	Crossfade
+	ES	Encadenado
+	FI	Ristihäivytys
+	FR	Transitions
+	HE	מעבר הדרגתי
+	IT	Dissolvenza incrociata
+	NL	Crossfade
+	NO	Krysstoning
+	PL	Przenikanie
+	RU	Перекрестное затухание
+	SV	Korstoning
+	ZH_CN	音频同时淡出淡入
+
+TRANSITION_NONE
+	CS	Žádné
+	DA	Ingen
+	DE	Keine
+	EN	None
+	ES	Ninguno
+	FI	Ei mitään
+	FR	Aucun
+	HE	ללא
+	IT	Nessuna
+	NL	Geen
+	NO	Ingen
+	PL	Brak
+	RU	Нет
+	SV	Ingen
+	ZH_CN	无
+
+TRANSITION_CROSSFADE
+	CS	Prolínání
+	DA	Blød overgang
+	DE	Überblendung
+	EN	Crossfade
+	ES	Encadenado
+	FI	Ristihäivytys
+	FR	Transitions
+	HE	מעבר הדרגתי
+	IT	Dissolvenza incrociata
+	NL	Crossfade
+	NO	Krysstoning
+	PL	Przenikanie
+	RU	Перекрестное затухание
+	SV	Korstoning
+	ZH_CN	音频同时淡出淡入
+
+TRANSITION_FADE_IN
+	CS	Zesilování
+	DA	Fade ind
+	DE	Einblenden
+	EN	Fade in
+	ES	Fundido de entrada
+	FI	Alkuhäivytys
+	FR	Fondu ascendant
+	HE	התחזקות
+	IT	In entrata
+	NL	Infaden
+	NO	Tone inn
+	PL	Stopniowo zwiększ głośność
+	RU	Усиление
+	SV	Tona in
+	ZH_CN	音频淡入
+
+TRANSITION_FADE_OUT
+	CS	Zeslabování
+	DA	Fade ud
+	DE	Ausblenden
+	EN	Fade out
+	ES	Fundido de salida
+	FI	Loppuhäivytys
+	FR	Fondu descendant
+	HE	היחלשות
+	IT	In uscita
+	NL	Uitfaden
+	NO	Tone ut
+	PL	Stopniowo zmniejszaj głośność
+	RU	Затухание
+	SV	Tona ut
+	ZH_CN	音频淡出
+
+TRANSITION_FADE_IN_OUT
+	CS	Zesilování a zeslabování
+	DA	Fade ind og ud
+	DE	Ein- und Ausblenden
+	EN	Fade in and out
+	ES	Fundido de entrada y de salida
+	FI	Alkuhäivytys ja loppuhäivytys
+	FR	Fondu enchaîné
+	HE	התחזקות והיחלשות
+	IT	In entrata e in uscita
+	NL	In- en uitfaden
+	NO	Tone inn og ut
+	PL	Stopniowe zgłaśnianie i wyciszanie
+	RU	Усиление и затухание
+	SV	Tona in och ut.
+	ZH_CN	音频同时淡出淡入
+
+FOLDER
+	CS	Složka
+	DA	Mappe
+	DE	Ordner
+	EN	Folder
+	ES	Carpeta
+	FI	Kansio
+	FR	Dossier
+	HE	תיקייה
+	IT	Cartella
+	NL	Map
+	NO	Mappe
+	PL	Folder
+	RU	Папка
+	SV	Mapp
+	ZH_CN	文件夹
+
+FOLDERS
+	CS	Složky
+	DA	Mapper
+	DE	Ordner
+	EN	Folders
+	ES	Carpetas
+	FI	Kansiot
+	FR	Dossiers
+	IT	Cartelle
+	NL	Mappen
+	NO	Mapper
+	PL	Foldery
+	RU	Папки
+	SV	Mappar
+
+YES
+	CS	Ano
+	DA	Ja
+	DE	Ja
+	EN	Yes
+	ES	Sí
+	FI	Kyllä
+	FR	Oui
+	HE	כן
+	IT	Sì
+	NL	Ja
+	NO	Ja
+	PL	Tak
+	RU	Да
+	SV	Ja
+	ZH_CN	是
+
+NO
+	CS	Ne
+	DA	Nej
+	DE	Nein
+	EN	No
+	ES	No
+	FI	Ei
+	FR	Non
+	HE	לא
+	IT	No
+	NL	Nee
+	NO	Nei
+	PL	Nie
+	RU	Нет
+	SV	Nej
+	ZH_CN	否
+
+SETUP_IRMAP
+	CS	Funkce tlačítek dálkového ovladače
+	DA	Fjernbetjeningens funktioner
+	DE	Funktionen der Fernbedienungstasten
+	EN	Remote Button Functions
+	ES	Funciones de mando a distancia
+	FI	Kaukosäätimen painikkeiden toiminnot
+	FR	Fonctions des boutons de la télécommande
+	HE	פונקציות לחצני השלט-רחוק
+	IT	Funzioni dei pulsanti del telecomando
+	JA	リモートボタン機能
+	NL	Functies van afstandsbedieningsknoppen
+	NO	Fjernkontrollknappenes funksjoner
+	PL	Funkcje przycisków pilota
+	PT	Funções do Controlo Remoto
+	RU	Функции кнопок пульта
+	SV	Fjärrkontrollknapparnas funktioner
+	ZH_CN	遥控键功能
+
+SETUP_WIPEDB
+	CS	Vyčistit knihovnu a vše prohledat znovu
+	DA	Ryd biblioteket, og gennemsøg alle mapper igen
+	DE	Datenbank löschen und alles neu durchsuchen
+	EN	Clear library and rescan everything
+	ES	Borrar la biblioteca y volver a examinar todo
+	FI	Tyhjennä kirjasto ja tarkista kaikki uudelleen
+	FR	Effacer la bibliothèque et tout analyser à nouveau
+	HE	ניקוי הספרייה וסריקה חוזרת של הכל
+	IT	Svuota la libreria musicale e ripeti l'analisi completa
+	NL	Mediabibliotheek wissen en alles opnieuw scannen
+	NO	Tøm musikkbiblioteket og søk gjennom alt på nytt
+	PL	Wyczyść bibliotekę i przeszukaj wszystko ponownie
+	RU	Очистить медиатеку и пересканировать все
+	SV	Rensa biblioteket och sök igenom allt på nytt.
+	ZH_CN	把现有的音乐库删除然后重新进行扫描
+
+SETUP_STANDARDRESCAN
+	CS	Hledat nové a změněné mediální soubory
+	DA	Søg efter nye og ændrede mediefiler
+	DE	Nach neuen und veränderten Mediendateien suchen
+	EN	Look for new and changed media files
+	ES	Buscar archivos multimedia nuevos y cambiados
+	FI	Etsi uusia ja muuttuneita mediatiedostoja
+	FR	Rechercher les fichiers multimédias ajoutés ou modifiés
+	HE	חיפוש פריטי מוסיקה חדשים ושהשתנו
+	IT	Cerca file multimediali nuovi e modificati
+	NL	Nieuwe en gewijzigde mediabestanden zoeken
+	NO	Søk etter nye og endrede mediefiler
+	PL	Wyszukaj nowe i zmienione pliki multimedialne
+	RU	Поиск новых и измененных файлов мультимедиа
+	SV	Sök efter nya eller ändrade mediefiler
+	ZH_CN	扫描时只寻找新的或已更改的音乐
+
+SETUP_PLAYLISTRESCAN
+	CS	Pouze znovu prohledat seznamy skladeb
+	DA	Gennemsøg kun afspilningslister igen
+	DE	Nur Wiedergabelisten durchsuchen
+	EN	Only rescan playlists
+	ES	Solo volver a examinar listas de reproducción
+	FI	Tarkista uudelleen vain soittoluettelot
+	FR	Répertorier seulement les listes de lecture
+	HE	סריקה חוזרת של רשימות השמעה בלבד
+	IT	Ripeti analisi solo delle playlist
+	NL	Alleen afspeellijsten opnieuw scannen
+	NO	Bare søk på nytt etter spillelister
+	PL	Przeszukaj ponownie tylko listy odtwarzania
+	RU	Повтор сканирования только плей-листов
+	SV	Sök bara igenom spellistorna på nytt
+	ZH_CN	重新扫描播放表而已。
+
+RESCANNING
+	CS	Logitech Media Server znovu prohledává vaši knihovnu médií.
+	DA	Logitech Media Server gennemsøger nu dit mediebibliotek igen.
+	DE	Logitech Media Server durchsucht Ihre Medienbibliothek erneut.
+	EN	Logitech Media Server is now rescanning your Media Library.
+	ES	Logitech Media Server está volviendo a examinar la biblioteca multimedia.
+	FI	Logitech Media Server tarkistaa mediakirjastoasi uudelleen.
+	FR	Le Logitech Media Server analyse maintenant la bibliothèque multimédia.
+	HE	השרת מבצע סריקה חוזרת של ספריית המוסיקה שלך.
+	IT	Logitech Media Server sta analizzando nuovamente la libreria multimediale.
+	JA	サーバーは音楽ライブラリーを再スキャンしています。
+	NL	Logitech Media Server is nu jouw mediabibliotheek opnieuw aan het scannen.
+	NO	Logitech Media Server søker gjennom mediebiblioteket.
+	PL	Program Logitech Media Server ponownie przeszukuje bibliotekę multimedialną.
+	PT	Logitech Media Server está a analisar o arquivo de músicas.
+	RU	Logitech Media Server выполняет повторное сканирование библиотеки мультимедиа.
+	SV	Logitech Media Server söker nu igenom ditt mediebibliotek igen.
+	ZH_CN	服务器正在重新扫描您的音乐库。
+
+RESCANNING_SHORT
+	CS	Nové prohledávání knihovny médií...
+	DA	Gennemsøger mediebibliotek igen...
+	DE	Medienbibliothek wird durchsucht...
+	EN	Rescanning Media Library...
+	ES	Volviendo a examinar la biblioteca multimedia...
+	FI	Mediakirjastoa tarkistetaan uudelleen...
+	FR	Nouvelle analyse de la bibliothèque multimédia en cours...
+	HE	סריקה חוזרת של ספריית המוסיקה...
+	IT	Nuova analisi della libreria multimediale in corso...
+	NL	Mediabibliotheek wordt opnieuw gescand...
+	NO	Søker gjennom mediebiblioteket på nytt...
+	PL	Ponowne przeszukiwanie biblioteki multimedialnej...
+	RU	Повторное сканирование библиотеки мультимедиа...
+	SV	Söker igenom mediebibliotek igen...
+	ZH_CN	重新扫描音乐库中...
+
+SCAN_ABORTED
+	CS	Prohledávání bylo přerušeno. Chcete-li mít plný přístup ke své knihovně médií, musíte spustit nové prohledávání.
+	DA	Gennemsøgningen er afbrudt. Du skal foretage gennemsøgningen en gang til for at få fuld adgang til biblioteket.
+	DE	Der Scan wurde abgebrochen. Beachten Sie, dass Sie die Suche wiederholen müssen, um vollständigen Zugriff auf Ihre Medienbibliothek zu erhalten.
+	EN	The scan has been aborted. Please note that you'll have to re-run a scan to get full access to your media library.
+	ES	Se ha cancelado el examen. Tenga en cuenta que para tener acceso completo a la biblioteca multimedia deberá volver a ejecutar un examen.
+	FI	Tarkistus keskeytettiin. Huomaa, että tarkistus täytyy suorittaa uudelleen, jotta voit käyttää mediakirjaston kaikkia toimintoja.
+	FR	L'analyse a été interrompue. Notez que vous devrez lancer une nouvelle analyse pour obtenir l'accès complet à votre bibliothèque multimédia.
+	IT	L'analisi è stata annullata. È necessario eseguire di nuovo un'analisi per avere accesso completo alla libreria multimediale.
+	NL	De scan is afgebroken. Voer de scan opnieuw uit om volledige toegang tot jouw mediabibliotheek te krijgen.
+	NO	Søket ble avbrutt. Du må kjøre søket på nytt for å få full tilgang til mediebiblioteket.
+	PL	Przeszukiwanie zostało przerwane. Należy pamiętać, że w celu uzyskania pełnego dostępu do biblioteki multimediów trzeba będzie ponownie uruchomić przeszukiwanie.
+	RU	Сканирование было прервано. Для полного доступа к библиотеке мультимедиа следует повторить сканирование.
+	SV	Sökningen har avbrutits. Observera att du måste göra en ny sökning innan du får full tillgång till mediebiblioteket.
+
+SETUP_SCREENSAVER
+	CS	Spořič obrazovky při přehrávání
+	DA	Pauseskærm når der spilles
+	DE	Bildschirmschoner (Wiedergabe)
+	EN	Screensaver when playing
+	ES	Protector de pantalla cuando se reproduce
+	FI	Näytönsäästäjä toiston aikana
+	FR	Ecran de veille (lecture)
+	HE	שומר מסך בעת השמעת מוסיקה
+	IT	Screen saver durante la riproduzione
+	JA	スクリーンセーバー
+	NL	Screensaver tijdens afspelen
+	NO	Skjermsparer ved avspilling
+	PL	Wygaszacz ekranu podczas odtwarzania
+	PT	Protecção de Ecrã
+	RU	Экранная заставка при воспроизведении
+	SV	Skärmsläckare vid uppspelning
+	ZH_CN	屏幕保护程序（播放时）
+
+SETUP_SCREENSAVER_ABBR
+	CS	Během přehrávání
+	DA	Under afspilning
+	DE	Bei Wiedergabe
+	EN	When Playing
+	ES	Al reproducir
+	FI	Toistettaessa
+	FR	Pendant la lecture
+	IT	Durante la riproduzione
+	NL	Tijdens afspelen
+	NO	Ved avspilling
+	PL	Podczas odtwarzania
+	RU	При воспроизведении
+	SV	Vid uppspelning
+
+SETUP_OFFSAVER
+	CS	Spořič obrazovky při vypnutí
+	DA	Pauseskærm når afspilleren er slukket
+	DE	Bildschirmschoner (Aus)
+	EN	Screensaver when off
+	ES	Protector de pantalla cuando está apagado
+	FI	Näytönsäästäjä, kun pois päältä
+	FR	Ecran de veille (éteint)
+	HE	שומר מסך במצב כבוי
+	IT	Screen saver se spento
+	NL	Screensaver wanneer uit
+	NO	Skjermsparer når avskrudd
+	PL	Wygaszacz ekranu po wyłączeniu
+	RU	Экранная заставка при выкл.
+	SV	Skärmsläckare i avstängt läge
+	ZH_CN	屏幕保护程序（关机时）
+
+SETUP_OFFSAVER_ABBR
+	CS	Při vypnutí
+	DA	Når den er slukket
+	DE	Wenn aus
+	EN	When Off
+	ES	Al apagar
+	FI	Laitteen ollessa pois päältä
+	FR	En état éteint
+	IT	Se disattivato
+	NL	Wanneer uit
+	NO	Når av
+	PL	Po wyłączeniu
+	RU	Когда выключен
+	SV	I avstängt läge
+
+SETUP_IDLESAVER
+	CS	Spořič obrazovky při zastavení
+	DA	Pauseskærm når afspilningen er stoppet
+	DE	Bildschirmschoner (angehalten)
+	EN	Screensaver when stopped
+	ES	Protector de pantalla en detención
+	FI	Näytönsäästäjä pysäytettynä
+	FR	Ecran de veille (arrêté)
+	HE	שומר מסך בעת עצירת הפעולה
+	IT	Screen saver per riproduzione interrotta
+	NL	Screensaver wanneer gestopt
+	NO	Skjermsparer når stoppet
+	PL	Wygaszacz ekranu po zatrzymaniu
+	RU	Экранная заставка при остановке
+	SV	Skärmsläckare i stoppat läge
+	ZH_CN	屏幕保护程序（停止播放时）
+
+SETUP_IDLESAVER_ABBR
+	CS	Po zastavení
+	DA	Når den er stoppet
+	DE	Bei Pause
+	EN	When Stopped
+	ES	Al detener
+	FI	Keskeytettynä
+	FR	A l'arrêt
+	IT	Quando la riproduzione è interrotta
+	NL	Wanneer gestopt
+	NO	Ved stopp
+	PL	Po zatrzymaniu
+	RU	При остановке
+	SV	I stoppat läge
+
+SETUP_ALARMSAVER
+	CS	Spořič obrazovky při spuštění alarmu
+	DA	Pauseskærm når vækkeuret ringer
+	DE	Bildschirmschoner bei Alarmwiedergabe
+	EN	Screensaver when alarm is playing
+	ES	Protector de pantalla cuando se reproduce alarma
+	FI	Näytönsäästäjä hälytyksen aikana
+	FR	Ecran de veille (alarme)
+	IT	Screen saver quando suona la sveglia
+	NL	Screensaver tijdens wekker
+	NO	Skjermsparer når alarmen ringer
+	PL	Wygaszacz ekranu podczas odtwarzania alarmu
+	RU	Экранная заставка при звучании будильника
+	SV	Skärmsläckare när alarmet är i gång
+
+SETUP_ALARMSAVER_ABBR
+	CS	Během alarmu
+	DA	Når vækkeuret ringer
+	DE	Während Alarm
+	EN	During Alarm
+	ES	Durante alarma
+	FI	Hälytyksen aikana
+	FR	Lors d'une alarme
+	IT	Durante la sveglia
+	NL	Tijdens wekker
+	NO	Ved alarm
+	PL	Podczas alarmu
+	RU	Во время работы будильника
+	SV	Vid alarm
+
+SCREENSAVER_JUMP_BACK_NAME
+	CS	Právě hraje
+	DA	Nu spiller
+	DE	Aktueller Titel
+	EN	Now Playing
+	ES	Reproduciendo
+	FI	Nyt soi
+	FR	Lecture en cours
+	HE	מושמע כעת
+	IT	Riproduzione in corso
+	JA	再生中
+	NL	Speelt Nu
+	NO	Spilles nå
+	PL	Teraz odtwarzane
+	PT	A tocar...
+	RU	Воспроизводится
+	SV	Nu spelas
+	ZH_CN	播放中
+
+SCREENSAVER_JUMP_TO_NOW_PLAYING
+	CS	Přejít na "Právě hraje"
+	DA	Gå til Nu spiller
+	DE	In 'Aktuelle Wiedergabe' wechseln
+	EN	Jump To Now Playing
+	ES	Ir a reproducción actual
+	FI	Hyppää kohtaan Nyt soi
+	FR	Accéder à Lecture en cours
+	IT	Passa ai brani in corso di riproduzione
+	NL	Ga naar Speelt Nu
+	NO	Hopp til Spilles nå
+	PL	Przejdź do teraz odtwarzanych
+	RU	Перейти к экрану "Воспроизводится"
+	SV	Hoppa till Nu spelas
+
+SCREENSAVER_NONE
+	CS	Žádný
+	DA	Ingen
+	DE	Keiner
+	EN	None
+	ES	Ninguno
+	FI	Ei mitään
+	FR	Aucun
+	HE	ללא
+	IT	Nessuno
+	NL	Geen
+	NO	Ingen
+	PL	Brak
+	RU	Нет
+	SV	Ingen
+	ZH_CN	无
+
+SETUP_SHOWBUFFERFULLNESS
+	CS	Zobrazit kompletní vyrovnávací paměť
+	DA	Vis størrelse af buffer
+	DE	Puffer-Füllstatus anzeigen
+	EN	Show Buffer Fullness
+	ES	Mostrar nivel del búfer
+	FI	Näytä puskurin kylläisyys
+	FR	Affichage état tampon
+	HE	הצגת מידת התפוסה במאגר
+	IT	Mostra riempimento del buffer
+	JA	バッファー使用状態を表示する
+	NL	Bufferniveau tonen
+	NO	Vis hvor full bufferen er
+	PL	Pokaż zapełnienie bufora
+	RU	Показать заполнение буфера
+	SV	Visa storlek för buffert
+	ZH_CN	显示缓冲存储器的丰满度
+
+SETUP_USERNAME
+	CS	Uživatelské jméno
+	DA	Brugernavn
+	DE	Benutzername
+	EN	Username
+	ES	Nombre de usuario
+	FI	Käyttäjätunnus
+	FR	Nom d'utilisateur
+	HE	שם משתמש
+	IT	Nome utente
+	JA	ユーザー名
+	NL	Gebruikersnaam
+	NO	Brukernavn
+	PL	Nazwa użytkownika
+	PT	Utilizador
+	RU	Имя пользователя
+	SV	Användarnamn
+	ZH_CN	用户名
+
+SETUP_PASSWORD
+	CS	Heslo
+	DA	Adgangskode
+	DE	Kennwort
+	EN	Password
+	ES	Contraseña
+	FI	Salasana
+	FR	Mot de passe
+	HE	סיסמה
+	IT	Password
+	JA	パスワード
+	NL	Wachtwoord
+	NO	Passord
+	PL	Hasło
+	PT	Palavra Chave
+	RU	Пароль
+	SV	Lösenord
+	ZH_CN	密码
+
+LANGUAGE
+	CS	Jazyk
+	DA	Sprog
+	DE	Sprache
+	EN	Language
+	ES	Idioma
+	FI	Kieli
+	FR	Langue
+	HE	שפה
+	IT	Lingua
+	JA	言語
+	NL	Taal
+	NO	Språk
+	PL	Język
+	PT	Idioma
+	RU	Язык
+	SV	Språk
+	ZH_CN	语言
+
+PLAYER
+	CS	Přehrávač
+	DA	Afspiller
+	DE	Player
+	EN	Player
+	ES	Reproductor
+	FI	Soitin
+	FR	Platine
+	HE	נגן
+	IT	Lettore
+	JA	プレーヤー
+	NL	Muziekspeler
+	NO	Spiller
+	PL	Odtwarzacz
+	PT	Cliente
+	RU	Плеер
+	SV	Spelare
+	ZH_CN	播放机
+
+PLAYERS
+	CS	Přehrávače
+	DA	Afspillere
+	DE	Player
+	EN	Players
+	ES	Reproductores
+	FI	Soittimet
+	FR	Platines
+	IT	Lettori
+	NL	Muziekspelers
+	NO	Spillere
+	PL	Odtwarzacze
+	RU	Плееры
+	SV	Spelare
+
+REW
+	CS	Převinout zpět
+	DA	Spol tilbage
+	DE	Zurückspulen
+	EN	Rewind
+	ES	Rebobinar
+	FI	Takaisinkelaus
+	FR	Retour rapide
+	HE	החזרה לאחור
+	IT	Riavvolgi
+	JA	巻戻し
+	NL	Terugspoelen
+	NO	Spol tilbake
+	PL	Przewiń do tyłu
+	PT	Recuo Rápido
+	RU	Перемотка назад
+	SV	Snabbspola bakåt
+	ZH_CN	到带
+
+PLAY
+	CS	Přehrát
+	DA	Afspil
+	DE	Wiedergabe
+	EN	Play
+	ES	Reproducir
+	FI	Toisto
+	FR	Lecture
+	HE	הפעלה
+	IT	Riproduci
+	JA	再生
+	NL	Afspelen
+	NO	Spill av
+	PL	Odtwórz
+	PT	Tocar
+	RU	Воспроизвести
+	SV	Spela
+	ZH_CN	播放
+
+PLAY_THIS_SONG
+	CS	Přehrát tuto skladbu
+	DA	Afspil dette nummer
+	DE	Diesen Titel wiedergeben
+	EN	Play this Song
+	ES	Reproducir esta canción
+	FI	Soita tämä kappale
+	FR	Lire ce morceau
+	HE	השמעת שיר זה
+	IT	Riproduci questo brano
+	JA	この曲を再生する
+	NL	Dit nummer afspelen
+	NO	Spill denne sangen
+	PL	Odtwórz ten utwór
+	PT	Tocar esta Música
+	RU	Воспроизвести эту песню
+	SV	Spela upp den här låten
+	ZH_CN	播放此曲
+
+PAUSE
+	CS	Pozastavit
+	DA	Pause
+	DE	Pause
+	EN	Pause
+	ES	Pausa
+	FI	Tauko
+	FR	Pause
+	HE	השהייה
+	IT	Pausa
+	JA	一時停止
+	NL	Pauzeren
+	NO	Pause
+	PL	Wstrzymaj
+	PT	Pausar
+	RU	Пауза
+	SV	Paus
+	ZH_CN	暂停
+
+STOP
+	CS	Zastavit
+	DA	Stop
+	DE	Stopp
+	EN	Stop
+	ES	Detener
+	FI	Pysäytä
+	FR	Arrêt
+	HE	עצור
+	IT	Arresta
+	JA	停止
+	NL	Stoppen
+	NO	Stopp
+	PL	Zatrzymaj
+	PT	Parar
+	RU	Стоп
+	SV	Stopp
+	ZH_CN	停止
+
+STOPPED
+	CS	Zastaveno
+	DA	Stoppet
+	DE	Angehalten
+	EN	Stopped
+	ES	Detenido
+	FI	Pysäytetty
+	FR	Arrêté
+	HE	נעצר
+	IT	Arrestato
+	JA	停止
+	NL	Gestopt
+	NO	Stoppet
+	PL	Zatrzymane
+	PT	Parado
+	RU	Остановлено
+	SV	Stoppad
+	ZH_CN	已停止
+
+REPEAT
+	CS	Opakovat
+	DA	Gentag
+	DE	Wiederholen
+	EN	Repeat
+	ES	Repetir
+	FI	Toista
+	FR	Répéter
+	HE	השמעה חוזרת
+	IT	Ripetizione
+	JA	リピート
+	NL	Herhalen
+	NO	Gjenta
+	PL	Powtórz
+	PT	Repetir
+	RU	Повтор
+	SV	Repetera
+	ZH_CN	重复
+
+ONE
+	CS	Jeden
+	DA	en
+	DE	Ein
+	EN	one
+	ES	uno
+	FI	yksi
+	FR	un
+	HE	אחד
+	IT	uno
+	JA	1曲
+	NL	één
+	NO	én
+	PL	jeden
+	PT	uma
+	RU	один
+	SV	ett
+	ZH_CN	一曲
+
+ALL
+	CS	vše
+	DA	alle
+	DE	Alle
+	EN	all
+	ES	todo
+	FI	kaikki
+	FR	tous
+	HE	הכל
+	IT	tutti
+	JA	全て
+	NL	alle
+	NO	alle
+	PL	wszystko
+	PT	todas
+	RU	все
+	SV	Alla
+	ZH_CN	全部
+
+OFF
+	CS	vypnuto
+	DA	fra
+	DE	Aus
+	EN	off
+	ES	apagado
+	FI	pois päältä
+	FR	éteint
+	HE	כבוי
+	IT	disattivato
+	JA	オフ
+	NL	uit
+	NO	av
+	PL	wył.
+	PT	não
+	RU	Выкл
+	SV	av
+	ZH_CN	熄机
+
+ON
+	CS	zapnuto
+	DA	til
+	DE	Ein
+	EN	on
+	ES	encendido
+	FI	päällä
+	FR	allumé
+	HE	מופעל
+	IT	attivato
+	JA	オン
+	NL	aan
+	NO	på
+	PL	wł.
+	PT	sim
+	RU	Вкл.
+	SV	på
+	ZH_CN	开机
+
+ADD
+	CS	Přidat
+	DA	Tilføj
+	DE	Hinzufügen
+	EN	Add
+	ES	Agregar
+	FI	Lisää
+	FR	Ajouter
+	HE	הוספה
+	IT	Aggiungi
+	JA	加える
+	NL	Toevoegen
+	NO	Legg til
+	PL	Dodaj
+	PT	Adicionar
+	RU	Добавить
+	SV	Lägg till
+	ZH_CN	列入
+
+PLAY_NEXT
+	CS	Přehrát další
+	DA	Spil næste
+	DE	Als nächstes wiedergeben
+	EN	Play Next
+	ES	Reproducir a continuación
+	FI	Soita seuraava
+	FR	Lire à la suite
+	IT	Brano successivo
+	NL	Volgende afspelen
+	NO	Spill av neste
+	PL	Odtwórz następny
+	RU	След. дорожка
+	SV	Spela härnäst
+
+SHUFFLE
+	CS	Náhodně
+	DA	Bland
+	DE	Zufall
+	EN	Shuffle
+	ES	Orden aleatorio
+	FI	Sekoitus
+	FR	Mélanger
+	HE	סדר אקראי
+	IT	Riproduzione casuale
+	JA	ランダム
+	NL	Willekeurig
+	NO	Tilfeldig rekkefølge
+	PL	Losowo
+	PT	Aleatório
+	RU	Перемешивание
+	SV	Blanda
+	ZH_CN	随机抽样
+
+SHUFFLE_ON_SONGS
+	CS	Náhodně seřadit skladby
+	DA	Vilkårlig rækkefølge af numre
+	DE	Zufällige Titelreihenfolge
+	EN	Shuffle by Song
+	ES	Orden aleatorio por canción
+	FI	Sekoita kappaleen mukaan
+	FR	Mélanger par morceau
+	HE	סידור אקראי לפי שיר
+	IT	Riproduzione casuale per brano
+	JA	トラックをランダムにする
+	NL	Willekeurig afspelen op nummer
+	NO	Tilfeldige spor
+	PL	Losowo według utworu
+	PT	Misturar Playlist por Música
+	RU	Перемешать песни
+	SV	Blanda efter låt
+	ZH_CN	由歌曲随机抽样
+
+SHUFFLE_ON_ALBUMS
+	CS	Náhodně seřadit podle alba
+	DA	Vilkårlig rækkefølge af album
+	DE	Zufällige Albumreihenfolge
+	EN	Shuffle by Album
+	ES	Orden aleatorio por álbum
+	FI	Sekoita levyn mukaan
+	FR	Mélanger par album
+	HE	סידור אקראי לפי אלבום
+	IT	Riproduzione casuale per album
+	JA	アルバムをランダムにする
+	NL	Willekeurig afspelen op album
+	NO	Tilfeldige album
+	PL	Losowo według albumów
+	PT	Misturar Playlist por Álbum
+	RU	Перемешать по альбомам
+	SV	Blanda album
+	ZH_CN	由专辑随机抽样
+
+SHUFFLE_ON
+	CS	Náhodně seřadit seznam skladeb
+	DA	Tilfældig rækkefølge
+	DE	Wiedergabeliste mischen
+	EN	Shuffle Playlist
+	ES	Aplicar orden aleatorio a listas de reproducción
+	FI	Sekoita soittoluettelo
+	FR	Mélanger la liste de lecture
+	HE	סידור אקראי של רשימת ההשמעה
+	IT	Riproduzione casuale attiva
+	JA	ランダム プレイリスト
+	NL	Willekeurig afspelen aan
+	NO	Tilfeldig rekkefølge
+	PL	Losowo - lista odtwarzania
+	PT	Mistura de Playist Ligada
+	RU	Перемешать плей-лист
+	SV	Blanda spellista
+	ZH_CN	将播方表随机抽样
+
+SHUFFLE_OFF
+	CS	Neřadit seznam skladeb náhodně
+	DA	Bland ikke numrene på afspilningslisten
+	DE	Wiedergabeliste nicht mischen
+	EN	Don't Shuffle Playlist
+	ES	No aplicar orden aleatorio a listas de reproducción
+	FI	Älä sekoita soittoluetteloa
+	FR	Ne pas mélanger la liste de lecture
+	HE	ללא סידור אקראי של רשימת ההשמעה
+	IT	Riproduzione casuale attiva
+	JA	プレイリストをランダムにしない
+	NL	Willekeurig afspelen uit
+	NO	Tilfeldig rekkefølge av
+	PL	Nie odtwarzaj losowo list odtwarzania
+	PT	Mistura de Playlist Desligada
+	RU	Не перемешивать плей-лист
+	SV	Blanda inte spellistan
+	ZH_CN	不将播方表随机抽样
+
+ENABLED
+	CS	Povoleno
+	DA	Aktiveret
+	DE	Aktiviert
+	EN	Enabled
+	ES	Activado
+	FI	Käytössä
+	FR	Activé
+	HE	מופעל
+	IT	Abilitato
+	JA	有効
+	NL	Ingeschakeld
+	NO	Aktivert
+	PL	Włączony
+	RU	Включено
+	SV	Aktiverat
+	ZH_CN	启动
+
+DISABLED
+	CS	Zakázáno
+	DA	Deaktiveret
+	DE	Deaktiviert
+	EN	Disabled
+	ES	Desactivado
+	FI	Ei käytössä
+	FR	Désactivé
+	HE	מושבת
+	IT	Disattivato
+	JA	無効
+	NL	Uitgeschakeld
+	NO	Deaktivert
+	PL	Wyłączone
+	RU	Отключено
+	SV	Avaktiverat
+	ZH_CN	撤销
+
+SAVE_PLAYLIST
+	CS	Uložit seznam skladeb
+	DA	Gem afspilningsliste
+	DE	Wiedergabeliste speichern
+	EN	Save Playlist
+	ES	Guardar lista de reproducción
+	FI	Tallenna soittoluettelo
+	FR	Enregistrer la liste de lecture
+	HE	שמירת רשימת ההשמעה
+	IT	Salva playlist
+	JA	プレイリストを保存する
+	NL	Afspeellijst opslaan
+	NO	Lagre spilleliste
+	PL	Zapisz listę odtwarzania
+	RU	Сохранить плей-лист
+	SV	Spara spellista
+	ZH_CN	保存播放表
+
+CLEAR_PLAYLIST
+	CS	Vyčistit seznam skladeb
+	DA	Ryd afspilningsliste
+	DE	Wiedergabeliste leeren
+	EN	Clear Playlist
+	ES	Borrar lista de reproducción
+	FI	Tyhjennä soittoluettelo
+	FR	Vider la liste de lecture
+	HE	ניקוי רשימת השמעה
+	IT	Svuota playlist
+	JA	プレイリストをクリア
+	NL	Afspeellijst wissen
+	NO	Tøm spillelisten
+	PL	Wyczyść listę odtwarzania
+	PT	Limpar Playlist
+	RU	Очистить плей-лист
+	SV	Rensa spellista
+	ZH_CN	清除播放表
+
+SHOW_ARTWORK_SINGLE
+# SLT: please use singular here - this is being used in cases where we refer to the one single cover art of an album
+	CS	Zobrazit obal alba
+	DA	Vis albumcovere
+	DE	Plattenhülle anzeigen
+	EN	Show Artwork
+	ES	Mostrar carátula de álbum
+	FI	Näytä kansitaide
+	FR	Afficher la pochette
+	IT	Mostra copertina
+	NL	Albumhoes weergeven
+	NO	Vis albumomslag
+	PL	Pokaż okładkę
+	RU	Показать обложку
+	SV	Visa albumomslag
+
+VOLUME
+	CS	Hlasitost
+	DA	Lydstyrke
+	DE	Lautstärke
+	EN	Volume
+	ES	Volumen
+	FI	Äänenvoimakkuus
+	FR	Volume
+	HE	עוצמת קול
+	IT	Volume
+	JA	ボリューム
+	NL	Volume
+	NO	Volum
+	PL	Głośność
+	PT	Volume
+	RU	Громкость
+	SV	Volym
+	ZH_CN	音量
+
+TREBLE
+	CS	Výšky
+	DA	Diskant
+	DE	Höhen
+	EN	Treble
+	ES	Agudos
+	FI	Diskantti
+	FR	Aigus
+	HE	טרבל
+	IT	Alti
+	JA	高音
+	NL	Treble
+	NO	Diskant
+	PL	Wysokie tony
+	PT	Agudos
+	RU	Высокие частоты
+	SV	Diskant
+	ZH_CN	高音
+
+BASS
+	CS	Hloubky
+	DA	Bas
+	DE	Tiefen
+	EN	Bass
+	ES	Graves
+	FI	Basso
+	FR	Graves
+	HE	בסים
+	IT	Bassi
+	JA	低音
+	NL	Bas
+	NO	Bass
+	PL	Niskie tony
+	PT	Graves
+	RU	Низкие частоты
+	SV	Bas
+	ZH_CN	低音
+
+FIXED_VOLUME
+	CS	Pevně stanovená hlasitost
+	DA	Fast lydstyrke
+	DE	Festgelegte Lautstärke
+	EN	Fixed Volume
+	ES	Volumen fijo
+	FI	Kiinteä äänenvoimakkuus
+	FR	Volume fixé
+	IT	Volume fisso
+	NL	Vast volume
+	NO	Fast volum
+	PL	Stała głośność
+	RU	Фиксированная громкость
+	SV	Fast enhet
+
+FIXED_VOLUME_100
+	CS	Pevně stanovená hlasitost 100%
+	DA	Lydstyrken er fast 100 %
+	DE	Lautstärke auf 100 % festgelegt
+	EN	Fixed Volume 100%
+	ES	Volumen fijo 100%
+	FI	Kiinteä äänenvoimakkuus 100 %
+	FR	Volume fixé à 100 %
+	IT	Volume fisso 100%
+	NL	Volume vast op 100%
+	NO	Fast volum 100 %
+	PL	Stała głośność 100%
+	RU	Фиксированный объем 100 %
+	SV	Fast enhet 100 %
+
+STEREOXL
+	CS	StereoXL
+	DA	StereoXL
+	DE	StereoXL
+	EN	StereoXL
+	ES	StereoXL
+	FI	StereoXL
+	FR	StereoXL
+	IT	StereoXL
+	NL	StereoXL
+	NO	StereoXL
+	PL	StereoXL
+	RU	Режим StereoXL
+	SV	StereoXL
+
+BALANCE
+	EN	Balance
+	FR	Balance
+
+PITCH
+	CS	Tón
+	DA	Tonehøjde
+	DE	Tonhöhe
+	EN	Pitch
+	ES	Tono
+	FI	Sävelkorkeus
+	FR	Voix
+	HE	גובה צליל
+	IT	Tono
+	JA	ピッチ
+	NL	Toonhoogte
+	NO	Tonehøyde
+	PL	Wysokość tonu
+	RU	Высота звука
+	SV	Tonhöjd
+	ZH_CN	音调
+
+TEXTSIZE
+	CS	Velikost textu
+	DA	Tekststørrelse
+	DE	Textgröße
+	EN	Text Size
+	ES	Tamaño de texto
+	FI	Tekstin koko
+	FR	Taille du texte
+	HE	גודל טקסט
+	IT	Dimensione testo
+	JA	テキストサイズ
+	NL	Tekstgrootte
+	NO	Tekststørrelse
+	PL	Rozmiar tekstu
+	PT	Tamanho do Texto
+	RU	Размер текста
+	SV	Textstorlek
+	ZH_CN	字体大小
+
+OFFDISPLAYSIZE
+	CS	Velikost textu v pohotovosti
+	DA	Tekststørrelse ved standby
+	DE	Textgröße im Standbymodus
+	EN	Standby Text Size
+	ES	Tamaño de texto para modo de espera
+	FI	Tekstin koko valmiustilassa
+	FR	Taille du texte en veille
+	HE	גודל טקסט במצב המתנה
+	IT	Dimensione del testo in standby
+	JA	スタンドバイ状態でのテキストサイズ
+	NL	Tekstgrootte in stand-by
+	NO	Tekststørrelse i hvilemodus
+	PL	Rozmiar tekstu w trybie gotowości
+	PT	Tamanho do Texto ao Desligar
+	RU	Размер текста в режиме ожидания
+	SV	Textstorlek i viloläge
+	ZH_CN	后备字体大小
+
+LARGE
+	CS	Velký
+	DA	Stor
+	DE	Groß
+	EN	Large
+	ES	Grande
+	FI	Suuri
+	FR	Grand
+	HE	גדול
+	IT	Grande
+	JA	大
+	NL	Groot
+	NO	Stor
+	PL	Duży
+	PT	Grande
+	RU	Крупный
+	SV	Stor
+	ZH_CN	大
+
+SMALL
+	CS	Malé
+	DA	Lille
+	DE	Klein
+	EN	Small
+	ES	Pequeño
+	FI	Pieni
+	FR	Petit
+	HE	קטן
+	IT	Piccolo
+	JA	小
+	NL	Klein
+	NO	Liten
+	PL	Mały
+	PT	Pequeno
+	RU	Маленький
+	SV	Liten
+	ZH_CN	小
+
+MEDIUM
+	CS	Střední
+	DA	Mellem
+	DE	Mittel
+	EN	Medium
+	ES	Medio
+	FI	Normaali
+	FR	Moyenne
+	HE	בינוני
+	IT	Medio
+	JA	中
+	NL	Gemiddeld
+	NO	Middels
+	PL	Średni
+	RU	Средний
+	SV	Medel
+	ZH_CN	中
+
+HUGE
+	CS	Rozsáhlý
+	DA	Meget stor
+	DE	Sehr Groß
+	EN	Huge
+	ES	Enorme
+	FI	Valtava
+	FR	Très grand
+	HE	ענק
+	IT	Molto grande
+	JA	特大
+	NL	Enorm
+	NO	Enorm
+	PL	Bardzo duży
+	RU	Очень большой
+	SV	Enorm
+	ZH_CN	特大
+
+NONE
+	CS	Žádná
+	DA	Ingen
+	DE	Keine
+	EN	None
+	ES	Ninguno
+	FI	Ei mitään
+	FR	Aucun
+	HE	ללא
+	IT	Nessuno
+	NL	Geen
+	NO	Ingen
+	PL	Brak
+	RU	Нет
+	SV	Inget
+	ZH_CN	无
+
+LOW
+	CS	Nízký
+	DA	Lav
+	DE	Niedrig
+	EN	Low
+	ES	Baja
+	FI	Heikko
+	FR	Faible
+	IT	Bassa
+	NL	Laag
+	NO	Lav
+	PL	Niski
+	RU	Низкий
+	SV	Dålig
+
+HIGH
+	CS	Vysoká
+	DA	Høj
+	DE	Hoch
+	EN	High
+	ES	Alta
+	FI	Suuri
+	FR	Elevé
+	HE	גבוה
+	IT	Alta
+	NL	Hoog
+	NO	Høy
+	PL	Wysoki
+	RU	Высокий
+	SV	Högt
+	ZH_CN	高
+
+FULL
+	CS	Tučné
+	DA	Fuld
+	DE	Voll
+	EN	Full
+	ES	Gruesa
+	FI	Täynnä
+	FR	Plein
+	HE	מלא
+	IT	Spesso
+	NL	Vol
+	NO	Fullt
+	PL	Pełny
+	RU	Полный
+	SV	Full
+
+LIGHT
+# SLT: please use "Light" as in "light weight", not "illumination"
+	CS	Tenké
+	DA	Let
+	DE	Light
+	EN	Light
+	ES	Ligera
+	FI	Valo
+	FR	Léger
+	HE	דק
+	IT	Chiaro
+	NL	Licht
+	NO	Lett
+	PL	Lekki
+	RU	Светлый
+	SV	Lätt
+
+STANDARD
+	CS	Standardní
+	DA	Standard
+	DE	Standard
+	EN	Standard
+	ES	Estándar
+	FI	Standardi
+	FR	Standard
+	HE	רגיל
+	IT	Standard
+	NL	Standaard
+	NO	Standard
+	PL	Domyślny
+	RU	Стандартный
+	SV	Standard
+
+TITLEFORMAT
+	CS	Formát názvu skladby
+	DA	Titelformat for numre
+	DE	Titelformat
+	EN	Song Title Format
+	ES	Formato de título de canción
+	FI	Kappaleen nimen muoto
+	FR	Format du titre des morceaux
+	HE	תבנית שם שיר
+	IT	Formato titolo brano
+	JA	曲タイトルフォーマット
+	NL	Titelformaat
+	NO	Tittelformat
+	PL	Format tytułu utworu
+	PT	Nome Música
+	RU	Формат названия песни
+	SV	Låttitelformat
+	ZH_CN	歌曲标题格式
+
+CLEAR
+	CS	Vymazat
+	DA	Ryd
+	DE	Leeren
+	EN	Clear
+	ES	Borrar
+	FI	Tyhjennä
+	FR	Effacer
+	HE	נקה
+	IT	Svuota
+	JA	クリア
+	NL	Wissen
+	NO	Tøm
+	PL	Wyczyść
+	PT	Limpar
+	RU	Очистить
+	SV	Rensa
+	ZH_CN	清除
+
+SAVE
+	CS	Uložit
+	DA	Gem
+	DE	Speichern
+	EN	Save
+	ES	Guardar
+	FI	Tallenna
+	FR	Enregistrer
+	HE	שמור
+	IT	Salva
+	JA	保存
+	NL	Opslaan
+	NO	Lagre
+	PL	Zapisz
+	PT	Gravar
+	RU	Сохранить
+	SV	Spara
+	ZH_CN	保存
+
+RENAME
+	CS	Přejmenovat
+	DA	Omdøb
+	DE	Umbenennen
+	EN	Rename
+	ES	Cambiar nombre
+	FI	Nimeä uudelleen
+	FR	Renommer
+	HE	שינוי שם
+	IT	Rinomina
+	JA	名前の変更
+	NL	Hernoemen
+	NO	Gi nytt navn
+	PL	Zmień nazwę
+	PT	Mudar Nome
+	RU	Переименовать
+	SV	Byt namn
+	ZH_CN	易名
+
+NAME
+	CS	Název:
+	DA	Navn:
+	DE	Name:
+	EN	Name:
+	ES	Nombre:
+	FI	Nimi:
+	FR	Nom :
+	HE	שם:
+	IT	Nome:
+	NL	Naam:
+	NO	Navn:
+	PL	Nazwa:
+	RU	Имя:
+	SV	Namn:
+	ZH_CN	名：
+
+SAVED_PLAYLISTS
+	CS	Seznamy skladeb
+	DA	Afspilningslister
+	DE	Wiedergabelisten
+	EN	Playlists
+	ES	Listas de reproducción
+	FI	Soittoluettelot
+	FR	Listes de lecture
+	HE	רשימות השמעה
+	IT	Playlist
+	JA	保存されたプレイリスト
+	NL	Afspeellijsten
+	NO	Spillelister
+	PL	Listy odtwarzania
+	PT	Escolher por Playlists Guardadas
+	RU	Плей-листы
+	SV	Spellistor
+	ZH_CN	浏览播放表
+
+PLAYLISTDIR
+	CS	Složka uložených seznamů skladeb
+	DA	Mappe til gemte afspilningslister
+	DE	Ordner für Wiedergabelisten
+	EN	Saved Playlists Folder
+	ES	Carpeta de listas de reproducción guardadas
+	FI	Tallennettujen soittoluetteloiden kansio
+	FR	Dossier des listes de lecture
+	HE	תיקיית רשימות השמעה שמורות
+	IT	Cartella playlist salvate
+	JA	プレイリスト保存フォルダー
+	NL	Map met opgeslagen afspeellijsten
+	NO	Mappe med lagrede spillelister
+	PL	Folder zapisanych list odtwarzania
+	PT	Escolher Pasta para Playlists
+	RU	Папка "Сохраненные плей-листы"
+	SV	Mapp för spellistor
+	ZH_CN	播放表保存文件夹
+
+SAVED_THIS_PLAYLIST_AS
+	CS	Tento seznam skladeb uložen jako:\n\n%s
+	DA	Gemte afspilningslisten som:\n\n%s
+	DE	Wiedergabeliste gespeichert unter:\n\n%s
+	EN	Saved this playlist as:\n\n%s
+	ES	Esta lista de reproducción se ha guardado como:\n\n%s
+	FI	Soittoluettelo tallennettiin nimellä:\n\n%s
+	FR	Cette liste de lecture a été enregistrée en tant que :\n\n%s
+	IT	Playlist salvata come:\n\n%s
+	NL	Deze afspeellijst opgeslagen als:\n\n%s
+	NO	Lagret denne spillelisten som:\n\n%s
+	PL	Zapisano tę listę odtwarzania jako:\n\n%s
+	RU	Сохранить этот плей-лист как:\n\n%s
+	SV	Spellistan sparad som: \n\n%s
+
+UNTITLED
+	CS	Bez názvu
+	DA	Unavngivet
+	DE	Ohne Titel
+	EN	Untitled
+	ES	Sin título
+	FI	Nimetön
+	FR	Sans titre
+	HE	ללא שם
+	IT	Senza titolo
+	JA	タイトルなし
+	NL	Naamloos
+	NO	Ingen tittel
+	PL	Bez nazwy
+	PT	Sem Título
+	RU	Без названия
+	SV	Namnlös
+	ZH_CN	尚未标题
+
+REMOVE_FROM_PLAYLIST
+	CS	Odstranit ze seznamu skladeb
+	DA	Fjern fra afspilningsliste
+	DE	Aus Wiedergabeliste entfernen
+	EN	Remove from playlist
+	ES	Quitar de la lista de reproducción
+	FI	Poista soittoluettelosta
+	FR	Enlever de la liste de lecture
+	HE	הסרה מרשימת ההשמעה
+	IT	Rimuovi dalla playlist
+	JA	プレイリストから削除
+	NL	Uit afspeellijst verwijderen
+	NO	Fjern fra spillelisten
+	PL	Usuń z listy odtwarzania
+	PT	Remover da Playlist
+	RU	Удалить из плей-листа
+	SV	Ta bort från spellista
+	ZH_CN	从播放表中删除
+
+TRACK
+	CS	Skladba
+	DA	Nummer
+	DE	Titel
+	EN	Track
+	ES	Pista
+	FI	Raita
+	FR	Piste
+	HE	רצועה
+	IT	Brano
+	JA	トラック
+	NL	Nummer
+	NO	Spor
+	PL	Ścieżka
+	PT	Faixa
+	RU	Дорожка
+	SV	Spår
+	ZH_CN	音轨
+
+TRACK_NUMBER
+	CS	Číslo skladby
+	DA	Nummer
+	DE	Titelnummer
+	EN	Track Number
+	ES	Número de pista
+	FI	Raidan numero
+	FR	Numéro de piste
+	IT	Numero brano
+	NL	Nummer
+	NO	Spornummer
+	PL	Numer utworu
+	RU	Номер дорожки
+	SV	Spårnummer
+
+TITLE
+	CS	Název
+	DA	Titel
+	DE	Titel
+	EN	Title
+	ES	Título
+	FI	Kappale
+	FR	Titre
+	HE	שם
+	IT	Titolo
+	JA	タイトル
+	NL	Titel
+	NO	Tittel
+	PL	Tytuł
+	PT	Título
+	RU	Название
+	SV	Titel
+	ZH_CN	标题
+
+ARTIST
+	CS	Interpret
+	DA	Kunstner
+	DE	Interpret
+	EN	Artist
+	ES	Artista
+	FI	Artisti
+	FR	Artiste
+	HE	מבצע
+	IT	Artista
+	JA	アーチスト
+	NL	Artiest
+	NO	Artist
+	PL	Wykonawca
+	PT	Artista
+	RU	Исполнитель
+	SV	Artist
+	ZH_CN	艺人名
+
+COMPOSER
+	CS	Skladatel
+	DA	Komponist
+	DE	Komponist
+	EN	Composer
+	ES	Compositor
+	FI	Säveltäjä
+	FR	Compositeur
+	HE	מלחין
+	IT	Compositore
+	JA	作曲家
+	NL	Componist
+	NO	Komponist
+	PL	Kompozytor
+	PT	Compositor
+	RU	Композитор
+	SV	Kompositör
+	ZH_CN	作曲
+
+CONDUCTOR
+	CS	Dirigent
+	DA	Dirigent
+	DE	Dirigent
+	EN	Conductor
+	ES	Director
+	FI	Kapellimestari
+	FR	Chef d'orchestre
+	HE	מנצח
+	IT	Direttore
+	JA	指揮者
+	NL	Dirigent
+	NO	Dirigent
+	PL	Dyrygent
+	RU	Канал
+	SV	Dirigent
+	ZH_CN	指挥
+
+BAND
+	CS	Skupina/orchestr
+	DA	Band/orkester
+	DE	Band/Orchester
+	EN	Band/Orchestra
+	ES	Banda/Orquesta
+	FI	Yhtye/orkesteri
+	FR	Groupe/Orchestre
+	HE	להקה/תזמורת
+	IT	Gruppo/Orchestra
+	JA	バンド/オーケストラ
+	NL	Band/orkest
+	NO	Band/orkester
+	PL	Zespół/Orkiestra
+	PT	Banda/Orquestra
+	RU	Группа/Оркестр
+	SV	Band/Orkester
+	ZH_CN	乐队
+
+ALBUM
+	CS	Album
+	DA	Album
+	DE	Album
+	EN	Album
+	ES	Álbum
+	FI	Levy
+	FR	Album
+	HE	אלבום
+	IT	Album
+	JA	アルバム
+	NL	Album
+	NO	Album
+	PL	Album
+	PT	Álbum
+	RU	Альбом
+	SV	Album
+	ZH_CN	专辑
+
+DISC
+	CS	Disk
+	DA	Disk
+	DE	Disk
+	EN	Disc
+	ES	Disco
+	FI	Levy
+	FR	Disque
+	HE	תקליטור
+	IT	Disco
+	JA	ディスク
+	NL	Disc
+	NO	Disk
+	PL	Dysk
+	PT	Disco
+	RU	Диск
+	SV	Skiva
+	ZH_CN	光碟
+
+LENGTH
+	CS	Doba trvání
+	DA	Varighed
+	DE	Dauer
+	EN	Duration
+	ES	Duración
+	FI	Kesto
+	FR	Durée
+	HE	משך
+	IT	Durata
+	JA	長さ（時間）
+	NL	Duur
+	NO	Varighet
+	PL	Czas trwania
+	PT	Duração
+	RU	Продолжительность
+	SV	Varaktighet
+	ZH_CN	持久时间
+
+ALBUMLENGTH
+	CS	Doba trvání
+	DA	Varighed
+	DE	Dauer
+	EN	Duration
+	ES	Duración
+	FI	Kesto
+	FR	Durée
+	HE	משך
+	IT	Durata
+	JA	長さ（時間）
+	NL	Duur
+	NO	Varighet
+	PL	Czas trwania
+	PT	Duração
+	RU	Продолжительность
+	SV	Varaktighet
+	ZH_CN	持久时间
+
+TYPE
+	CS	Formát souboru
+	DA	Filformat
+	DE	Dateiformat
+	EN	File Format
+	ES	Formato de archivo
+	FI	Tiedostomuoto
+	FR	Format de fichier
+	HE	תבנית הקובץ
+	IT	Formato file
+	JA	ファイルフォーマット
+	NL	Bestandsformaat
+	NO	Filformat
+	PL	Format pliku
+	PT	Formato do Ficheiro
+	RU	Формат файла
+	SV	Filformat
+	ZH_CN	文件格式
+
+DIR
+	CS	Adresář
+	DA	Mappe
+	DE	Verzeichnis
+	EN	Directory
+	ES	Directorio
+	FI	Hakemisto
+	FR	Dossier
+	HE	ספרייה
+	IT	Directory
+	NL	Directory
+	NO	Katalog
+	PL	Katalog
+	RU	Каталог
+	SV	Mapp
+	ZH_CN	目录
+
+APE
+	CS	Monkey's Audio
+	DA	Monkey's Audio
+	DE	Monkey's Audio
+	EN	Monkey's Audio
+	ES	Monkey's Audio
+	FI	Monkey's Audio
+	FR	Monkey's Audio
+	HE	Monkey's Audio
+	IT	Monkey's Audio
+	NL	Monkey's Audio
+	NO	Monkey's Audio
+	PL	Monkey's Audio
+	RU	Monkey's Audio
+	SV	Monkey's Audio
+
+MP3
+	CS	MP3
+	DA	MP3
+	DE	MP3
+	EN	MP3
+	ES	MP3
+	FI	MP3
+	FR	MP3
+	HE	MP3
+	IT	MP3
+	NL	MP3
+	NO	Mp3
+	PL	MP3
+	RU	MP3
+	SV	mp3
+
+ALC
+	CS	Apple Lossless
+	DA	Apple Lossless
+	DE	Apple Lossless
+	EN	Apple Lossless
+	ES	Sin pérdidas de Apple
+	FI	Apple Lossless
+	FR	Apple Lossless
+	HE	Apple Lossless
+	IT	Apple Lossless
+	NL	Apple Lossless
+	NO	Apple Lossless
+	PL	Bezstratne Apple
+	RU	Apple Lossless
+	SV	Apple förlustfri
+
+ALCX
+	EN	Apple Lossless leading audio
+
+AAC
+	CS	AAC
+	DA	AAC
+	DE	AAC
+	EN	AAC
+	ES	AAC
+	FI	AAC
+	FR	AAC
+	IT	AAC
+	NL	AAC
+	NO	AAC
+	PL	AAC
+	RU	AAC
+	SV	AAC
+
+MP4
+	CS	MPEG-4
+	DA	MPEG-4
+	DE	MPEG-4
+	EN	MPEG-4
+	ES	MPEG-4
+	FI	MPEG-4
+	FR	MPEG-4
+	IT	MPEG-4
+	NL	MPEG-4
+	NO	MPEG-4
+	PL	MP4
+	RU	MPEG-4
+	SV	MPEG-4
+
+MP4X
+	EN	MPEG-4 leading audio
+
+SLS
+	CS	MPEG-4 SLS / HD-AAC
+	DA	MPEG-4 SLS / HD-AAC
+	DE	MPEG-4 SLS / HD-AAC
+	EN	MPEG-4 SLS / HD-AAC
+	ES	MPEG-4 SLS / HD-AAC
+	FI	MPEG-4 SLS / HD-AAC
+	FR	MPEG-4 SLS / HD-AAC
+	IT	MPEG-4 SLS / HD-AAC
+	NL	MPEG-4 SLS / HD-AAC
+	NO	MPEG-4 SLS / HD-AAC
+	PL	MPEG-4 SLS / HD-AAC
+	RU	MPEG-4 SLS/HD-AAC
+	SV	MPEG-4 SLS / HD-AAC
+
+M3U
+	CS	Seznam skladeb M3U
+	DA	M3U-afspilningsliste
+	DE	M3U-Wiedergabeliste
+	EN	M3U Playlist
+	ES	Lista de reproducción M3U
+	FI	M3U-soittoluettelo
+	FR	Liste de lecture M3U
+	HE	רשימת השמעה מסוג M3U
+	IT	Playlist M3U
+	JA	M3Uプレイリスト
+	NL	M3U afspeellijst
+	NO	M3U-spilleliste
+	PL	Lista odtwarzania M3U
+	RU	Плей-лист M3U
+	SV	M3U-spellista
+	ZH_CN	M3U播放表
+
+PLS
+	CS	Seznam skladeb PLS
+	DA	PLS-afspilningsliste
+	DE	PLS-Wiedergabeliste
+	EN	PLS Playlist
+	ES	Lista de reproducción PLS
+	FI	PLS-soittoluettelo
+	FR	Liste de lecture PLS
+	HE	רשימת השמעה מסוג PLS
+	IT	Playlist PLS
+	JA	PLSプレイリスト
+	NL	PLS afspeellijst
+	NO	PLS-spilleliste
+	PL	Lista odtwarzania PLS
+	RU	Плей-лист PLS
+	SV	PLS-låtlista
+	ZH_CN	PLS播放表
+
+MPC
+	CS	Musepack
+	DA	Musepack
+	DE	Musepack
+	EN	Musepack
+	ES	Musepack
+	FI	Musepack
+	FR	Musepack
+	HE	Musepack
+	IT	Musepack
+	NL	Musepack
+	NO	Musepack
+	PL	Musepack
+	RU	Musepack
+	SV	Musepack
+
+WVP
+	CS	WavPack
+	DA	WavPack
+	DE	WavPack
+	EN	WavPack
+	ES	WavPack
+	FI	WavPack
+	FR	WavPack
+	IT	WavPack
+	NL	WavPack
+	NO	WavPack
+	PL	WavPack
+	RU	WavPack
+	SV	WavPack
+
+WVPX
+	CS	WavPack DSD
+	DA	WavPack DSD
+	DE	WavPack DSD
+	EN	WavPack DSD
+	ES	WavPack DSD
+	FI	WavPack DSD
+	FR	WavPack DSD
+	IT	WavPack DSD
+	NL	WavPack DSD
+	NO	WavPack DSD
+	PL	WavPack DSD
+	RU	WavPack DSD
+	SV	WavPack DSD
+
+WMA
+	CS	Windows Media
+	DA	Windows Media
+	DE	Windows Media
+	EN	Windows Media
+	ES	Windows Media
+	FI	Windows-media
+	FR	Windows Media
+	HE	Windows Media
+	IT	Windows Media
+	NL	Windows Media
+	NO	Windows Media
+	PL	Windows Media
+	RU	Windows Media
+	SV	Windows Media
+
+WMAL
+	CS	WMA Lossless
+	DA	WMA Lossless
+	DE	WMA Lossless
+	EN	WMA Lossless
+	ES	WMA Lossless
+	FI	WMA (häviötön)
+	FR	WMA Lossless
+	IT	WMA Lossless
+	NL	WMA Lossless
+	NO	WMA Lossless
+	PL	Bezstratny WMA
+	RU	WMA Lossless
+	SV	WMA (utan dataförluster)
+
+WMAP
+	CS	WMA Pro
+	DA	WMA Pro
+	DE	WMA Pro
+	EN	WMA Pro
+	ES	WMA Pro
+	FI	WMA Pro
+	FR	WMA Pro
+	IT	WMA Pro
+	NL	WMA Pro
+	NO	WMAPro
+	PL	WMAPro
+	RU	WMA Pro
+	SV	WMA Pro
+
+ASX
+	CS	Seznam skladeb ASX
+	DA	ASX-afspilningsliste
+	DE	ASX-Wiedergabeliste
+	EN	ASX Playlist
+	ES	Lista de reproducción ASX
+	FI	ASX-soittoluettelo
+	FR	Liste de lecture ASX
+	HE	רשימת השמעה של קבצים מסוג ASX
+	IT	Playlist ASX
+	NL	ASX afspeellijst
+	NO	ASX-spilleliste
+	PL	Lista odtwarzania ASX
+	RU	Плей-лист ASX
+	SV	ASX-spellista
+
+AIF
+	CS	AIFF
+	DA	AIFF
+	DE	AIFF
+	EN	AIFF
+	ES	AIFF
+	FI	AIFF
+	FR	AIFF
+	HE	AIFF
+	IT	AIFF
+	NL	AIFF
+	NO	AIFF
+	PL	AIFF
+	RU	AIFF
+	SV	AIFF
+
+UNK
+	CS	Neznámý
+	DA	Ukendt
+	DE	Unbekannt
+	EN	Unknown
+	ES	Desconocido
+	FI	Tuntematon
+	FR	Inconnu
+	HE	לא ידוע
+	IT	Sconosciuto
+	JA	不明
+	NL	Onbekend
+	NO	Ukjent
+	PL	Nieznany
+	PT	Desconhecido
+	RU	Неизвестный
+	SV	Okänt
+	ZH_CN	不详
+
+WAV
+	CS	WAV
+	DA	WAV
+	DE	WAV
+	EN	WAV
+	ES	WAV
+	FI	WAV
+	FR	WAV
+	HE	WAV
+	IT	WAV
+	NL	WAV
+	NO	WAV
+	PL	WAV
+	RU	WAV
+	SV	WAV
+
+FLC
+	CS	FLAC
+	DA	FLAC
+	DE	FLAC
+	EN	FLAC
+	ES	FLAC
+	FI	FLAC
+	FR	FLAC
+	HE	FLAC
+	IT	FLAC
+	NL	FLAC
+	NO	FLAC
+	PL	FLAC
+	RU	FLAC
+	SV	FLAC
+
+PCM
+	CS	PCM
+	DA	PCM
+	DE	PCM
+	EN	PCM
+	ES	PCM
+	FI	PCM
+	FR	PCM
+	HE	PCM
+	IT	PCM
+	NL	PCM
+	NO	PCM
+	PL	PCM
+	RU	PCM
+	SV	PCM
+
+FEC
+	CS	FLAC s vloženým CUEsheet
+	DA	FLAC med indlejret CUEsheet
+	DE	FLAC mit eingebettetem CUE-Sheet
+	EN	FLAC with embedded CUEsheet
+	ES	FLAC con archivo CUE incrustado
+	FI	FLAC ja upotettu CUEsheet
+	FR	FLAC avec cuesheet jointe
+	HE	FLAC עם גיליון סימנים קבוע
+	IT	FLAC con CUEsheet integrato
+	NL	FLAC met ingesloten CUE sheet
+	NO	FLAC med innlagt «CUEsheet»
+	PL	FLAC z osadzonym plikiem CUEsheet
+	RU	FLAC с встроенным CUEsheet
+	SV	FLAC med inbäddad CUE-fil
+	ZH_CN	FLAC内置CUEsheet
+
+OGG
+	CS	Ogg Vorbis
+	DA	Ogg Vorbis
+	DE	Ogg Vorbis
+	EN	Ogg Vorbis
+	ES	Ogg Vorbis
+	FI	Ogg Vorbis
+	FR	Ogg Vorbis
+	HE	Ogg Vorbis
+	IT	Ogg Vorbis
+	NL	Ogg Vorbis
+	NO	Ogg Vorbis
+	PL	Ogg Vorbis
+	RU	Ogg Vorbis
+	SV	Ogg Vorbis
+
+OGF
+	CS	Ogg FLAC
+	DA	Ogg FLAC
+	DE	Ogg FLAC
+	EN	Ogg FLAC
+	ES	Ogg FLAC
+	FI	Ogg FLAC
+	FR	Ogg FLAC
+	HE	Ogg FLAC
+	IT	Ogg FLAC
+	NL	Ogg FLAC
+	NO	Ogg FLAC
+	PL	Ogg FLAC
+	RU	Ogg FLAC
+	SV	Ogg FLAC
+
+DFF
+	EN	DFF
+	NO	DFF
+	SV	DFF
+
+DSF
+	CS	DSF
+	EN	DSF
+	NO	DSF
+	SV	DSF
+
+OPS
+	CS	Opus
+	EN	Opus
+	SV	Opus
+
+MODIFIED
+	CS	Upraveno
+	DA	Ændret
+	DE	Geändert
+	EN	Modified
+	ES	Modificado
+	FI	Muutettu
+	FR	Modifié
+	HE	השתנה
+	IT	Modificato
+	JA	変更された
+	NL	Gewijzigd
+	NO	Endret
+	PL	Zmodyfikowany
+	RU	Изменено
+	SV	Ändrat
+	ZH_CN	已更改
+
+MODTIME
+	CS	Datum úpravy
+	DA	Ændret den
+	DE	Geändert am
+	EN	Date Modified
+	ES	Fecha de modificación
+	FI	Muokkauspäivä
+	FR	Dernière modification
+	HE	תאריך שינוי
+	IT	Data modifica
+	JA	変更された日付
+	NL	Wijzigingsdatum
+	NO	Endret dato
+	PL	Data modyfikacji
+	PT	Última Alteração
+	RU	Дата изменения
+	SV	Senast ändrat
+	ZH_CN	日期已更改
+
+DATE
+	CS	Datum
+	DA	Dato
+	DE	Datum
+	EN	Date
+	ES	Fecha
+	FI	Pvm
+	FR	Date
+	HE	תאריך
+	IT	Data
+	NL	Datum
+	NO	Dato
+	PL	Data
+	RU	Дата
+	SV	Datum
+	ZH_CN	日期
+
+COVERART
+	CS	Obal alba
+	DA	Albumcover
+	DE	Plattenhülle
+	EN	Artwork
+	ES	Carátula
+	FI	Kansitaide
+	FR	Pochettes
+	HE	עטיפה
+	IT	Copertine
+	JA	アートワーク
+	NL	Albumhoezen
+	NO	Albumomslag
+	PL	Okładka
+	PT	Capa do Álbum
+	RU	Обложка
+	SV	Albumomslag
+	ZH_CN	图象
+
+FILELENGTH
+	CS	Velikost souboru
+	DA	Filstørrelse
+	DE	Dateigröße
+	EN	File Length
+	ES	Longitud de archivo
+	FI	Tiedoston pituus
+	FR	Taille du fichier
+	HE	אורך הקובץ
+	IT	Lunghezza file
+	JA	ファイルの長さ
+	NL	Bestandslengte
+	NO	Fillengde
+	PL	Rozmiar pliku
+	PT	Tamanho Ficheiro
+	RU	Длина файла
+	SV	Fillängd
+	ZH_CN	文件长度
+
+NO_ARTIST
+	CS	Žádný interpret
+	DA	Ingen kunstner
+	DE	Kein Interpret
+	EN	No Artist
+	ES	Sin artista
+	FI	Ei artistia
+	FR	Pas d'artiste
+	HE	אין מבצע
+	IT	Nessun artista
+	JA	アーチストなし
+	NL	Geen artiest
+	NO	Ingen artist
+	PL	Brak wykonawcy
+	PT	Sem Artista
+	RU	Нет исполнителей
+	SV	Ingen artist
+	ZH_CN	无艺人名
+
+NO_ALBUM
+	CS	Žádné album
+	DA	Intet album
+	DE	Kein Album
+	EN	No Album
+	ES	Sin álbum
+	FI	Ei levyä
+	FR	Pas d'album
+	HE	אין אלבום
+	IT	Nessun album
+	JA	アルバムなし
+	NL	Geen album
+	NO	Ingen album
+	PL	Brak albumu
+	PT	Sem Álbum
+	RU	Нет альбомов
+	SV	Inget album
+	ZH_CN	无专辑
+
+NO_GENRE
+	CS	Žádný žánr
+	DA	Ingen genre
+	DE	Keine Stilrichtung
+	EN	No Genre
+	ES	Sin género
+	FI	Ei genreä
+	FR	Pas de genre
+	HE	אין סגנון
+	IT	Nessun genere musicale
+	JA	ジャンルなし
+	NL	Geen genre
+	NO	Ingen sjanger
+	PL	Brak gatunku
+	PT	Sem Género
+	RU	Без жанра
+	SV	Ingen genre
+	ZH_CN	无音乐曲风
+
+THOUSANDS_SEP
+# SLT: this is the separator used to separate thousands as in 10'000'000.00 ([[http://en.wikipedia.org/wiki/Thousands_separator]])
+	CS	 
+	DA	,
+	DE	.
+	EN	,
+	ES	.
+	FI	 
+	FR	,
+	HE	,
+	IT	.
+	JA	,
+	NL	,
+	NO	.
+	PL	 
+	PT	.
+	RU	,
+	SV	 
+	ZH_CN	,
+
+SAMPLESIZE
+	CS	Velikost vzorku
+	DA	Samplestørrelse
+	DE	Samplegröße
+	EN	Sample Size
+	ES	Tamaño de muestra
+	FI	Näytekoko
+	FR	Taille d'échantillonnage
+	HE	גודל דגימה
+	IT	Campionamento
+	NL	Samplegrootte
+	NO	Samplingsstørrelse
+	PL	Rozmiar próbki
+	RU	Размер образца
+	SV	Exempelstorlek
+	ZH_CN	抽样量
+
+BITS
+	CS	Bitů
+	DA	Bit
+	DE	Bit
+	EN	Bits
+	ES	Bits
+	FI	bittiä
+	FR	Bits
+	HE	סיביות
+	IT	Bit
+	NL	Bits
+	NO	Bit
+	PL	Bity
+	RU	Биты
+	SV	Bitar
+	ZH_CN	比特
+
+SAMPLERATE
+	CS	Vzorkovací frekvence
+	DA	Samplingsfrekvens
+	DE	Samplerate
+	EN	Sample Rate
+	ES	Velocidad de muestra
+	FI	Näytteenottotaajuus
+	FR	Taux d'échantillonnage
+	HE	קצב דגימה
+	IT	Frequenza di campionamento
+	NL	Samplefrequentie
+	NO	Samplingsfrekvens
+	PL	Częstotliwość próbkowania
+	RU	Частота дискретизации
+	SV	Samplingsfrekvens
+	ZH_CN	抽样率
+
+BITRATE
+	CS	Přenosová rychlost (bitrate)
+	DA	Bithastighed
+	DE	Bitrate
+	EN	Bitrate
+	ES	Velocidad de bits
+	FI	Bittinopeus
+	FR	Débit binaire
+	HE	קצב סיביות
+	IT	Bitrate
+	JA	ビットレート
+	NL	Bitsnelheid
+	NO	Bithastighet
+	PL	Szybkość transmisji bitów
+	PT	Bits por seg.
+	RU	Битрейт
+	SV	Bithastighet
+	ZH_CN	比特率
+
+BPM
+	CS	Úderů za minutu (Beats Per Minute)
+	DA	Slag i minuttet
+	DE	Beats pro Minute
+	EN	Beats Per Minute
+	ES	Pulsaciones por minuto
+	FI	Iskua minuutissa
+	FR	Battements par minute
+	HE	פעימות לדקה (BPM)
+	IT	Battute al minuto
+	JA	ビート数/分
+	NL	Beats per minuut
+	NO	Slag per minutt
+	PL	Taktów na minutę
+	RU	Число ударов в минуту
+	SV	Taktslag per minut
+	ZH_CN	每分钟的拍数
+
+DRM
+	CS	Tento soubor je uzamčen Správou digitálních práv (Digital Rights Management)
+	DA	Denne fil er beskyttet af DRM (Digital Rights Management)
+	DE	Die Datei ist durch einen Kopierschutz (Digital Rights Management, DRM) geschützt.
+	EN	This file is locked by Digital Rights Management
+	ES	Este archivo está bloqueado por Administración de derechos digitales (DRM)
+	FI	Tiedosto on DRM:n lukitsema
+	FR	Ce fichier est protégé par des droits numériques (DRM)
+	HE	קובץ זה נעול באמצעות ניהול זכויות דיגיטליות
+	IT	Questo file è protetto da DRM (Digital Rights Management)
+	JA	このファイルはDigital Rights Managementによりロックされています
+	NL	Dit bestand is geblokkeerd door Digital Rights Management (DRM)
+	NO	Denne filen er stengt med digital rettighetsadministrasjon
+	PL	Plik jest zablokowany przez mechanizm zarządzania prawami cyfrowymi (DRM)
+	RU	Этот файл заблокирован управлением цифровыми правами
+	SV	Den här filen är DRM-spärrad (Digital Rights Management).
+	ZH_CN	此文件经由数码版权管理锁定
+
+YEAR
+	CS	Rok
+	DA	År
+	DE	Jahr
+	EN	Year
+	ES	Año
+	FI	Vuosi
+	FR	Année
+	HE	שנה
+	IT	Anno
+	JA	年
+	NL	Jaar
+	NO	År
+	PL	Rok
+	PT	Ano
+	RU	Год
+	SV	År
+	ZH_CN	年份
+
+GENRE
+	CS	Žánr
+	DA	Genre
+	DE	Stilrichtung
+	EN	Genre
+	ES	Género
+	FI	Genre
+	FR	Genre
+	HE	סגנון
+	IT	Genere musicale
+	JA	ジャンル
+	NL	Genre
+	NO	Sjanger
+	PL	Gatunek
+	PT	Género
+	RU	Жанр
+	SV	Genre
+	ZH_CN	音乐曲风
+
+COMMENT
+	CS	Komentář
+	DA	Kommentar
+	DE	Anmerkung
+	EN	Comment
+	ES	Comentario
+	FI	Huomautus
+	FR	Commentaire
+	HE	הערה
+	IT	Commento
+	JA	コメント
+	NL	Opmerking
+	NO	Kommentar
+	PL	Komentarz
+	PT	Comentário
+	RU	Комментарий
+	SV	Kommentar
+	ZH_CN	备注
+
+RATING
+	CS	Hodnocení
+	DA	Bedømmelse
+	DE	Bewertung
+	EN	Rating
+	ES	Clasificación
+	FI	Luokitus
+	FR	Classement
+	HE	דירוג
+	IT	Voto
+	NL	Waardering
+	NO	Rangering
+	PL	Ocena
+	RU	Рейтинг
+	SV	Betyg
+	ZH_CN	评级
+
+TAGVERSION
+	CS	Verze tagů
+	DA	Mærkeversion
+	DE	Tag-Version
+	EN	Tag Version
+	ES	Versión de etiqueta
+	FI	Tunnisteen versio
+	FR	Version avec repère
+	HE	גרסת תג
+	IT	Versione tag
+	JA	タグ バージョン
+	NL	Tag versie
+	NO	Etikettversjon
+	PL	Wersja znacznika
+	PT	Versão da Informação
+	RU	Версия тега
+	SV	Taggversion
+	ZH_CN	版本
+
+VIEW_TAGS
+	CS	Zobrazit tagy
+	DA	Vis mærker
+	DE	Tags anzeigen
+	EN	View Tags
+	ES	Ver etiquetas
+	FI	Näytä tunnisteet
+	FR	Afficher les repères
+	IT	Visualizza tag
+	NL	Tags tonen
+	NO	Vis etiketter
+	PL	Wyświetl znaczniki
+	RU	Просмотреть теги
+	SV	Visa taggar
+
+LOCATION
+	CS	Umístění
+	DA	Placering
+	DE	Speicherort
+	EN	Location
+	ES	Ubicación
+	FI	Sijainti
+	FR	Emplacement
+	HE	מיקום
+	IT	Posizione
+	JA	場所
+	NL	Locatie
+	NO	Sted
+	PL	Lokalizacja
+	PT	Localização
+	RU	Расположение
+	SV	Plats
+	ZH_CN	位置
+
+KBPS
+	CS	kbps
+	DA	kb/s
+	DE	kb/s
+	EN	kbps
+	ES	kbps
+	FI	kbps
+	FR	Kbps
+	HE	kbps
+	IT	kbps
+	JA	kbps
+	NL	kb/s
+	NO	kbps
+	PL	kb/s
+	PT	kbps
+	RU	кбит/с
+	SV	kbit/s
+	ZH_CN	kbps
+
+GENRES
+	CS	Žánry
+	DA	Genrer
+	DE	Stilrichtungen
+	EN	Genres
+	ES	Géneros
+	FI	Genret
+	FR	Genres
+	HE	סגנונות
+	IT	Generi musicali
+	JA	ジャンル
+	NL	Genres
+	NO	Sjangere
+	PL	Gatunki
+	PT	Géneros
+	RU	Жанры
+	SV	Genrer
+	ZH_CN	音乐曲风
+
+ARTISTS
+	CS	Interpreti
+	DA	Kunstnere
+	DE	Interpreten
+	EN	Artists
+	ES	Artistas
+	FI	Artistit
+	FR	Artistes
+	HE	מבצעים
+	IT	Artisti
+	JA	アーチスト
+	NL	Artiesten
+	NO	Artister
+	PL	Wykonawcy
+	PT	Artistas
+	RU	Исполнители
+	SV	Artister
+	ZH_CN	艺人名
+
+ALBUMS
+	CS	Alba
+	DA	Album
+	DE	Alben
+	EN	Albums
+	ES	Álbumes
+	FI	Levyt
+	FR	Albums
+	HE	אלבומים
+	IT	Album
+	JA	アルバム
+	NL	Albums
+	NO	Album
+	PL	Albumy
+	PT	Albums
+	RU	Альбомы
+	SV	Album
+	ZH_CN	专辑
+
+ALL_SONGS
+	CS	Všechny skladby
+	DA	Alle numre
+	DE	Alle Titel
+	EN	All Songs
+	ES	Todas las canciones
+	FI	Kaikki kappaleet
+	FR	Tous les morceaux
+	HE	כל השירים
+	IT	Tutti i brani
+	JA	全ての曲
+	NL	Alle nummers
+	NO	Alle sanger
+	PL	Wszystkie utwory
+	PT	Todas as Músicas
+	RU	Все песни
+	SV	Alla låtar
+	ZH_CN	所有歌曲
+
+ALL_ARTISTS
+	CS	Všichni interpreti
+	DA	Alle kunstnere
+	DE	Alle Interpreten
+	EN	All Artists
+	ES	Todos los artistas
+	FI	Kaikki artistit
+	FR	Tous les Artistes
+	HE	כל המבצעים
+	IT	Tutti gli artisti
+	JA	全てのアーチスト
+	NL	Alle artiesten
+	NO	Alle artister
+	PL	Wszyscy wykonawcy
+	RU	Все исполнители
+	SV	Alla artister
+	ZH_CN	所有艺人
+
+ALL_ALBUMS
+	CS	Všechna alba
+	DA	Alle album
+	DE	Alle Alben
+	EN	All Albums
+	ES	Todos los álbumes
+	FI	Kaikki levyt
+	FR	Tous les albums
+	HE	כל האלבומים
+	IT	Tutti gli album
+	JA	全てのアルバム
+	NL	Alle albums
+	NO	Alle album
+	PL	Wszystkie albumy
+	PT	Todos os Álbuns
+	RU	Все альбомы
+	SV	Alla album
+	ZH_CN	所有乐谱帖
+
+OF
+	CS	z
+	DA	af
+	DE	von
+	EN	of
+	ES	de
+	FI	/
+	FR	de
+	HE	מתוך
+	IT	di
+	JA	の
+	NL	van
+	NO	av
+	PL	z
+	PT	de
+	RU	из
+	SV	av
+	ZH_CN	的
+
+ITEMS
+	CS	Položky
+	DA	Elementer
+	DE	Einträge
+	EN	Items
+	ES	Elementos
+	FI	Kohteet
+	FR	Eléments
+	HE	פריטים
+	IT	Elementi
+	NL	Items
+	NO	Elementer
+	PL	Elementy
+	RU	Элементы
+	SV	Objekt
+	ZH_CN	项目
+
+SELECT_ITEM
+	CS	Vybrat položku:
+	DA	Vælg punkt:
+	DE	Objekt wählen:
+	EN	Select item:
+	ES	Seleccionar elemento:
+	FI	Valitse kohde:
+	FR	Sélectionner un élément :
+	HE	בחירת פריט:
+	IT	Seleziona elemento:
+	NL	Item selecteren:
+	NO	Velg element:
+	PL	Wybierz element:
+	RU	Выбор элемента:
+	SV	Markera objekt:
+	ZH_CN	选择项目：
+
+SONGS
+	CS	Skladby
+	DA	Numre
+	DE	Titel
+	EN	Songs
+	ES	Canciones
+	FI	Kappaleet
+	FR	Morceaux
+	HE	שירים
+	IT	Brani
+	JA	曲
+	NL	Nummers
+	NO	Sanger
+	PL	Utwory
+	PT	Músicas
+	RU	Песни
+	SV	Låtar
+	ZH_CN	歌曲
+
+SONG
+	CS	Skladba
+	DA	Nummer
+	DE	Titel
+	EN	Song
+	ES	Canción
+	FI	Kappale
+	FR	Morceau
+	HE	שיר
+	IT	Brano
+	JA	曲
+	NL	Nummer
+	NO	Sang
+	PL	Utwór
+	PT	Música
+	RU	Песня
+	SV	Låt
+	ZH_CN	歌曲
+
+BROWSE
+	CS	Procházet
+	DA	Gennemse
+	DE	Durchsuchen
+	EN	Browse
+	ES	Examinar
+	FI	Selaa
+	FR	Parcourir
+	HE	עיון
+	IT	Sfoglia
+	NL	Bekijken
+	NO	Bla
+	PL	Przeglądaj
+	PT	Escolher
+	RU	Обзор
+	SV	Bläddra
+	ZH_CN	浏览
+
+BROWSE_MUSIC
+	CS	Knihovna hudby
+	DA	Musikbibliotek
+	DE	Musikbibliothek
+	EN	Music Library
+	ES	Biblioteca de música
+	FI	Musiikkikirjasto
+	FR	Bibliothèque musicale
+	IT	Libreria musicale
+	NL	Muziekbibliotheek
+	NO	Musikkbibliotek
+	PL	Biblioteka muzyki
+	RU	Медиатека
+	SV	Musikbibliotek
+
+BROWSE_BY_GENRE
+	CS	Žánry
+	DA	Genrer
+	DE	Stilrichtung
+	EN	Genres
+	ES	Géneros
+	FI	Genret
+	FR	Genres
+	HE	סגנונות
+	IT	Generi musicali
+	JA	ジャンルをブラウズする
+	NL	Genres
+	NO	Sjangere
+	PL	Gatunki
+	PT	Escolher por Género
+	RU	Жанры
+	SV	Genrer
+	ZH_CN	浏览音乐曲风
+
+BROWSE_BY_ARTIST
+	CS	Interpreti
+	DA	Kunstnere
+	DE	Interpreten
+	EN	Artists
+	ES	Artistas
+	FI	Artistit
+	FR	Artistes
+	HE	מבצעים
+	IT	Artisti
+	JA	アーチストをブラウズする
+	NL	Artiesten
+	NO	Artister
+	PL	Wykonawcy
+	PT	Escolher por Artista
+	RU	Исполнители
+	SV	Artister
+	ZH_CN	浏览艺人
+
+BROWSE_ARTISTS
+	CS	Procházet interprety
+	DA	Gennemse kunstnere
+	DE	Interpreten durchsuchen
+	EN	Browse Artists
+	ES	Examinar artistas
+	FI	Etsi artisteja
+	FR	Parcourir les artistes
+	IT	Sfoglia artisti
+	NL	Door Artiesten bladeren
+	NO	Bla i artister
+	PL	Przeglądaj wykonawców
+	RU	Просмотр исполнителей
+	SV	Bläddra efter artister
+
+BROWSE_BY_ALL_ARTISTS
+	CS	Všichni interpreti
+	DA	Alle kunstnere
+	DE	Alle Interpreten
+	EN	All Artists
+	ES	Todos los artistas
+	FI	Kaikki artistit
+	FR	Tous les Artistes
+	HE	כל המבצעים
+	IT	Tutti gli artisti
+	JA	全てのアーチスト
+	NL	Alle artiesten
+	NO	Alle artister
+	PL	Wszyscy wykonawcy
+	RU	Все исполнители
+	SV	Alla artister
+	ZH_CN	所有艺人
+
+BROWSE_BY_ALBUMARTIST
+	CS	Interpreti alba
+	DA	Albumkunstnere
+	DE	Album-Interpreten
+	EN	Album Artists
+	ES	Artistas de álbum
+	FI	Levyartisti
+	FR	Artistes des Albums
+	HE	מבצע האלבום
+	IT	Artista dell'album
+	NL	Albumartiesten
+	NO	Albumartister
+	PL	Wykonawcy albumów
+	RU	Исполнитель альбома
+	SV	Albumartister
+
+BROWSE_ALBUMARTISTS
+	CS	Procházet interprety alba
+	DA	Gennemse albumkunstnere
+	DE	Album-Interpreten durchsuchen
+	EN	Browse Album Artists
+	ES	Examinar artistas de álbum
+	FI	Hae levyartisti
+	FR	Parcourir les Artistes des Albums
+	IT	Sfoglia artista dell'album
+	NL	Door Albumartiesten bladeren
+	NO	Bla i albumartister
+	PL	Przeglądaj wykonawców albumów
+	RU	Просмотр Исполнитель альбома
+	SV	Bläddra efter albumartister
+
+BROWSE_ALBUMS
+	CS	Procházet alba
+	DA	Gennemse album
+	DE	Alben durchsuchen
+	EN	Browse Albums
+	ES	Examinar álbumes
+	FI	Hae levyjä
+	FR	Parcourir les albums
+	IT	Sfoglia album
+	NL	Door Albums bladeren
+	NO	Bla i album
+	PL	Przeglądaj albumy
+	RU	Просмотр альбомов
+	SV	Bläddra efter album
+
+BROWSE_GENRES
+	CS	Procházet žánry
+	DA	Gennemse genrer
+	DE	Stilrichtungen durchsuchen
+	EN	Browse Genres
+	ES	Examinar géneros
+	FI	Selaa genrejä
+	FR	Parcourir les genres
+	IT	Sfoglia generi
+	NL	Door Genres bladeren
+	NO	Bla etter sjanger
+	PL	Przeglądaj gatunki
+	RU	Просмотр жанров
+	SV	Bläddra efter genre
+
+BROWSE_YEARS
+	CS	Procházet roky
+	DA	Gennemse efter år
+	DE	Jahre durchsuchen
+	EN	Browse Years
+	ES	Examinar años
+	FI	Etsi vuosia
+	FR	Parcourir les années
+	IT	Sfoglia anni
+	NL	Door Jaren bladeren
+	NO	Bla etter år
+	PL	Przeglądaj lata
+	RU	Просмотр по годам
+	SV	Bläddra efter år
+
+BROWSE_BY_ALBUM
+	CS	Alba
+	DA	Album
+	DE	Alben
+	EN	Albums
+	ES	Álbumes
+	FI	Levyt
+	FR	Albums
+	HE	אלבומים
+	IT	Album
+	JA	アルバムをブラウズする
+	NL	Albums
+	NO	Album
+	PL	Albumy
+	PT	Escolher por Álbum
+	RU	Альбомы
+	SV	Album
+	ZH_CN	浏览专辑
+
+BROWSE_NEW_MUSIC
+	CS	Nová hudba
+	DA	Nye numre
+	DE	Neue Musik
+	EN	New Music
+	ES	Música nueva
+	FI	Uusi musiikki
+	FR	Nouveautés
+	HE	מוסיקה חדשה
+	IT	Musica recente
+	NL	Nieuwe Muziek
+	NO	Ny musikk
+	PL	Nowa muzyka
+	RU	Новая музыка
+	SV	Ny musik
+	ZH_CN	最新引进的音乐
+
+BROWSE_BY_SONG
+	CS	Skladby
+	DA	Numre
+	DE	Titel
+	EN	Songs
+	ES	Canciones
+	FI	Kappaleet
+	FR	Morceaux
+	HE	שירים
+	IT	Brani
+	JA	曲をブラウズする
+	NL	Nummers
+	NO	Sanger
+	PL	Utwory
+	PT	Escolher por Música
+	RU	Песни
+	SV	Låtar
+	ZH_CN	浏览歌曲
+
+BROWSE_BY_YEAR
+	CS	Roky
+	DA	År
+	DE	Jahrgang
+	EN	Years
+	ES	Años
+	FI	Vuodet
+	FR	Années
+	HE	שנים
+	IT	Anni
+	NL	Jaren
+	NO	År
+	PL	Lata
+	RU	Годы
+	SV	År
+	ZH_CN	浏览年份
+
+BROWSE_MUSIC_FOLDER
+	CS	Složka hudby
+	DA	Musikmappe
+	DE	Musikordner
+	EN	Music Folder
+	ES	Carpeta de música
+	FI	Musiikkikansio
+	FR	Dossier de musique
+	HE	תיקיית מוסיקה
+	IT	Cartella Musica
+	JA	音楽フォルダーをブラウズする
+	NL	Muziekmap
+	NO	Musikkmappe
+	PL	Folder muzyki
+	PT	Escolher por Directoria
+	RU	Папка "Музыка"
+	SV	Musikmapp
+	ZH_CN	浏览音乐文件夹
+
+PLUGINS
+	CS	Doplňky
+	DA	Ekstra
+	DE	Extras
+	EN	Extras
+	ES	Extras
+	FI	Muut
+	FR	Extras
+	IT	Extra
+	NL	Extra's
+	NO	Tillegg
+	PL	Dodatki
+	RU	Дополнения
+	SV	Extrafunktioner
+
+NEXT
+	CS	Další
+	DA	Næste
+	DE	Weiter
+	EN	Next
+	ES	Siguiente
+	FI	Seuraava
+	FR	Suivant
+	HE	הבא
+	IT	Successivo
+	JA	次
+	NL	Volgende
+	NO	Neste
+	PL	Następny
+	PT	Seguinte
+	RU	Следующий
+	SV	Nästa
+	ZH_CN	下一个
+
+FIRST
+	CS	První
+	DA	Første
+	DE	Erste
+	EN	First
+	ES	Primero
+	FI	Ensimmäinen
+	FR	Premier
+	HE	ראשון
+	IT	Primo
+	JA	最初
+	NL	Eerste
+	NO	Første
+	PL	Pierwszy
+	PT	Primeira
+	RU	Первый
+	SV	Först
+	ZH_CN	第一个
+
+PLAYCOUNT
+	CS	Počet přehrání
+	DE	Anzahl Wiedergaben
+	EN	Play Count
+	FR	Nombre de fois joué
+	NL	Aantal keren afgespeeld
+	NO	Antall avspillinger
+	PL	Ilość odtworzeń
+	SV	Antal uppspelningar
+
+ALBUM_INFO
+	CS	Informace o albu
+	DA	Oplysninger om album
+	DE	Informationen zum Album
+	EN	Album Info
+	ES	Información de álbum
+	FI	Albumin tiedot
+	FR	Informations sur l'album
+	IT	Informazioni sull'album
+	NL	Album Info
+	NO	Albuminformasjon
+	PL	Informacje o albumie
+	RU	Сведения об альбоме
+	SV	Information om album
+
+ARTIST_INFO
+	CS	Informace o interpretovi
+	DA	Oplysninger om kunstner
+	DE	Info zum Interpreten
+	EN	Artist Info
+	ES	Información de artista
+	FI	Artistitiedot
+	FR	Informations sur l'artiste
+	IT	Informazioni sull'artista
+	NL	Artiest Info
+	NO	Artistinformasjon
+	PL	Informacje o wykonawcy
+	RU	Сведения об исполнителе
+	SV	Artistinformation
+
+GENRE_INFO
+	CS	Informace o žánrech
+	DA	Oplysninger om genrer
+	DE	Infos zur Stilrichtung
+	EN	Genre Info
+	ES	Información de género
+	FI	Genretiedot
+	FR	Informations sur le genre
+	IT	Informazioni sul genere
+	NL	Genre Info
+	NO	Sjangerinformasjon
+	PL	Informacje o gatunku
+	RU	Сведения о жанре
+	SV	Genreinformation
+
+YEAR_INFO
+	CS	Informace o roku
+	DA	Oplysninger om år
+	DE	Jahresangabe
+	EN	Year Info
+	ES	Información de año
+	FI	Vuositiedot
+	FR	Informations sur l'année
+	IT	Informazioni sull'anno
+	NL	Jaar Info
+	NO	Årstall
+	PL	Informacje o roku
+	RU	Сведения о годе
+	SV	År
+
+SONG_INFO
+	CS	Informace o skladbě
+	DA	Oplysninger
+	DE	Titelinformationen
+	EN	Song Info
+	ES	Información de canción
+	FI	Kappaleen tiedot
+	FR	Informations sur le morceau
+	HE	פרטי השיר
+	IT	Informazioni sul brano
+	JA	曲の情報
+	NL	Nummer Info
+	NO	Sanginfo
+	PL	Informacje o utworze
+	PT	Informação da Música
+	RU	Информация о песне
+	SV	Låtinfo
+	ZH_CN	歌曲信息
+
+PLAYLIST_INFO
+	CS	Informace o seznamech skladeb
+	DA	Oplysninger om afspilningslister
+	DE	Info zur Wiedergabeliste
+	EN	Playlist Info
+	ES	Información de lista de reproducción
+	FI	Soittoluettelotiedot
+	FR	Infos sur la liste de lecture
+	IT	Info Playlist
+	NL	Afspeellijst Info
+	NO	Informasjon om spilleliste
+	PL	Informacje o liście odtwarzania
+	RU	Сведения о плей-листе
+	SV	Spellista
+
+FOLDER_INFO
+	CS	Informace o složkách
+	DA	Mappeoplysninger
+	DE	Ordnerinfo
+	EN	Folder Info
+	ES	Información de carpeta
+	FI	Kansion tiedot
+	FR	Infos sur le répertoire
+	IT	Info cartella
+	NL	Map Info
+	NO	Mappeinformasjon
+	PL	Informacje o folderze
+	RU	Сведения о папке
+	SV	Mappinformation
+
+PLAYER_SETTINGS
+	CS	Nastavení přehrávače
+	DA	Indstillinger for afspiller
+	DE	Player-Einstellungen
+	EN	Player Settings
+	ES	Configuración de reproductor
+	FI	Soittimen asetukset
+	FR	Réglages de la platine
+	HE	הגדרות נגן
+	IT	Impostazioni lettore
+	JA	プレーヤーセッティング
+	NL	Muziekspeler instellingen
+	NO	Spillerinnstillinger
+	PL	Ustawienia odtwarzacza
+	PT	Configurações do Cliente
+	RU	Настройки плеера
+	SV	Spelarinställningar
+	ZH_CN	播放机设置
+
+MENU_SETTINGS
+	CS	Nabídky
+	DA	Menuer
+	DE	Menüs
+	EN	Menus
+	ES	Menús
+	FI	Valikot
+	FR	Menus
+	HE	תפריטים
+	IT	Menu
+	JA	分
+	NL	Menu's
+	NO	Menyer
+	PL	Menu
+	RU	Меню
+	SV	Menyer
+	ZH_CN	菜单
+
+DISPLAY_SETTINGS
+	CS	Zobrazení
+	DA	Display
+	DE	Anzeige
+	EN	Display
+	ES	Pantalla
+	FI	Näyttö
+	FR	Affichage
+	HE	תצוגה
+	IT	Visualizza
+	JA	ディスプレー
+	NL	Display
+	NO	Skjerm
+	PL	Wyświetlacz
+	RU	Экран
+	SV	Skärm
+	ZH_CN	显示
+
+JIVE_PLAYER_DISPLAY_SETTINGS
+	CS	Displej přehrávače
+	DA	Afspillerens display
+	DE	Player-Anzeige
+	EN	Player Display
+	ES	Pantalla de reproductor
+	FI	Soittimen näyttö
+	FR	Affichage du lecteur
+	IT	Display del lettore
+	NL	Muziekspeler display
+	NO	Spillerskjerm
+	PL	Wyświetlacz odtwarzacza
+	RU	Экран плеера
+	SV	Spelarskärm
+
+AUDIO_SETTINGS
+	CS	Zvuk
+	DA	Lyd
+	DE	Audio
+	EN	Audio
+	ES	Audio
+	FI	Ääni
+	FR	Audio
+	HE	שמע
+	IT	Audio
+	JA	オーディオ
+	NL	Audio
+	NO	Lyd
+	PL	Dźwięk
+	RU	Аудио
+	SV	Ljud
+	ZH_CN	音频
+
+BRIGHTNESS_DIMMEST
+	CS	Nejvíce ztlumený
+	DA	Mørkest
+	DE	Am dunkelsten
+	EN	Dimmest
+	ES	Atenuación máxima
+	FI	Himmein
+	FR	Réduction maximale de l'éclairage
+	IT	Meno luminoso
+	NL	Meest gedimd
+	NO	Mørkest
+	PL	Najciemniejsze
+	RU	Тусклый
+	SV	Svagast
+
+BRIGHTNESS_AMBIENT
+	CS	Automatický
+	DA	Automatisk
+	DE	Automatisch
+	EN	Automatic
+	ES	Automático
+	FI	Automaattinen
+	FR	Automatique
+	IT	Automatico
+	NL	Automatisch
+	NO	Automatisk
+	PL	Automatycznie
+	RU	Автоматический
+	SV	Automatiskt
+
+LIGHT_N
+# SLT: please use "Light" as in "light weight", not "illumination"
+	CS	Tenké úzké
+	DA	Let og smal
+	DE	Schwach eng
+	EN	Light Narrow
+	ES	Estrecha fina
+	FI	Kevyt ja kapea
+	FR	Etroit faible
+	IT	Stretto chiaro
+	NL	Licht smal
+	NO	Litt smalere tekst
+	PL	Jasne wąskie
+	RU	Облегченный узкий
+	SV	Lätt, smal
+
+STANDARD_N
+	CS	Standardní úzký
+	DA	Almindelig smal
+	DE	Standard eng
+	EN	Standard Narrow
+	ES	Estrecha estándar
+	FI	Vakio kapea
+	FR	Etroit standard
+	IT	Standard stretto
+	NL	Standaard smal
+	NO	Standard smal tekst
+	PL	Standardowe wąskie
+	RU	Стандартный узкий
+	SV	Standard, smal
+
+FULL_N
+	CS	Tučné úzké
+	DA	Fuld og smal
+	DE	Voll eng
+	EN	Full Narrow
+	ES	Estrecha gruesa
+	FI	Täysi kapea
+	FR	Etroit complet
+	IT	Intero stretto
+	NL	Volledig smal
+	NO	Helt smal tekst
+	PL	Pełne wąskie
+	RU	Полный узкий
+	SV	Fyllig, smal
+
+BRIGHTNESS_DARK
+	CS	Temný
+	DA	Slukket
+	DE	Dunkel
+	EN	Dark
+	ES	Oscuro
+	FI	Tumma
+	FR	Sombre
+	HE	כהה
+	IT	Scuro
+	JA	暗い
+	NL	Donker
+	NO	Mørk
+	PL	Ciemne
+	PT	Apagado
+	RU	Темный
+	SV	Mörk
+	ZH_CN	暗
+
+BRIGHTNESS_BRIGHTEST
+	CS	Nejjasnější
+	DA	Kraftigst
+	DE	Am hellsten
+	EN	Brightest
+	ES	Brillo máximo
+	FI	Kirkkain
+	FR	Luminosité maximale
+	HE	הכי בהיר
+	IT	Più luminoso
+	JA	最も明るい
+	NL	Helderst
+	NO	Lysest
+	PL	Najjaśniejsze
+	PT	Muito Brilhante
+	RU	Самый яркий
+	SV	Starkast
+	ZH_CN	最亮
+
+VISUALIZER_SPECTRUM_ANALYZER_SMALL
+	CS	Malé spektrum
+	DA	Lille spektrum
+	DE	Kleines Spektrum
+	EN	Small Spectrum
+	ES	Espectro pequeño
+	FI	Pieni spektri
+	FR	Petit spectre
+	HE	ספקטרום קטן
+	IT	Spettro piccolo
+	NL	Klein spectrum
+	NO	Lite spekter
+	PL	Małe widmo
+	RU	Малый спектр
+	SV	Litet spektrum
+	ZH_CN	小音谱
+
+VISUALIZER_VUMETER_SMALL
+	CS	Malá hodnota hlasitosti
+	DA	Lille VU-meter
+	DE	Kleiner VU
+	EN	Small VU
+	ES	VU pequeño
+	FI	Pieni VU
+	FR	Petit VUmètre
+	HE	VU קטן
+	IT	Indicatore VU piccolo
+	NL	Kleine VU meter
+	NO	Liten VU-måler
+	PL	Mały wskaźnik wysterowania
+	RU	Малый волюметр
+	SV	Liten VU-mätare
+	ZH_CN	小音量表
+
+VISUALIZER_VUMETER
+	CS	Měřič hlasitosti
+	DA	VU-meter
+	DE	VU-Meter
+	EN	VU Meter
+	ES	Medidor VU
+	FI	VU-mittari
+	FR	VUmètre
+	HE	מד VU
+	IT	Indicatore VU
+	NL	VU meter
+	NO	VU-måler
+	PL	Wskaźnik wysterowania
+	RU	Волюметр
+	SV	VU-mätare
+	ZH_CN	音量表
+
+BLANK
+	CS	Žádná
+	DA	Intet
+	DE	Nichts
+	EN	Nothing
+	ES	Nada
+	FI	Ei mitään
+	FR	Rien
+	HE	ללא
+	IT	Niente
+	JA	なし
+	NL	Niets
+	NO	Ingenting
+	PL	Brak
+	PT	Nada
+	RU	Ничего
+	SV	Ingenting
+	ZH_CN	空
+
+ELAPSED
+	CS	Uplynulá doba
+	DA	Forløbet tid
+	DE	Vergangene Zeit
+	EN	Elapsed Time
+	ES	Tiempo transcurrido
+	FI	Kulunut aika
+	FR	Temps écoulé
+	HE	זמן שחלף
+	IT	Tempo trascorso
+	JA	経過時間
+	NL	Verstreken tijd
+	NO	Avspilt
+	PL	Upłynęło czasu
+	PT	Tempo Tocado
+	RU	Прошло времени
+	SV	Förfluten tid
+	ZH_CN	经过时间
+
+PROGRESS_BAR
+	CS	Graf průběhu
+	DA	Statuslinje
+	DE	Statusanzeige
+	EN	Progress Bar
+	ES	Barra de progreso
+	FI	Tilanneilmaisin
+	FR	Barre de progression
+	HE	מד התקדמות
+	IT	Barra di avanzamento
+	JA	プログレスバー
+	NL	Voortgangsindicator
+	NO	Framdriftsvisning
+	PL	Pasek postępu
+	PT	Barra de Progresso
+	RU	Шкала выполнения
+	SV	Förloppsindikator
+	ZH_CN	进度表
+
+REMAINING
+	CS	Zbývající čas
+	DA	Resterende tid
+	DE	Verbleibende Zeit
+	EN	Remaining Time
+	ES	Tiempo restante
+	FI	Jäljellä oleva aika
+	FR	Temps restant
+	HE	זמן שנותר
+	IT	Tempo rimanente
+	JA	残り時間
+	NL	Resterende tijd
+	NO	Gjenværende tid
+	PL	Pozostały czas
+	PT	Tempo Restante
+	RU	Осталось времени
+	SV	Återstående tid
+	ZH_CN	剩余时间
+
+AND
+	CS	a
+	DA	og
+	DE	und
+	EN	and
+	ES	y
+	FI	ja
+	FR	et
+	HE	וגם
+	IT	e
+	JA	と
+	NL	en
+	NO	og
+	PL	i
+	PT	e
+	RU	и
+	SV	och
+	ZH_CN	和
+
+SECONDS
+	CS	sekund
+	DA	sekunder
+	DE	Sekunden
+	EN	seconds
+	ES	segundos
+	FI	sekuntia
+	FR	secondes
+	HE	שניות
+	IT	secondi
+	JA	秒
+	NL	seconden
+	NO	sekunder
+	PL	s
+	PT	segungos
+	RU	с
+	SV	sekunder
+	ZH_CN	秒
+
+MINUTES
+	CS	minuty
+	DA	minutter
+	DE	Minuten
+	EN	minutes
+	ES	minutos
+	FI	minuuttia
+	FR	minutes
+	HE	דקות
+	IT	minuti
+	JA	分
+	NL	minuten
+	NO	minutter
+	PL	min
+	PT	minutos
+	RU	мин.
+	SV	minuter
+	ZH_CN	分
+
+BY
+	CS	od
+	DA	af
+	DE	von
+	EN	by
+	ES	por
+	FI	/
+	FR	par
+	HE	לפי
+	IT	di
+	JA	による
+	NL	van
+	NO	av
+	PL	przez
+	PT	de
+	RU	от
+	SV	av
+	ZH_CN	由
+
+FROM
+	CS	z
+	DA	fra
+	DE	aus
+	EN	from
+	ES	de
+	FI	kohteesta
+	FR	de
+	HE	מתוך
+	IT	da
+	JA	から
+	NL	van
+	NO	fra
+	PL	z
+	PT	em
+	RU	из
+	SV	från
+	ZH_CN	由
+
+DELETE
+	CS	Odstranit
+	DA	Slet
+	DE	Löschen
+	EN	Delete
+	ES	Eliminar
+	FI	Poista
+	FR	Supprimer
+	HE	מחק
+	IT	Elimina
+	JA	削除
+	NL	Verwijderen
+	NO	Fjern
+	PL	Usuń
+	PT	Remover
+	RU	Удалить
+	SV	Ta bort
+	ZH_CN	删除
+
+PLAYER_NEEDS_UPGRADE
+	CS	Vyžadována aktualizace softwaru
+	DA	Det er nødvendigt at opdatere softwaren
+	DE	Software muss aktualisiert werden
+	EN	Software Update Required
+	ES	Se requiere actualización de software
+	FI	Vaaditaan ohjelmistopäivitys
+	FR	Mise à jour du logiciel nécessaire
+	HE	יש לבצע עדכון תוכנה
+	IT	È necessario aggiornare il software
+	JA	Squeezeboxソフトウェアのアップデートが必要です
+	NL	Software update vereist
+	NO	Programvaren i spilleren din må oppdateres
+	PL	Wymagana aktualizacja oprogramowania
+	RU	Требуется обновление ПО
+	SV	Uppdatering av den inbyggda programvaran krävs
+	ZH_CN	Squeezebox需要更新韧件
+
+PLAYER_NEEDS_UPGRADE_1
+	CS	Aktualizace softwaru
+	DA	Softwareopdatering
+	DE	Software-Update
+	EN	Software Update
+	ES	Actualización de software
+	FI	Ohjelmiston päivitys
+	FR	Mise à jour du logiciel
+	HE	עדכון תוכנה
+	IT	Aggiornamento software
+	JA	Squeezeboxソフトウェアアップデート
+	NL	Software update
+	NO	Programvareoppdatering
+	PL	Aktualizacja oprogramowania
+	RU	Обновление ПО
+	SV	Mjukvaruppgradering av spelaren
+	ZH_CN	Squeezebox韧件更新
+
+PLAYER_NEEDS_UPGRADE_2
+	CS	Začněte stisknutím a podržením tlačítka BRIGHTNESS.
+	DA	Hold BRIGHTNESS nede for at begynde.
+	DE	Halten Sie BRIGHTNESS gedrückt, um den Vorgang zu starten.
+	EN	Press and hold BRIGHTNESS to begin.
+	ES	Mantenga pulsado el botón BRIGHTNESS para comenzar.
+	FI	Aloita pitämällä BRIGHTNESS-painiketta pohjassa.
+	FR	Maintenez le bouton BRIGHTNESS enfoncé pour lancer la mise à jour.
+	HE	לחץ לחיצה ממושכת על BRIGHTNESS (בהירות) כדי להתחיל.
+	IT	Tenere premuto il pulsante BRIGHTNESS per iniziare.
+	JA	開始するにはリモートのBRIGHTNESSボタンを押しつづけてください。
+	NL	Houd BRIGHTNESS ingedrukt om te starten.
+	NO	Trykk og hold nede BRIGHTNESS for å starte.
+	PL	Naciśnij i przytrzymaj przycisk BRIGHTNESS, aby rozpocząć.
+	RU	Нажмите и удерживайте кнопку BRIGHTNESS, чтобы начать настройку.
+	SV	Håll knappen BRIGHTNESS nedtryckt för att starta.
+	ZH_CN	请按握遥控器上的光亮度按钮开始更新。
+
+MUTED
+	CS	Ztlumeno
+	DA	Lyden er slået fra
+	DE	Stumm
+	EN	Muted
+	ES	Silenciado
+	FI	Mykistetty
+	FR	En sourdine
+	HE	מושתק
+	IT	Audio disattivato
+	JA	ミュート
+	NL	Gedempt
+	NO	Stille
+	PL	Wyciszony
+	PT	Silencioso
+	RU	Без звука
+	SV	Inget ljud
+	ZH_CN	默音中
+
+MUTE
+	CS	Ztlumit
+	DA	Lyd fra
+	DE	Stumm
+	EN	Mute
+	ES	Silenciar
+	FI	Mykistys
+	FR	Sourdine
+	HE	השתקה
+	IT	Disattiva audio
+	JA	ミュート
+	NL	Dempen
+	NO	Stille
+	PL	Wycisz
+	RU	Без звука
+	SV	Ljud av (mute)
+	ZH_CN	消音
+
+LCMUTED
+	CS	ztlumeno
+	DA	lyden er slået fra
+	DE	Stumm geschaltet
+	EN	muted
+	ES	silenciado
+	FI	mykistetty
+	FR	en sourdine
+	HE	מושתק
+	IT	audio disattivato
+	JA	ミュート
+	NL	gedempt
+	NO	stille
+	PL	wyciszony
+	PT	silencioso
+	RU	Без звука
+	SV	ljud av
+	ZH_CN	消音中
+
+SEARCH
+	CS	Vyhledat
+	DA	Søg
+	DE	Suchen
+	EN	Search
+	ES	Buscar
+	FI	Etsi
+	FR	Recherche
+	HE	חיפוש
+	IT	Cerca
+	JA	音楽を検索する
+	NL	Zoeken
+	NO	Søk
+	PL	Szukaj
+	PT	Procurar Música
+	RU	Поиск
+	SV	Sök
+	ZH_CN	搜查音乐
+
+GLOBAL_SEARCH
+	CS	Vyhledat
+	DA	Søg
+	DE	Suchen
+	EN	Search
+	ES	Buscar
+	FI	Etsi
+	FR	Recherche
+	HE	חיפוש
+	IT	Cerca
+	JA	音楽を検索する
+	NL	Zoeken
+	NO	Søk
+	PL	Szukaj
+	PT	Procurar Música
+	RU	Поиск
+	SV	Sök
+	ZH_CN	搜查音乐
+
+GLOBAL_SEARCH_IN
+# SLT: this expands to "Search XYZ in: ABC, DEF", where ABC, DEF is a list of items below this title, and %s is replaced with the search term.
+	CS	Hledat %s v:
+	DA	Søg efter %s i:
+	DE	%s suchen in:
+	EN	Search %s in:
+	ES	Buscar %s en:
+	FI	Etsi %s kohteesta:
+	FR	Rechercher %s dans :
+	IT	Cerca %s in:
+	NL	%s zoeken in:
+	NO	Søk etter %s i:
+	PL	Szukaj %s w:
+	RU	Искать %s в:
+	SV	Sök efter %s i:
+
+SEARCHING
+	CS	Hledání...
+	DA	Søger...
+	DE	Suchvorgang läuft ...
+	EN	Searching...
+	ES	Buscando...
+	FI	Etsitään...
+	FR	Recherche en cours...
+	HE	מחפש...
+	IT	Ricerca in corso...
+	JA	検索中...
+	NL	Bezig met zoeken...
+	NO	Søker...
+	PL	Wyszukiwanie...
+	PT	À procura...
+	RU	Поиск...
+	SV	Söker...
+	ZH_CN	搜查中
+
+MORE
+	CS	Další
+	DA	Mere...
+	DE	Mehr
+	EN	More
+	ES	Más
+	FI	Lisää
+	FR	Plus
+	HE	עוד
+	IT	Altro
+	NL	Meer
+	NO	Mer
+	PL	Więcej
+	RU	Дополнительно
+	SV	Mer
+	ZH_CN	更多
+
+CREATE_MIX
+	CS	Vytvořit mix
+	DA	Opret miks
+	DE	Mix erstellen
+	EN	Create Mix
+	ES	Crear mezcla
+	FI	Luo sekoitus
+	FR	Créer un mix
+	HE	יצירת מיקס
+	IT	Crea raccolta
+	NL	Mix maken
+	NO	Lag en miks
+	PL	Utwórz składankę
+	RU	Плей-лист под настроение
+	SV	Skapa mix
+	ZH_CN	产生混音
+
+URL
+	CS	Adresa URL
+	DA	URL
+	DE	URL
+	EN	URL
+	ES	URL
+	FI	URL
+	FR	URL
+	HE	כתובת URL
+	IT	URL
+	NL	URL
+	NO	URL
+	PL	URL
+	RU	URL
+	SV	URL
+	ZH_CN	网址
+
+PATH
+	CS	Cesta
+	DE	Pfad
+	EN	Path
+	FR	Chemin
+	NL	Pad
+	SV	Sökväg
+
+HELP
+	CS	Nápověda
+	DA	Hjælp
+	DE	Hilfe
+	EN	Help
+	ES	Ayuda
+	FI	Ohje
+	FR	Aide
+	HE	עזרה
+	IT	Guida in linea
+	JA	ヘルプ
+	NL	Help
+	NO	Hjelp
+	PL	Pomoc
+	PT	Ajuda
+	RU	Справка
+	SV	Hjälp
+	ZH_CN	帮助
+
+UP
+	CS	Nahoru
+	DA	Op
+	DE	Nach oben
+	EN	Up
+	ES	Arriba
+	FI	Ylös
+	FR	Haut
+	HE	למעלה
+	IT	Su
+	JA	上
+	NL	Omhoog
+	NO	Opp
+	PL	W górę
+	RU	Вверх
+	SV	Upp
+	ZH_CN	上
+
+DOWN
+	CS	Dolů
+	DA	Ned
+	DE	Nach unten
+	EN	Down
+	ES	Abajo
+	FI	Alas
+	FR	Bas
+	HE	למטה
+	IT	Giù
+	JA	下
+	NL	Omlaag
+	NO	Ned
+	PL	W dół
+	RU	Вниз
+	SV	Ner
+	ZH_CN	下
+
+EDIT
+	CS	Upravit
+	DA	Rediger
+	DE	Bearbeiten
+	EN	Edit
+	ES	Editar
+	FI	Muokkaa
+	FR	Modifier
+	HE	עריכה
+	IT	Modifica
+	JA	編集
+	NL	Bewerken
+	NO	Rediger
+	PL	Edytuj
+	RU	Изменить
+	SV	Redigera
+	ZH_CN	编辑
+
+INFORMATION
+	CS	Informace
+	DA	Oplysninger
+	DE	Informationen
+	EN	Information
+	ES	Información
+	FI	Tiedot
+	FR	Informations
+	HE	מידע
+	IT	Informazioni
+	JA	インフォメーション
+	NL	Informatie
+	NO	Informasjon
+	PL	Informacje
+	RU	Информация
+	SV	Information
+	ZH_CN	信息
+
+JIVE_SQUEEZEBOX_INFORMATION
+	CS	Informace o Squeezeboxu
+	DA	Oplysninger om Squeezebox
+	DE	Informationen zur Squeezebox
+	EN	Squeezebox Information
+	ES	Información de Squeezebox
+	FI	Squeezeboxin tiedot
+	FR	Informations sur la Squeezebox
+	IT	Informazioni su Squeezebox
+	NL	Squeezebox informatie
+	NO	Informasjon om Squeezebox
+	PL	Squeezebox – informacje
+	RU	Информация Squeezebox
+	SV	Squeezebox-information
+
+INFORMATION_MENU_PLAYER
+	CS	Informace o přehrávači
+	DA	Oplysninger om afspiller
+	DE	Player-Informationen
+	EN	Player Information
+	ES	Información de reproductor
+	FI	Soittimen tiedot
+	FR	Informations sur la platine
+	HE	מידע אודות הנגן
+	IT	Informazioni sul lettore
+	JA	プレーヤー情報
+	NL	Muziekspeler informatie
+	NO	Spillerinformasjon
+	PL	Informacje o odtwarzaczu
+	RU	Информация о плеере
+	SV	Spelarinformation
+	ZH_CN	播放表信息
+
+INFORMATION_SPECIFIC_PLAYER
+	CS	%s Informace
+	DA	Oplysninger om %s
+	DE	Informationen zu %s
+	EN	%s Information
+	ES	Información de %s
+	FI	%s - tiedot
+	FR	Informations %s
+	IT	Informazioni su %s
+	NL	%s informatie
+	NO	Informasjon om %s
+	PL	%s - informacje
+	RU	Информация о %s
+	SV	Information om %s
+
+INFORMATION_MENU_SERVER
+	CS	Informace serveru
+	DA	Logitech Media Server
+	DE	Logitech Media Server
+	EN	Logitech Media Server
+	ES	Logitech Media Server
+	FI	Palvelimen tiedot
+	FR	Logitech Media Server
+	HE	מידע אודות השרת
+	IT	Logitech Media Server
+	JA	サーバー情報
+	NL	Logitech Media Server
+	NO	Server informasjon
+	SV	Server-information
+	ZH_CN	伺服器信息
+
+INFORMATION_MENU_LIBRARY
+	CS	Statistika knihovny
+	DA	Statistik for bibliotek
+	DE	Musiksammlungsstatistik
+	EN	Library Statistics
+	ES	Estadísticas de biblioteca
+	FI	Kirjaston tilastot
+	FR	Statistiques de la bibliothèque musicale
+	HE	פרטים סטטיסטיים אודות הספרייה
+	IT	Statistiche libreria
+	JA	ライブラリー統計
+	NL	Mediabibliotheek statistieken
+	NO	Biblioteksstatistikk
+	PL	Statystyka biblioteki
+	RU	Статистика медиатеки
+	SV	Biblioteksstatistik
+	ZH_CN	音乐库统计
+
+INFORMATION_MENU_MODULE
+	CS	Zásuvné moduly (pluginy)
+	DA	Udvidelsesmoduler
+	DE	Plugin-Module
+	EN	Plugin Modules
+	ES	Módulos de complementos
+	FI	Laajennusmoduulit
+	FR	Modules plugins
+	IT	Moduli plugin
+	NL	Plug-in modules
+	NO	Plugin-moduler
+	PL	Moduły dodatków
+	RU	Подключаемые модули
+	SV	Plugin-moduler
+
+INFORMATION_PLAYER_NAME
+	CS	Název Squeezeboxu
+	DA	Navn på Squeezebox
+	DE	Squeezebox-Name
+	EN	Squeezebox Name
+	ES	Nombre de Squeezebox
+	FI	Squeezeboxin nimi
+	FR	Nom de la Squeezebox
+	IT	Nome Squeezebox
+	NL	Squeezebox naam
+	NO	Navn på Squeezebox
+	PL	Nazwa usługi Squeezebox
+	RU	Название Squeezebox
+	SV	Squeezebox-namn
+
+INFORMATION_PLAYER_NAME_ABBR
+	CS	Název
+	DA	Navn
+	DE	Name
+	EN	Name
+	ES	Nombre
+	FI	Nimi
+	FR	Nom
+	IT	Nome
+	NL	Naam
+	NO	Navn
+	PL	Nazwa
+	RU	Имя
+	SV	Namn
+
+INFORMATION_PLAYER_MODEL
+	CS	Model přehrávače
+	DA	Afspillermodel
+	DE	Player-Modell
+	EN	Player Model
+	ES	Modelo de reproductor
+	FI	Soittimen malli
+	FR	Modèle platine
+	HE	דגם הנגן
+	IT	Modello del lettore
+	JA	プレーヤーモデル
+	NL	Model van muziekspeler
+	NO	Spillermodell
+	PL	Model odtwarzacza
+	RU	Модель плеера
+	SV	Spelarmodell
+	ZH_CN	播放机型号
+
+INFORMATION_PLAYER_MODEL_ABBR
+	CS	Model
+	DA	Model
+	DE	Modell
+	EN	Model
+	ES	Modelo
+	FI	Malli
+	FR	Modèle
+	IT	Modello
+	NL	Model
+	NO	Modell
+	PL	Model
+	RU	Модель
+	SV	Modell
+
+INFORMATION_FIRMWARE_ABBR
+	CS	Firmware
+	DA	Firmware
+	DE	Firmware
+	EN	Firmware
+	ES	Firmware
+	FI	Laitteisto-ohjelmisto
+	FR	Micrologiciel
+	IT	Firmware
+	NL	Firmware
+	NO	Fastvare
+	PL	Oprogramowanie układowe
+	RU	Микропрограмма
+	SV	Inbyggd programvara
+
+INFORMATION_PLAYER_IP
+	CS	IP adresa přehrávače
+	DA	Afspillerens IP-adresse
+	DE	IP-Adresse des Players
+	EN	Player IP Address
+	ES	Dirección IP de reproductor
+	FI	Soittimen IP-osoite
+	FR	Adresse IP platine
+	HE	כתובת ה-IP של הנגן
+	IT	Indirizzo IP del lettore
+	JA	プレーヤーIPアドレス
+	NL	IP-adres van muziekspeler
+	NO	Spillerens IP-adresse
+	PL	Adres IP odtwarzacza
+	RU	IP-адрес плеера
+	SV	Spelarens IP-adress
+	ZH_CN	播放机IP地址
+
+INFORMATION_PLAYER_IP_ABBR
+	CS	IP adresa
+	DA	IP
+	DE	IP
+	EN	IP
+	ES	IP
+	FI	IP
+	FR	IP
+	IT	IP
+	NL	IP
+	NO	IP
+	PL	Adres IP
+	RU	IP-адрес
+	SV	IP
+
+INFORMATION_PLAYER_PORT
+	CS	Číslo portu přehrávače
+	DA	Afspiller-portnummer
+	DE	Player-Portnummer
+	EN	Player Port Number
+	ES	Número de puerto de reproductor
+	FI	Soittimen portin numero
+	FR	Port de la platine
+	HE	מספר היציאה של הנגן
+	IT	Porta lettore
+	NL	Poortnummer van muziekspeler
+	NO	Spillerens port
+	PL	Numer portu odtwarzacza
+	RU	Номер порта плеера
+	SV	Portnummer för spelare
+	ZH_CN	播放机端口号
+
+INFORMATION_PLAYER_PORT_ABBR
+	CS	Port
+	DA	Port
+	DE	Anschluss
+	EN	Port
+	ES	Puerto
+	FI	Portti
+	FR	Port
+	IT	Porta
+	NL	Poort
+	NO	Port
+	PL	Port
+	RU	Порт
+	SV	Port
+
+INFORMATION_PLAYER_MAC
+	CS	MAC adresa přehrávače
+	DA	Afspillerens MAC-adresse
+	DE	MAC-Adresse des Players
+	EN	Player MAC Address
+	ES	Dirección MAC de reproductor
+	FI	Soittimen MAC-osoite
+	FR	Adresse MAC platine
+	HE	כתובת ה-MAC של הנגן
+	IT	Indirizzo MAC del lettore
+	JA	プレーヤーMACアドレス
+	NL	MAC-adres van muziekspeler
+	NO	Spillerens MAC-adresse
+	PL	Adres MAC odtwarzacza
+	RU	MAC-адрес плеера
+	SV	Spelarens MAC-adress
+	ZH_CN	播放机MAC地址
+
+INFORMATION_PLAYER_MAC_ABBR
+	CS	MAC
+	DA	MAC
+	DE	MAC
+	EN	MAC
+	ES	MAC
+	FI	MAC
+	FR	MAC
+	IT	MAC
+	NL	MAC
+	NO	MAC
+	PL	MAC
+	RU	MAC
+	SV	MAC
+
+INFORMATION_PLAYER_SIGNAL_STRENGTH
+	CS	Síla bezdrátového signálu
+	DA	Styrke af trådløst signal
+	DE	Stärke des drahtlosen Signals
+	EN	Wireless Signal Strength
+	ES	Intensidad de señal inalámbrica
+	FI	Langattoman signaalin voimakkuus
+	FR	Puissance signal sans fil
+	HE	עוצמת אות אלחוטי
+	IT	Potenza segnale rete senza fili
+	JA	ワイヤレス信号強度
+	NL	Sterkte van draadloos signaal
+	NO	Trådløs signalstyrke
+	PL	Siła sygnału sieci bezprzewodowej
+	RU	Уровень беспроводного сигнала
+	SV	Trådlös signalstyrka
+	ZH_CN	无线讯号强度
+
+INFORMATION_PLAYER_SIGNAL_STRENGTH_ABBR
+	CS	Bezdrátový signál
+	DA	Trådløst signal
+	DE	Kabellos-Signal
+	EN	Wireless Signal
+	ES	Señal inalámbrica
+	FI	Langaton signaali
+	FR	Signal sans fil
+	IT	Segnale rete senza fili
+	NL	Draadloos signaal
+	NO	Trådløst signal
+	PL	Sygnał sieci bezprzewodowej
+	RU	Беспроводной сигнал
+	SV	Trådlös signal
+
+INFORMATION_CLIENTS
+	CS	Celkem rozpoznáno přehrávačů
+	DA	Samlet antal kendte afspillere
+	DE	Anzahl erkannter Player
+	EN	Total Players Recognized
+	ES	Total de reproductores reconocidos
+	FI	Tunnistettuja soittimia yhteensä
+	FR	Platines identifiées
+	HE	מספר כולל של נגנים שזוהו
+	IT	Totale lettori riconosciuti
+	JA	認識されたプレーヤー数
+	NL	Totaal aantal herkende muziekspelers
+	NO	Totalt antall tilkoplede spillere
+	PL	Razem rozpoznanych odtwarzaczy
+	RU	Всего распознанных плееров
+	SV	Totalt antal anslutna spelare
+	ZH_CN	被认出的播放机总数
+
+INFORMATION_CACHEDIR
+	CS	Složka mezipaměti
+	DA	Mappe til cache
+	DE	Zwischenspeicher-Ordner
+	EN	Cache Folder
+	ES	Carpeta de caché
+	FI	Välimuistikansio
+	FR	Dossier du cache
+	IT	Cartella cache
+	NL	Cache map
+	NO	Hurtigbuffermappe
+	PL	Folder pamięci podręcznej
+	RU	Папка "Кэш"
+	SV	Cachemapp
+
+INFORMATION_PREFSDIR
+	CS	Složka preferencí
+	DA	Mappe til indstillinger
+	DE	Ordner für Einstellungen
+	EN	Preferences Folder
+	ES	Carpeta de preferencias
+	FI	Määrityskansio
+	FR	Dossier des préférences
+	IT	Cartella delle preferenze
+	NL	Voorkeuren map
+	NO	Mappe for innstillinger
+	PL	Folder preferencji
+	RU	Папка "Предпочтения"
+	SV	Mappen Inställningar
+
+INFORMATION_PLUGINDIRS
+	CS	Složky zásuvných modulů
+	DA	Mapper med udvidelsesmoduler
+	DE	Ordner für Extras
+	EN	Plugin Folders
+	ES	Carpetas de extras
+	FI	Laajennuskansiot
+	FR	Dossiers des plugins
+	IT	Cartelle dei plugin
+	NL	Plug-in mappen
+	NO	Plugin-mapper
+	PL	Foldery dodatków
+	RU	Папки подключаемых модулей
+	SV	Mappar för plugin-program
+
+INFORMATION_BINDIRS
+	CS	Složka pomocných aplikací
+	DE	Ordner für Hilfsprogramme
+	EN	Helper Applications Folder
+	FR	Dossier pour les applications utilitaires
+	NL	Hulpapplicaties map
+	NO	Mappe for støtteprogrammer
+	PL	Folder aplikacji pomocniczych
+	SV	Mapp för hjälpprogram
+
+INFORMATION_ARCHITECTURE
+	CS	Architektura platformy
+	DA	Platformarkitektur
+	DE	Plattformarchitektur
+	EN	Platform Architecture
+	ES	Arquitectura de plataforma
+	FI	Järjestelmän arkkitehtuuri
+	FR	Architecture de la plate-forme
+	IT	Architettura piattaforma
+	NL	Platformarchitectuur
+	NO	Plattformarkitektur
+	PL	Architektura platformy
+	RU	Архитектура платформы
+	SV	Plattformsarkitektur
+
+INFORMATION_ARCHITECTURE_ABBR
+	CS	Platforma
+	DA	Platform
+	DE	Plattform
+	EN	Platform
+	ES	Plataforma
+	FI	Järjestelmä
+	FR	Plate-forme
+	IT	Piattaforma
+	NL	Platform
+	NO	Plattform
+	PL	Platforma
+	RU	Платформа
+	SV	Plattform
+
+INFORMATION_SERVER_IP
+	CS	IP adresa serveru
+	DA	Serverens IP-adresse
+	DE	IP-Adresse des Servers
+	EN	Server IP Address
+	ES	Dirección IP de servidor
+	FI	Palvelimen IP-osoite
+	FR	Adresse IP du serveur
+	HE	כתובת ה-IP של השרת
+	IT	Indirizzo IP del server
+	JA	サーバーIPアドレス
+	NL	IP-adres van server
+	NO	Serverens IP-adresse
+	PL	Adres IP serwera
+	RU	IP-адрес сервера
+	SV	Serverns IP-adress
+	ZH_CN	服务器IP地址
+
+INFORMATION_SERVER_IP_ABBR
+	CS	IP adresa
+	DA	IP
+	DE	IP
+	EN	IP
+	ES	IP
+	FI	IP
+	FR	IP
+	IT	IP
+	NL	IP
+	NO	IP
+	PL	Adres IP
+	RU	IP-адрес
+	SV	IP
+
+INFORMATION_SERVER_HTTP
+	CS	Číslo portu HTTP serveru
+	DA	Serverens HTTP-portnummer
+	DE	Server-HTTP-Portnummer
+	EN	Server HTTP Port Number
+	ES	Número de puerto HTTP de servidor
+	FI	HTTP-palvelimen portin numero
+	FR	Port HTTP du serveur
+	HE	מספר יציאת ה-HTTP של השרת
+	IT	Porta HTTP server
+	JA	サーバーHTTPポート番号
+	NL	HTTP-poortnummer van server
+	NO	HTTP-serverens portnummer
+	PL	Numer portu HTTP serwera
+	RU	Номер HTTP-порта сервера
+	SV	HTTP-serverns portnummer
+	ZH_CN	服务器HTTP端口号
+
+INFORMATION_SERVER_HTTP_ABBR
+	CS	Port HTTP
+	DA	HTTP-port
+	DE	HTTP-Port
+	EN	HTTP Port
+	ES	Puerto HTTP
+	FI	HTTP-portti
+	FR	Port HTTP
+	IT	Porta HTTP
+	NL	HTTP-poort
+	NO	HTTP-port
+	PL	Port HTTP
+	RU	HTTP-порт
+	SV	HTTP-port
+
+INFORMATION_ALBUMS
+	CS	Celkem alb
+	DA	Samlet antal album
+	DE	Anzahl Alben
+	EN	Total Albums
+	ES	Total de álbumes
+	FI	Levyjä yhteensä
+	FR	Albums
+	HE	מספר אלבומים כולל
+	IT	Numero album
+	JA	アルバム数
+	NL	Totaal aantal albums
+	NO	Totalt antall album
+	PL	Razem albumów
+	RU	Всего альбомов
+	SV	Totalt antal album
+	ZH_CN	专辑总数
+
+INFORMATION_ARTISTS
+	CS	Celkem interpretů
+	DA	Samlet antal kunstnere
+	DE	Anzahl Interpreten
+	EN	Total Artists
+	ES	Total de artistas
+	FI	Artisteja yhteensä
+	FR	Artistes
+	HE	מספר מבצעים כולל
+	IT	Numero artisti
+	JA	アーチスト数
+	NL	Totaal aantal artiesten
+	NO	Totalt antall artister
+	PL	Razem wykonawców
+	RU	Всего исполнителей
+	SV	Totalt antal artister
+	ZH_CN	艺人总数
+
+INFORMATION_GENRES
+	CS	Celkem žánrů
+	DA	Samlet antal genrer
+	DE	Anzahl Stilrichtungen
+	EN	Total Genres
+	ES	Total de géneros
+	FI	Genrejä yhteensä
+	FR	Genres
+	HE	מספר סגנונות כולל
+	IT	Totale generi musicali
+	JA	ジャンル数
+	NL	Totaal aantal genres
+	NO	Totalt antall sjangere
+	PL	Razem gatunków
+	RU	Всего жанров
+	SV	Totalt antal genrer
+	ZH_CN	歌曲曲风总数
+
+INFORMATION_TRACKS
+	CS	Celkem skladeb
+	DA	Numre i alt
+	DE	Anzahl Titel
+	EN	Total Tracks
+	ES	Total de pistas
+	FI	Raitoja yhteensä
+	FR	Morceaux
+	HE	מספר רצועות כולל
+	IT	Totale brani
+	JA	曲数
+	NL	Totaal aantal nummers
+	NO	Totalt antall spor
+	PL	Całkowita liczba utworów
+	RU	Всего дорожек
+	SV	Totalt antal spår
+	ZH_CN	音轨总数
+
+INFORMATION_TIME
+	CS	Celková doba přehrávání
+	DA	Samlet spilletid
+	DE	Gesamte Spieldauer
+	EN	Total Playing Time
+	ES	Total de tiempo de reproducción
+	FI	Kokonaissoittoaika
+	FR	Durée totale
+	HE	משך השמעה כולל
+	IT	Tempo totale d'ascolto
+	JA	総再生時間
+	NL	Totale speeltijd
+	NO	Samlet avspillingstid
+	PL	Całkowity czas odtwarzania
+	RU	Общее время воспроизведения
+	SV	Total speltid
+	ZH_CN	播放时间总长
+
+INFORMATION_VERSION
+	CS	Verze
+	DA	Version
+	DE	Version
+	EN	Version
+	ES	Versión
+	FI	Versio
+	FR	Version
+	HE	גרסה
+	IT	Versione
+	JA	バージョン
+	NL	Versie
+	NO	Versjon
+	PL	Wersja
+	RU	Версия
+	SV	Version
+	ZH_CN	版本
+
+INFORMATION_HOSTNAME
+	CS	Název hostitele
+	DA	Værtsnavn
+	DE	Hostname
+	EN	Hostname
+	ES	Nombre de host
+	FI	Isäntänimi
+	FR	Nom d'hôte
+	HE	שם המארח
+	IT	Nome host
+	NL	Hostnaam
+	NO	Vertsnavn
+	PL	Nazwa hosta
+	RU	Имя хоста
+	SV	Värdnamn
+	ZH_CN	主机名字
+
+INFORMATION_OPERATINGSYSTEM
+	CS	Operační systém
+	DA	Styresystem
+	DE	Betriebssystem
+	EN	Operating system
+	ES	Sistema operativo
+	FI	Käyttöjärjestelmä
+	FR	Système d'exploitation
+	IT	Sistema operativo
+	NL	Besturingssysteem
+	NO	Operativsystem
+	PL	System operacyjny
+	RU	Операционная система
+	SV	Operativsystem
+
+INFORMATION_OPERATINGSYSTEM_ABBR
+	CS	OS
+	DA	Operativsystem
+	DE	BS
+	EN	OS
+	ES	Sistema operativo
+	FI	Käyttöjärjestelmä
+	FR	SE
+	IT	Sistema operativo
+	NL	Besturingssysteem
+	NO	OS
+	PL	System
+	RU	ОС
+	SV	Operativsystem
+
+IS
+	CS	je
+	DA	er
+	DE	ist
+	EN	is
+	ES	es
+	FI	on
+	FR	est
+	HE	הוא
+	IT	è
+	JA	ある
+	NL	is
+	NO	er
+	PL	jest
+	RU	является
+	SV	är
+	ZH_CN	是
+
+NOT
+	CS	ne
+	DA	ikke
+	DE	nicht
+	EN	not
+	ES	no
+	FI	ei ole
+	FR	différent(e) de
+	HE	לא
+	IT	non
+	JA	ない
+	NL	niet
+	NO	ikke
+	PL	nie
+	RU	не
+	SV	inte
+	ZH_CN	不
+
+RANGE
+	CS	v rozsahu
+	DE	Bereich
+	EN	range
+	FR	compris entre
+	NL	bereik
+	NO	område
+	PL	zakres
+	SV	område
+
+COLON
+	CS	:
+	DA	:
+	DE	:
+	EN	:
+	ES	:
+	FI	:
+	FR	 :
+	HE	:
+	IT	:
+	JA	:
+	NL	:
+	NO	:
+	PL	:
+	RU	:
+	SV	:
+	ZH_CN	：
+
+SQUEEZENETWORK_CONNECT
+	CS	mysqueezebox.com
+	DA	mysqueezebox.com
+	DE	mysqueezebox.com
+	EN	mysqueezebox.com
+	ES	mysqueezebox.com
+	FI	mysqueezebox.com
+	FR	mysqueezebox.com
+	IT	mysqueezebox.com
+	NL	mysqueezebox.com
+	NO	mysqueezebox.com
+	PL	mysqueezebox.com
+	RU	mysqueezebox.com
+	SV	mysqueezebox.com
+
+COMPILATION
+	CS	Sbírka
+	DA	Kompilation
+	DE	Kompilation
+	EN	Compilation
+	ES	Compilación
+	FI	Kokoelma
+	FR	Compilation
+	HE	אוסף
+	IT	Compilation
+	NL	Verzameling
+	NO	Samling
+	PL	Kompilacja
+	RU	Сборка
+	SV	Samling
+	ZH_CN	合辑
+
+VARIOUSARTISTS
+	CS	Různí interpreti
+	DA	Diverse kunstnere
+	DE	Diverse Interpreten
+	EN	Various Artists
+	ES	Varios artistas
+	FI	Eri artisteja
+	FR	Artistes divers
+	HE	מבצעים שונים
+	IT	Artisti vari
+	NL	Diverse artiesten
+	NO	Diverse artister
+	PL	Różni wykonawcy
+	RU	Различные исполнители
+	SV	Blandade artister
+	ZH_CN	多位艺人
+
+TRACKARTIST
+	CS	Interpret skladby
+	DA	Nummerets kunstner
+	DE	Titelinterpret
+	EN	Track Artist
+	ES	Artista de pista
+	FI	Raidan artisti
+	FR	Artiste de la piste
+	HE	מבצע הרצועה
+	IT	Artista brano
+	NL	Artiest van nummer
+	NO	Sporartist
+	PL	Wykonawca utworu
+	RU	Исполнитель дорожки
+	SV	Spårets artist
+	ZH_CN	音轨艺人
+
+ALBUMARTIST
+	CS	Interpret alba
+	DA	Albumkunstner
+	DE	Album-Interpret
+	EN	Album Artist
+	ES	Artista de álbum
+	FI	Levyartisti
+	FR	Artiste, Album
+	HE	מבצע האלבום
+	IT	Artista album
+	NL	Albumartiest
+	NO	Albumartist
+	PL	Wykonawca albumu
+	RU	Исполнитель альбома
+	SV	Albumartist
+	ZH_CN	专辑艺人
+
+LYRICS
+	CS	Texty písní
+	DA	Tekster
+	DE	Texte
+	EN	Lyrics
+	ES	Letras
+	FI	Sanoitukset
+	FR	Paroles
+	HE	מילים
+	IT	Testi
+	NL	Songtekst
+	NO	Sangtekst
+	PL	Tekst utworu
+	RU	Тексты
+	SV	Text
+	ZH_CN	歌词
+
+ARTWORK
+	CS	Obal alba
+	DA	Albumcover
+	DE	Plattenhülle
+	EN	Artwork
+	ES	Carátula
+	FI	Kansitaide
+	FR	Pochettes
+	HE	עטיפה
+	IT	Copertine
+	NL	Albumhoezen
+	NO	Albumomslag
+	PL	Okładka
+	RU	Обложка
+	SV	Albumomslag
+	ZH_CN	封面图
+
+SORT_ARTISTALBUM
+	CS	Interpret, album
+	DA	Kunstner, album
+	DE	Interpret, Album
+	EN	Artist, Album
+	ES	Artista, álbum
+	FI	Artisti, levy
+	FR	Artiste, Album
+	HE	מבצע, אלבום
+	IT	Artista, album
+	NL	Artiest, Album
+	NO	Artist, album
+	PL	Wykonawca, album
+	RU	Исполнитель, альбом
+	SV	Artist, Album
+	ZH_CN	艺人，专辑
+
+SORT_ARTISTYEARALBUM
+	CS	Interpret, rok, album
+	DA	Kunstner, år, album
+	DE	Interpret, Jahr, Album
+	EN	Artist, Year, Album
+	ES	Artista, año, álbum
+	FI	Artisti, vuosi, levy
+	FR	Artiste, Année, Album
+	HE	מבצע, שנה, אלבום
+	IT	Artista, anno, album
+	NL	Artiest, Jaar, Album
+	NO	Artist, år, album
+	PL	Wykonawca, rok, album
+	RU	Исполнитель, год, альбом
+	SV	Artist, År, Album
+	ZH_CN	一人，年份，专辑
+
+VISUALIZER_EXTENDED_TEXT
+	CS	Rozšířené zobrazení textu
+	DA	Udvidet tekstvisning
+	DE	Erweiterte Textanzeige
+	EN	Extended Text Display
+	ES	Presentación de texto extendido
+	FI	Laajennettu tekstinäyttö
+	FR	Informations texte étendues
+	HE	תצוגת טקסט מורחב
+	IT	Testo esteso
+	NL	Uitgebreide tekst weergave
+	NO	Utvidet tekstvisning
+	PL	Wyświetlanie rozszerzonego tekstu
+	RU	Расширенный текстовый экран
+	SV	Utökad textvisning
+	ZH_CN	扩展显示
+
+VISUALIZER_SPECTRUM_ANALYZER
+	CS	Spektrální analyzátor
+	DA	Spektrumanalyse
+	DE	Oszillograph
+	EN	Spectrum Analyzer
+	EN_GB	Spectrum Analyser
+	ES	Analizador de espectro
+	FI	Spektrianalysaattori
+	FR	Analyseur de spectre
+	HE	מנתח הספקטרום
+	IT	Analizzatore di spettro
+	NL	Spectrumanalyser
+	NO	Spektralanalyse
+	PL	Analizator widma
+	RU	Анализатор спектра
+	SV	Spektrumanalys
+	ZH_CN	音谱分析器
+
+VISUALIZER_ANALOG_VUMETER
+	CS	Analogový měřič hlasitosti
+	DA	Analogt VU-meter
+	DE	Analoger VU-Meter
+	EN	Analog VU Meter
+	ES	Medidor VU analógico
+	FI	Analoginen VU-mittari
+	FR	VUmètre analogique
+	HE	מד VU אנלוגי
+	IT	Indicatore VU analogico
+	NL	Analoge VU meter
+	NO	Analog VU-måler
+	PL	Analogowy wskaźnik wysterowania
+	RU	Аналоговый волюметр
+	SV	Analog VU-mätare
+	ZH_CN	模拟VU表
+
+VISUALIZER_DIGITAL_VUMETER
+	CS	Digitální měřič hlasitosti
+	DA	Digitalt VU-meter
+	DE	Digitaler VU-Meter
+	EN	Digital VU Meter
+	ES	Medidor VU digital
+	FI	Digitaalinen VU-mittari
+	FR	VUmètre numérique
+	HE	מד VU דיגיטלי
+	IT	Indicatore VU digitale
+	NL	Digitale VU meter
+	NO	Digital VU-måler
+	PL	Cyfrowy wskaźnik wysterowania
+	RU	Цифровой волюметр
+	SV	Digital VU-mätare
+	ZH_CN	数码VU表
+
+SETUP_VISUALIZERMODE
+	CS	Obrazovka vizualizace
+	DA	Visualisering
+	DE	Visualisierung
+	EN	Visualizer Screen
+	ES	Pantalla de visualizador
+	FI	Visualisointinäyttö
+	FR	Mode visualisation
+	HE	מסך מייצג ויזואלי
+	IT	Visualizzatore
+	NL	Visualisatiescherm
+	NO	Effektvisning
+	PL	Ekran wizualizacji
+	RU	Экран визуализатора
+	SV	Mätarskärm
+	ZH_CN	视像屏幕
+
+SETUP_ANALOGOUTMODE
+	CS	Linkový výstup
+	DA	Linjeudgang
+	DE	Line-Out
+	EN	Line Out
+	ES	Salida de línea
+	FI	Linjalähtö
+	FR	Sortie ligne
+	IT	Uscita
+	NL	Lijnuitgang
+	NO	Utgang
+	PL	Wyjście liniowe
+	RU	Линейный выход
+	SV	Utgång
+
+ANALOGOUTMODE_SUBOUT
+	CS	Subwoofer
+	DA	Subwoofer
+	DE	Subwoofer
+	EN	Subwoofer
+	ES	Subwoofer
+	FI	Subwoofer
+	FR	Subwoofer
+	IT	Subwoofer
+	NL	Subwoofer
+	NO	Basshøyttaler
+	PL	Subwoofer
+	RU	Сабвуфер
+	SV	Baselement
+
+ANALOGOUTMODE_HEADPHONE
+	CS	Sluchátka
+	DA	Hovedtelefoner
+	DE	Kopfhörer
+	EN	Headphones
+	ES	Auriculares
+	FI	Kuulokkeet
+	FR	Casques
+	IT	Cuffie
+	NL	Hoofdtelefoon
+	NO	Hodetelefoner
+	PL	Słuchawki
+	RU	Наушники
+	SV	Hörlurar
+
+ANALOGOUTMODE_ALWAYS_ON
+	CS	Vždy zapnuto
+	DA	Altid slået til
+	DE	Immer aktiv
+	EN	Always On
+	ES	Activado siempre
+	FI	Aina käytössä
+	FR	Toujours activé
+	IT	Sempre attivata
+	NL	Altijd aan
+	NO	Alltid på
+	PL	Zawsze włączone
+	RU	Всегда вкл.
+	SV	Alltid på
+
+ANALOGOUTMODE_ALWAYS_OFF
+	CS	Vždy vypnuto
+	DA	Altid slået fra
+	DE	Immer aus
+	EN	Always Off
+	ES	Desactivado siempre
+	FI	Ei koskaan käytössä
+	FR	Toujours éteint
+	IT	Sempre disattivata
+	NL	Altijd uit
+	NO	Alltid av
+	PL	Zawsze wyłączone
+	RU	Всегда откл.
+	SV	Alltid av
+
+INFORMATION_PLAYER_VOLTAGE
+	CS	Napětí
+	DA	Spænding
+	DE	Spannung
+	EN	Voltage
+	ES	Voltaje
+	FI	Jännite
+	FR	Tension
+	HE	מתח
+	IT	Voltaggio
+	NL	Voltage
+	NO	Spenning
+	PL	Napięcie
+	RU	Напряжение
+	SV	Spänning
+	ZH_CN	伏特
+
+INFORMATION_PLAYER_VOLTAGE_ABBR
+	CS	Napětí
+	DA	Spænding
+	DE	Spannung
+	EN	Voltage
+	ES	Voltaje
+	FI	Jännite
+	FR	Tension
+	HE	מתח
+	IT	Voltaggio
+	NL	Voltage
+	NO	Spenning
+	PL	Napięcie
+	RU	Напряжение
+	SV	Spänning
+	ZH_CN	伏特
+
+SRC
+	CS	Zdroj digitálního vstupu
+	DA	Kilde for digitalt input
+	DE	Digitale Eingangsquelle
+	EN	Digital Input Source
+	ES	Origen de entrada digital
+	FI	Digitaalisen tulon lähde
+	FR	Source d'entrée numérique
+	HE	מקור קלט דיגיטלי
+	IT	Sorgente ingresso digitale
+	NL	Digitale invoerbron
+	NO	Digital inndatakilde
+	PL	Cyfrowe źródło sygnału wejściowego
+	RU	Источник цифрового входа
+	SV	Digital ingångskälla
+	ZH_CN	数码输入源
+
+SETUP_DEBUG_SERVER_LOG
+	CS	Soubor protokolu Logitech Media Serveru
+	DA	Logfil for Logitech Media Server
+	DE	Logitech Media Server-Logdatei
+	EN	Logitech Media Server Log File
+	ES	Archivo de registro de Logitech Media Server
+	FI	Logitech Media Serverin lokitiedosto
+	FR	Fichier journal du Logitech Media Server
+	IT	File di registro di Logitech Media Server
+	NL	Logboek van Logitech Media Server
+	NO	Logitech Media Server loggfil
+	PL	Plik dziennika programu Logitech Media Server
+	RU	Файл журнала Logitech Media Server
+	SV	Loggfil för Logitech Media Server
+
+LINES
+	CS	řádků
+	DA	linjer
+	DE	Zeilen
+	EN	lines
+	ES	líneas
+	FI	riviä
+	FR	lignes
+	IT	righe
+	NL	regels
+	NO	linjer
+	PL	wiersze
+	RU	строки
+	SV	rader
+
+SCANNER_PROGRESS
+	CS	Detaily prohledávání médií
+	DA	Detaljer om mediesøgning
+	DE	Details zum Medien-Scan
+	EN	Media Scan Details
+	ES	Detalles de examen multimedia
+	FI	Mediahaun tiedot
+	FR	Détails de l'analyse du contenu multimédia
+	IT	Dettagli analisi file multimediali
+	NL	Details van mediascan
+	NO	Detaljer om søk etter mediefiler
+	PL	Szczegóły przeszukiwania multimediów
+	RU	Сведения о сканировании мультимедиа
+	SV	Information om mediesökning
+
+FAILURE_PROGRESS
+	CS	Prohledávání médií bylo neočekávaně ukončeno (%s)
+	DA	Søgningen blev afsluttet uventet (%s)
+	DE	Durchsuchen der Mediensammlung unerwartet abgebrochen (%s)
+	EN	Media scan terminated unexpectedly (%s)
+	ES	El examen de material multimedia terminó inesperadamente (%s)
+	FI	Mediahaku päättyi odottamatta (%s)
+	FR	L'analyse du contenu multimédia s'est terminée de façon inattendue (%s)
+	IT	Analisi dei file multimediali interrotta in modo imprevisto (%s)
+	NL	Mediascan onverwacht beëindigd (%s)
+	NO	Mediesøket stoppet plutselig (%s)
+	PL	Przeszukiwanie multimediów zostało przerwane nieoczekiwanie (%s)
+	RU	Сканирование мультимедиа было неожиданно прервано (%s)
+	SV	Mediesökningen avslutades oväntat (%s)
+
+SCAN_ABORTED_PROGRESS
+	CS	Prohledávání bylo manuálně přerušeno uživatelem
+	DA	Søgningen blev afbrudt manuelt af brugeren
+	DE	Vorgang wurde vom Benutzer manuell abgebrochen.
+	EN	Scan was manually aborted by the user
+	ES	El usuario anuló manualmente el examen
+	FI	Käyttäjä keskeytti tarkistuksen manuaalisesti
+	FR	L'utilisateur a interrompu manuellement l'analyse
+	IT	Analisi annullata manualmente dall'utente
+	NL	Mediascan handmatig afgebroken door gebruiker
+	NO	Søket ble manuelt avbrutt av brukeren
+	PL	Przeszukiwanie zostało ręcznie przerwane przez użytkownika
+	RU	Сканирование было прервано пользователем
+	SV	Sökningen avbröts manuellt av användaren
+
+DIRECTORY_PROGRESS
+	CS	Prohledávání adresářů
+	DA	Indeksering af mapper
+	DE	Verzeichnis wird durchsucht
+	EN	Directory Scan
+	ES	Examen de directorios
+	FI	Hakemistohaku
+	FR	Analyse du répertoire
+	IT	Analisi delle directory
+	NL	Mappen scannen
+	NO	Katalogsøk
+	PL	Przeszukiwanie katalogu
+	RU	Сканирование каталога
+	SV	Mappsökning
+
+DISCOVERING_DIRECTORY_PROGRESS
+	CS	Vyhledávání souborů/adresářů
+	DA	Sådan finder du filer/mapper
+	DE	Dateien/Verzeichnisse werden erkannt
+	EN	Discovering files/directories
+	ES	Detectando archivos/directorios
+	FI	Tiedostojen ja hakemistojen etsiminen
+	FR	Détection des fichiers/répertoires
+	IT	Rilevamento di file/directory
+	NL	Bestanden/mappen detecteren
+	NO	Finne filer/kataloger
+	PL	Wykrywanie plików i katalogów
+	RU	Поиск файлов/папок
+	SV	Leta efter filer/kataloger
+
+DIRECTORY_DELETED_PROGRESS
+	CS	Odebírání odstraněných souborů
+	DA	Fjerner slettede filer
+	DE	Gelöschte Dateien werden entfernt
+	EN	Removing deleted files
+	ES	Quitando archivos eliminados
+	FI	Poista poistetut tiedostot
+	FR	Enlèvement des fichiers supprimés
+	IT	Rimozione dei file eliminati in corso
+	NL	Verwijderde bestanden weghalen
+	NO	Fjerner slettede filer
+	PL	Kasowanie usuniętych plików
+	RU	Убрать удаленные файлы
+	SV	Ta bort borttagna filer
+
+DIRECTORY_NEW_PROGRESS
+	CS	Prohledávání nových hudebních souborů
+	DA	Gennemsøger nye musikfiler
+	DE	Neue Musikdateien werden durchsucht
+	EN	Scanning new music files
+	ES	Examinando archivos de música nuevos
+	FI	Tarkistetaan uudet musiikkitiedostot
+	FR	Analyse des nouveaux fichiers musicaux
+	IT	Analisi dei nuovi file musicali
+	NL	Nieuwe muziekbestanden scannen
+	NO	Søker i nye musikkfiler
+	PL	Trwa przeszukiwanie nowych plików muzycznych
+	RU	Сканирование новых музыкальных файлов
+	SV	Söka igenom nya musikfiler
+
+DIRECTORY_CHANGED_PROGRESS
+	CS	Prohledávání změněných souborů
+	DA	Tjekker ændrede filer
+	DE	Geänderte Dateien werden durchsucht
+	EN	Scanning changed files
+	ES	Examinando archivos modificados
+	FI	Tarkistaa muutettuja tiedostoja
+	FR	Analyse des fichiers modifiés
+	IT	Analisi file modificati in corso
+	NL	Gewijzigde bestanden worden gescand
+	NO	Søker i endrede filer
+	PL	Przeszukiwanie zmienionych plików
+	RU	Сканирование измененных файлов
+	SV	Söker igenom ändrade filer
+
+PLAYLIST_PROGRESS
+	CS	Prohledávání seznamu skladeb
+	DA	Søgning efter afspilningslister
+	DE	Suche Wiedergabelisten
+	EN	Playlist Scan
+	ES	Examen de listas de reproducción
+	FI	Soittoluetteloiden haku
+	FR	Analyse de liste de lecture
+	IT	Analisi playlist
+	NL	Scannen van afspeellijsten
+	NO	Søk etter spilleliste
+	PL	Przeszukiwanie listy odtwarzania
+	RU	Сканирование плей-листа
+	SV	Sökning i spellista
+
+RUNNING
+	CS	Spuštěno
+	DA	Kører
+	DE	Läuft
+	EN	Running
+	ES	En ejecución
+	FI	Käynnistetty
+	FR	En cours d'exécution
+	IT	In esecuzione
+	NL	Actief
+	NO	Kjører
+	PL	Uruchomiony
+	RU	Выполняется
+	SV	Körs
+
+COMPLETE
+	CS	Dokončeno
+	DA	Fuldstændig
+	DE	Beendet
+	EN	Complete
+	ES	Completado
+	FI	Valmis
+	FR	Terminé
+	IT	Completo
+	NL	Voltooien
+	NO	Fullført
+	PL	Gotowe
+	RU	Завершено
+	SV	Fullständig
+
+TOTAL_TIME
+# SLT: please not that this isn't the total time of a playlist, but of the scanning process
+	CS	Celkový čas:
+	DA	Samlet tid:
+	DE	Laufzeit:
+	EN	Total Time:
+	ES	Tiempo total:
+	FI	Kokonaisaika:
+	FR	Durée totale :
+	IT	Tempo totale:
+	NL	Totale tijd:
+	NO	Samlet tid:
+	PL	Całkowity czas:
+	RU	Общее время:
+	SV	Total tid:
+
+SETUP_VIEW_NOT_SCANNING
+	CS	Zobrazit podrobnosti o předchozím prohledávání
+	DA	Vis detaljer om sidste gennemsøgning
+	DE	Zeige Details zur vorherigen Suche
+	EN	View Previous Scan Details
+	ES	Ver detalles de examen previos
+	FI	Näytä edellisen tarkistuksen tiedot
+	FR	Afficher les détails de l'analyse précédente
+	IT	Visualizza dettagli analisi precedente
+	NL	Details van vorige scan bekijken
+	NO	Vis detaljer for forrige søk
+	PL	Wyświetl szczegóły poprzedniego przeszukiwania
+	RU	Сведения предыдущего сканирования
+	SV	Visa information om föregående sökning
+
+CLOSE
+	CS	Zavřít
+	DA	Luk
+	DE	Schließen
+	EN	Close
+	ES	Cerrar
+	FI	Sulje
+	FR	Fermer
+	IT	Chiudi
+	NL	Sluiten
+	NO	Lukk
+	PL	Zamknij
+	RU	Закрыть
+	SV	Stäng
+
+JIVE_PLAY_ALL_SONGS
+	CS	Přehrát všechny skladby
+	DA	Afspil alle numre
+	DE	Alle Titel wiedergeben
+	EN	Play all songs
+	ES	Reproducir todas las canciones
+	FI	Soita kaikki kappaleet
+	FR	Lire tous les morceaux
+	IT	Riproduci tutti i brani
+	NL	Alle nummers afspelen
+	NO	Spill av alle sanger
+	PL	Odtwórz wszystkie utwory
+	RU	Воспроизвести все песни
+	SV	Spela upp alla låtar
+
+JIVE_DELETE_PLAYLIST
+	CS	Odstranit seznam skladeb\n%s
+	DA	Slet afspilningsliste\n%s
+	DE	Wiedergabeliste löschen\n%s
+	EN	Delete Playlist\n%s
+	ES	Eliminar lista de reproducción\n%s
+	FI	Poista soittoluettelo\n%s
+	FR	Supprimer la liste de lecture\n%s
+	IT	Elimina playlist\n%s
+	NL	Afspeellijst verwijderen\n%s
+	NO	Slett spillelisten\n%s
+	PL	Usuń listę odtwarzania\n%s
+	RU	Удалить плей-лист\n%s
+	SV	Ta bort spellistan\n%s
+
+JIVE_DELETE_FROM_FAVORITES
+	CS	Odstranit z oblíbených položek
+	DA	Slet favorit
+	DE	Favorit löschen
+	EN	Delete Favorite
+	EN_GB	Delete Favourite
+	ES	Eliminar favorito
+	FI	Poista suosikki
+	FR	Supprimer les favoris
+	HE	עבור ימינה למחיקה
+	IT	Elimina preferito
+	NL	Favoriet verwijderen
+	NO	Fjern favoritt
+	PL	Usuń ulubione
+	RU	Удалить элемент выбранного
+	SV	Ta bort favorit
+
+JIVE_SAVE_TO_FAVORITES
+	CS	Uložit do oblíbených položek
+	DA	Føj til favoritter
+	DE	In Favoriten speichern
+	EN	Save to Favorites
+	EN_GB	Save to Favourites
+	ES	Guardar en favoritos
+	FI	Tallenna suosikkeihin
+	FR	Enregistrer dans les favoris
+	IT	Salva nei preferiti
+	NL	In favorieten opslaan
+	NO	Lagre i favoritter
+	PL	Zapisz w ulubionych
+	RU	Сохранить в избранном
+	SV	Spara i Favoriter
+
+ADD_TO_END
+	CS	Přidat na konec
+	DA	Føj til i slutningen
+	DE	Am Ende hinzufügen
+	EN	Add to End
+	ES	Agregar al final
+	FI	Lisää loppuun
+	FR	Ajouter à la fin
+	IT	Aggiungi alla fine
+	NL	Aan eind toevoegen
+	NO	Legg til på slutten
+	PL	Dodaj na końcu
+	RU	Добавить в конец
+	SV	Lägg till i slutet
+
+JIVE_SEARCHFOR_HELP
+	CS	Pomocí kolečka měňte písmena a stisknutím středového tlačítka proveďte výběr. Chcete-li spustit hledání, stiskněte znovu středové tlačítko.
+	DA	Brug drejeknappen til at skifte bogstav, og tryk på midterknappen for at vælge det. Tryk på midterknappen igen for at begynde søgningen.
+	DE	Wählen Sie den gewünschten Buchstaben mit dem Rad und drücken Sie zum Bestätigen die mittlere Taste. Drücken Sie zum Starten der Suche die mittlere Taste erneut.
+	EN	Use the scroll wheel to change letters, then press the center button to select that letter. Press the center button again to start your search.
+	EN_GB	Use the scroll wheel to change letters, then press the centre button to select that letter. Press the centre button again to start your search.
+	ES	Cambie de letra con la rueda de desplazamiento y pulse el botón central para seleccionarla. Pulse de nuevo el botón central para iniciar la búsqueda.
+	FI	Voit vaihtaa kirjainta vierityskiekolla ja valita kirjaimen keskipainikkeella. Käynnistä haku painamalla keskipainiketta uudelleen.
+	FR	Utiliser la molette pour choisir une lettre, puis appuyer sur le bouton central afin de la sélectionner. Appuyer à nouveau sur le bouton central pour démarrer la recherche.
+	IT	Utilizzare la rotellina per cambiare le lettere, quindi premere il pulsante centrale per selezionarle. Premere nuovamente il pulsante centrale per avviare la ricerca.
+	NL	Gebruik het scrollwiel om naar een andere letter te gaan. Druk dan op de middelste knop om die letter te selecteren. Druk nogmaals op de middelste knop om je zoekopdracht te starten.
+	NO	Du kan endre bokstav med rullehjulet, og velge bokstav med midtknappen. Trykk på midtknappen på nytt for å starte søket.
+	PL	Użyj pokrętła, aby zmienić litery, a następnie naciśnij środkowy przycisk w celu wybrania litery. Naciśnij ponownie środkowy przycisk, aby rozpocząć wyszukiwanie.
+	RU	Прокручивая колесико, дойдите до нужной буквы и нажмите центральную кнопку, чтобы выбрать букву. Затем нажмите центральную кнопку еще раз, чтобы запустить поиск.
+	SV	Markera en bokstav med rullningshjulet och tryck sedan på mittenknappen för att välja bokstaven. Tryck på mittenknappen igen när du vill börja söka.
+
+JIVE_CHANGEPLAYERNAME_HELP
+	CS	Ke změně písmen použijte rolovací kolečko, k výběru stiskněte střední tlačítko. Opětovným stiskem středního tlačítka změňte název vašeho přehrávače.
+	DA	Brug drejeknappen til at skifte bogstav, og tryk på midterknappen for at vælge det. Tryk på midterknappen igen for at ændre navnet på afspilleren.
+	DE	Wählen Sie den gewünschten Buchstaben mit dem Rad und drücken Sie zum Bestätigen die mittlere Taste. Drücken Sie die mittlere Taste erneut, um den Namen des Players zu ändern.
+	EN	Use the scroll wheel to change letters, then press the center button to select that letter. Press the center button again to change the name of your player.
+	EN_GB	Use the scroll wheel to change letters, then press the centre button to select that letter. Press the centre button again to change the name of your player.
+	ES	Cambie de letra con la rueda de desplazamiento y pulse el botón central para seleccionarla. Pulse de nuevo el botón central para cambiar el nombre del reproductor.
+	FI	Voit vaihtaa kirjainta vierityskiekolla ja valita kirjaimen keskipainikkeella. Vaihda soittimen nimi painamalla keskipainiketta uudelleen.
+	FR	Utilisez la molette pour changer les lettres, puis appuyez sur le bouton central pour effectuer la sélection. Appuyez à nouveau sur le bouton central pour modifier le nom de la platine.
+	IT	Utilizzare la rotellina per cambiare le lettere, quindi premere il pulsante centrale per selezionarle. Premere nuovamente il pulsante centrale per cambiare il nome del lettore.
+	NL	Gebruik het scrollwiel om naar een andere letter te gaan. Druk dan op de middelste knop om die letter te selecteren. Druk nogmaals op de middelste knop om de naam van de muziekspeler te wijzigen.
+	NO	Du kan endre bokstav med rullehjulet, og velge bokstav med midtknappen. Trykk på midtknappen igjen for å endre navnet på spilleren.
+	PL	Użyj pokrętła, aby zmienić litery, a następnie naciśnij środkowy przycisk w celu wybrania litery. Naciśnij ponownie środkowy przycisk, aby zmienić nazwę odtwarzacza.
+	RU	Прокручивайте колесико до нужной буквы и нажимайте для выбора центральную кнопку. Затем нажмите центральную кнопку еще раз, чтобы изменить имя плеера.
+	SV	Markera en bokstav med rullningshjulet och tryck sedan på mittenknappen för att välja bokstaven. Tryck på mittenknappen igen när du vill ändra spelarens namn.
+
+JIVE_SAVEPLAYLIST_HELP
+	CS	Pomocí otočného ovladače měníte písmena a stisknutím středového tlačítka písmeno potvrdíte. Další stisknutím středového tlačítka spustíte hledání. Dalším stisknutím středového tlačítka uložíte seznam skladeb.
+	DA	Brug drejeknappen til at skifte bogstav, og tryk på midterknappen for at vælge det. Tryk på midterknappen igen for at gemme afspilningslisten.
+	DE	Wählen Sie den gewünschten Buchstaben mit dem Rad und drücken Sie zum Bestätigen die mittlere Taste. Drücken Sie zum Speichern der Wiedergabeliste die mittlere Taste erneut.
+	EN	Use the scroll wheel to change letters, then press the center button to select that letter. Press the center button again to save the playlist.
+	EN_GB	Use the scroll wheel to change letters, then press the centre button to select that letter. Press the centre button again to save the playlist.
+	ES	Cambie de letra con la rueda de desplazamiento y pulse el botón central para seleccionar la deseada. Pulse de nuevo el botón central para guarda la lista de reproducción.
+	FI	Voit vaihtaa kirjainta vierityskiekolla ja valita kirjaimen keskipainikkeella. Tallenna soittoluettelo painamalla keskipainiketta uudelleen.
+	FR	Utilisez la molette pour changer les lettres, puis appuyez sur le bouton central pour effectuer la sélection. Appuyez sur le bouton central à nouveau pour enregistrer la liste de lecture.
+	IT	Utilizzare la rotellina per cambiare le lettere, quindi premere il pulsante centrale per selezionarle. Premere nuovamente il pulsante centrale per salvare la playlist.
+	NL	Gebruik het scrollwiel om naar een andere letter te gaan. Druk dan op de middelste knop om die letter te selecteren. Druk nogmaals op de middelste knop om de afspeellijst op te slaan.
+	NO	Du kan endre bokstav med rullehjulet, og velge bokstav med midtknappen. Trykk på midtknappen på nytt for å lagre spillelisten.
+	PL	Użyj pokrętła, aby zmienić litery, a następnie naciśnij środkowy przycisk w celu wybrania litery. Naciśnij ponownie środkowy przycisk, aby zapisać listę odtwarzania.
+	RU	Прокручивайте колесико до нужной буквы и нажимайте для выбора центральную кнопку. Затем нажмите центральную кнопку еще раз, чтобы сохранить плей-лист.
+	SV	Markera en bokstav med rullningshjulet och tryck sedan på mittenknappen för att välja bokstaven. Tryck på mittenknappen igen när du vill spara spellistan.
+
+JIVE_ALLOWEDCHARS_WITHCAPS
+	CS	 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()_+{}|:\"'<>?-=,./~`[];0123456789
+	DA	 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()_+{}|:\"'<>?-=,./~`[];0123456789
+	DE	 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()_+{}|:\"'<>?-=,./~`[];0123456789
+	EN	 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()_+{}|:\"'<>?-=,./~`[];0123456789
+	ES	 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()_+{}|:\"'<>?-=,./~`[];0123456789
+	FI	 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()_+{}|:\"'<>?-=,./~`[];0123456789
+	FR	 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()_+{}|:\"'<>?-=,./~`[];0123456789
+	IT	 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()_+{}|:\"'<>?-=,./~`[];0123456789
+	NL	 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()_+{}|:\"'<>?-=,./~`[];0123456789
+	NO	 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()_+{}|:\"'<>?-=,./~`[];0123456789
+	PL	 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()_+{}|:\"'<>?-=,./~`[];0123456789
+	RU	 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()_+{}|:\"'<>?-=,./~`[];0123456789
+	SV	 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()_+{}|:\"'<>?-=,./~`[];0123456789
+
+JIVE_ALARMSET_HELP
+	CS	Číslice hodin změňte pomocí otočného ovladače, výběr potvrďte stisknutím středového tlačítka. Po zadání času nastavte čas budíku stisknutím středového tlačítka.
+	DA	Brug drejeknappen til at skifte tal på uret, og tryk på midterknappen for at vælge det. Tryk på midterknappen når klokkeslættet er angivet for at indstille vækketidspunktet.
+	DE	Wählen Sie die gewünschte Ziffer mit dem Rad und drücken Sie zum Bestätigen die mittlere Taste. Drücken Sie die mittlere Taste, nachdem Sie die Weckzeit eingestellt haben.
+	EN	Use the scroll wheel to change clock digits, then press the center button to select that digit. Press the center button after time is entered to set the alarm time.
+	EN_GB	Use the scroll wheel to change clock digits, then press the centre button to select that digit. Press the centre button after time is entered to set the alarm time.
+	ES	Cambie los dígitos del reloj con la rueda de desplazamiento y pulse el botón central para seleccionar el dígito deseado. Pulse el botón central después de introducir la hora para configurar la hora de la alarma.
+	FI	Voit vaihtaa kellon numeroita vierityskiekolla ja valita numeron keskipainikkeella. Paina keskipainiketta, kun olet asettanut herätysajan.
+	FR	Utilisez la molette pour changer les chiffres de l'horloge, puis appuyez sur le bouton central pour effectuer la sélection. Appuyez sur le bouton central une fois l'heure sélectionnée pour définir l'heure de l'alarme.
+	IT	Utilizzare la rotellina per cambiare le cifre dell'orario, quindi premere il pulsante centrale per selezionarle. Per impostare la sveglia, premere il pulsante centrale dopo avere inserito l'ora.
+	NL	Gebruik het scrollwiel om klokcijfers te wijzigen. Druk dan op de middelste knop om dat cijfer te selecteren. Nadat de tijd is ingevoerd, druk je op de middelste knop om de alarmtijd in te stellen.
+	NO	Du kan endre klokkesifrene med rullehjulet, og velge tall med midtknappen. Når du har angitt alarmtid, trykker du på midtknappen for å bekrefte den.
+	PL	Użyj pokrętła, aby zmienić cyfry zegara, a następnie naciśnij środkowy przycisk w celu wybrania cyfry. Po wprowadzeniu godziny naciśnij środkowy przycisk, w celu ustawienia godziny alarmu.
+	RU	Измените цифры часов с помощью колесика прокрутки, а затем нажмите центральную кнопку для выбора этой цифры. После ввода времени нажмите центральную кнопку, чтобы установить время будильника.
+	SV	Markera en siffra för klockslaget med rullningshjulet och tryck sedan på mittenknappen för att välja siffran. När du har angett tiden trycker du på mittenknappen för att ställa in tiden för alarmet.
+
+JIVE_POPUP_ADDING_TO_PLAYLIST
+	CS	Přidávání \n%s\ndo seznamu skladeb...
+	DA	Føjer\n%s\ntil afspilningsliste...
+	DE	%s\nwird zur Wiedergabeliste\nhinzugefügt...
+	EN	Adding\n%s\nto Playlist...
+	ES	Agregando\n%s\na lista de reproducción...
+	FI	Lisätään\n%s\nsoittoluetteloon...
+	FR	Ajout de\n%s\nà la liste de lecture...
+	IT	Aggiunta di\n%s\nalla playlist in corso...
+	NL	Bezig met toevoegen van\n%s\naan afspeellijst...
+	NO	Legger\n%s\ntil spillelisten...
+	PL	Dodawanie\n%s\ndo listy odtwarzania...
+	RU	Добавление\n%s\nв плей-лист...
+	SV	Lägger till\n%s\ni spellistan...
+
+JIVE_POPUP_ADDING_TO_PLAY_NEXT
+	CS	Přidávání\n%s\na přehrání jako další...
+	DA	Føjer\n%s\ntil spil næste gang...
+	DE	\n%s\nhinzufügen und als nächstes spielen...
+	EN	Adding\n%s\nto play next...
+	ES	Agregando\n%s\npara reproducir a continuación...
+	FI	Lisätään\n%s\nsoitettavaksi seuraavaksi...
+	FR	Ajout de\n%s\naprès le morceau en cours...
+	IT	Aggiunta di\n%s\ncome brano successivo...
+	NL	Bezig met toevoegen van\n%s\nom als volgende af te spelen...
+	NO	Legger\n%s\ntil som neste spor ...
+	PL	Dodawanie\n%s\ndo odtworzenia jako następny...
+	RU	Добавление\n%s\nдля воспроизведения...
+	SV	Lägger till\n%s\n som nästa låt...
+
+JIVE_POPUP_ADDING
+	CS	Přidávání
+	DA	Tilføjer
+	DE	Einfügen von...
+	EN	Adding
+	ES	Agregando
+	FI	Lisääminen
+	FR	Ajout
+	IT	Aggiunta
+	NL	Toevoegen
+	NO	Legger til
+	PL	Dodawanie
+	RU	Добавление
+	SV	Lägger till
+
+JIVE_POPUP_TO_PLAY_NEXT
+	CS	přehrát další...
+	DA	bliver spillet næste gang...
+	DE	und als nächstes spielen...
+	EN	to play next...
+	ES	para reproducir a continuación...
+	FI	soitetaan seuraavaksi...
+	FR	à lire à la suite...
+	IT	come brano successivo...
+	NL	om als volgende af te spelen...
+	NO	neste låt er...
+	PL	do odtworzenia jako następny...
+	RU	воспроизвести след...
+	SV	spelar härnäst...
+
+JIVE_POPUP_NOW_PLAYING
+	CS	Právě hraje\n%s
+	DA	Nu spiller\n%s
+	DE	Aktueller Titel\n%s
+	EN	Now Playing\n%s
+	ES	Reproducción en curso\n%s
+	FI	Nyt soi\n%s
+	FR	Lecture \n%s en cours
+	IT	Riproduzione in corso di\n%s
+	NL	Speelt nu\n%s
+	NO	Spilles nå\n%s
+	PL	Teraz odtwarzane\n%s
+	RU	Воспроизводится\n%s
+	SV	Nu spelas\n%s
+
+JIVE_TURN_PLAYER_ON
+	CS	Zapnout %s
+	DA	Tænd for %s
+	DE	%s einschalten
+	EN	Turn On %s
+	ES	Encender %s
+	FI	Kytke päälle %s
+	FR	Activer %s
+	IT	Accendi %s
+	NL	%s aanzetten
+	NO	Slå på %s
+	PL	Włącz %s
+	RU	Включить %s
+	SV	Slå på %s
+
+JIVE_TURN_PLAYER_OFF
+	CS	Vypnout %s
+	DA	Sluk for %s
+	DE	%s ausschalten
+	EN	Turn Off %s
+	ES	Apagar %s
+	FI	Sammuta %s
+	FR	Désactiver %s
+	IT	Spegni %s
+	NL	%s uitzetten
+	NO	Slå av %s
+	PL	Wyłącz %s
+	RU	Отключить %s
+	SV	Stäng av %s
+
+PLAYER_NAME
+	CS	Název
+	DA	Navn
+	DE	Name
+	EN	Name
+	ES	Nombre
+	FI	Nimi
+	FR	Nom
+	IT	Nome
+	NL	Naam
+	NO	Navn
+	PL	Nazwa
+	RU	Имя
+	SV	Namn
+
+CANCEL
+	CS	Storno
+	DA	Annuller
+	DE	Abbrechen
+	EN	Cancel
+	ES	Cancelar
+	FI	Peruuta
+	FR	Annuler
+	IT	Annulla
+	NL	Annuleren
+	NO	Avbryt
+	PL	Anuluj
+	RU	Отмена
+	SV	Avbryt
+
+INSERT
+	CS	Vložit
+	DA	Indsæt
+	DE	Einfügen
+	EN	Insert
+	ES	Insertar
+	FI	Lisää
+	FR	Insérer
+	IT	Inserisci
+	NL	Invoegen
+	NO	Sett inn
+	PL	Wstaw
+	RU	Вставить
+	SV	Infoga
+
+SEEK_ERROR_TYPE_NOT_SUPPORTED
+	CS	Nelze hledat v datových proudech typu %s
+	DA	Der kan ikke søges i en stream af typen %s
+	DE	Suchlauf in Streams des Typs %s nicht möglich
+	EN	Cannot seek in streams of type %s
+	ES	Imposible desplazarse en secuencias del tipo %s
+	FI	Ei voi hakea virroista, jotka ovat tyyppiä %s
+	FR	Impossible de rechercher dans les flux de type %s
+	IT	Impossibile eseguire ricerca negli stream del tipo %s
+	NL	Kan niet zoeken in streams van type %s
+	NO	Kan ikke søke i strømmer av typen %s
+	PL	Nie można przeszukiwać strumieni typu %s
+	RU	Поиск в потоках типа %s невозможен
+	SV	Det går inte att söka i strömmar av typen: %s.
+
+RECENT_SEARCHES
+	CS	Poslední hledání
+	DA	Seneste søgninger
+	DE	Letzte Suchvorgänge
+	EN	Recent Searches
+	ES	Búsquedas recientes
+	FI	Viimeisimmät haut
+	FR	Recherches récentes
+	IT	Ricerche recenti
+	NL	Recente zoekopdrachten
+	NO	Nylige søk
+	PL	Ostatnie wyszukiwania
+	RU	Недавние поисковые запросы
+	SV	Nyligen gjorda sökningar
+
+ALBUMS_SORT_METHOD
+	CS	Způsob řazení alb
+	DA	Sorteringsmetode af album
+	DE	Sortierverfahren für Alben
+	EN	Albums Sort Method
+	ES	Método de ordenación de álbumes
+	FI	Levyjen lajittelutapa
+	FR	Méthode de tri des albums
+	IT	Metodo ordinamento album
+	NL	Sorteer methode voor albums
+	NO	Albumsortering
+	PL	Metoda sortowania albumów
+	RU	Метод сортировки альбомов
+	SV	Sorteringsmetod för album
+
+PLAYER_BRIGHTNESS
+	CS	Jas přehrávače
+	DA	Afspillerens lysstyrke
+	DE	Player-Helligkeit
+	EN	Player Brightness
+	ES	Brillo de reproductor
+	FI	Soittimen kirkkaus
+	FR	Luminosité de la platine
+	IT	Luminosità lettore
+	NL	Helderheid van muziekspeler
+	NO	Lysstyrke på spiller
+	PL	Jasność odtwarzacza
+	RU	Яркость плеера
+	SV	Ljusstyrka för spelare
+
+MOREINFO
+	CS	Další informace
+	DA	Flere oplysninger
+	DE	Weitere Infos
+	EN	More Info
+	ES	Más información
+	FI	Lisätietoja
+	FR	Plus d'infos
+	IT	Ulteriori informazioni
+	NL	Meer informatie
+	NO	Mer informasjon
+	PL	Więcej informacji
+	RU	Дополнительная информация
+	SV	Mer information
+
+SETUP_SHOWCOUNT
+	CS	Zobrazit počet nabídek
+	DA	Vis placering på menu
+	DE	Position im Menü anzeigen
+	EN	Show Menu Count
+	ES	Mostrar recuento de menú
+	FI	Näytä paikka valikossa
+	FR	Afficher la position dans le menu
+	IT	Mostra num. voci menu
+	NL	Toon positie in menu
+	NO	Vis antall menyelementer
+	PL	Pokaż licznik menu
+	RU	Показать число меню
+	SV	Visa menyplacering
+
+SETUP_SHOWCOUNT_ALWAYS
+	CS	Vždy zobrazit
+	DA	Vis altid
+	DE	Immer anzeigen
+	EN	Show Always
+	ES	Mostrar siempre
+	FI	Näytä aina
+	FR	Toujours afficher
+	IT	Mostra sempre
+	NL	Altijd tonen
+	NO	Vis alltid
+	PL	Pokazuj zawsze
+	RU	Всегда отображать
+	SV	Visa alltid
+
+SETUP_SHOWCOUNT_TEMP
+	CS	Během rolování
+	DA	Mens der rulles
+	DE	Bei Laufschrift
+	EN	While Scrolling
+	ES	Al desplazarse
+	FI	Vierityksen aikana
+	FR	Lors du défilement
+	IT	Durante scorrimento
+	NL	Tijdens scrollen
+	NO	Ved rulling
+	PL	Podczas przewijania
+	RU	При прокрутке
+	SV	Vid rullning
+
+CLOCK
+	CS	Hodiny
+	DA	Ur
+	DE	Uhr
+	EN	Clock
+	ES	Reloj
+	FI	Kello
+	FR	Horloge
+	IT	Orologio
+	NL	Klok
+	NO	Klokke
+	PL	Zegar
+	RU	Часы
+	SV	Klocka
+
+BACKUP_ALARM
+	CS	Záložní budík
+	DA	Reservevækkeur
+	DE	Backup-Alarm
+	EN	Backup Alarm
+	ES	Alarma de emergencia
+	FI	Varahälytys
+	FR	Alarme de secours
+	IT	Sveglia di backup
+	NL	Back-up wekker
+	NO	Ekstravekking
+	PL	Alarm zapasowy
+	RU	Резервный будильник
+	SV	Reservalarm
+
+REDUCED_TO_PREVENT_CLIPPING
+	CS	%s pro zabránění ořezávání
+	DA	%s for at forhindre signalafskæring
+	DE	%s gegen Clipping
+	EN	%s to prevent clipping
+	ES	%s para evitar clipping
+	FI	%s leikkauksen estämiseksi
+	FR	%s pour empêcher l'ecrêtage
+	IT	%s per impedire il clipping
+	NL	%s om clipping te voorkomen
+	NO	%s for å forhindre klipping
+	PL	%s, aby zapobiec obcinaniu
+	RU	%s для предотвращения амплитудного ограничения
+	SV	%s för att förhindra distorsion
+
+NO_LIBRARY
+	CS	Není nakonfigurována žádná knihovna médií
+	DA	Der er ikke konfigureret et mediebibliotek
+	DE	Keine Medienbibliothek konfiguriert
+	EN	No media library configured
+	ES	No hay ninguna biblioteca multimedia configurada
+	FI	Mediakirjastoa ei ole määritetty
+	FR	Aucune bibliothèque multimédia n'a été configurée
+	IT	Nessuna libreria multimediale configurata
+	NL	Geen mediabibliotheek geconfigureerd
+	NO	Ingen mediebiblioteker er konfigurert
+	PL	Nie skonfigurowano biblioteki multimedialnej
+	RU	Не настроено ни одной библиотеки мультимедиа
+	SV	Inget mediebibliotek konfigurerat
+
+PRESETS_NOT_DEFINED
+	CS	Předvolba #%s není definována.
+	DA	Fast indstilling #%s er ikke defineret.
+	DE	Voreinstellung %s nicht definiert.
+	EN	Preset #%s not defined.
+	ES	No se ha definido la memoria #%s.
+	FI	Esiasetusta #%s ei ole määritetty.
+	FR	Présélection n°%s non définie.
+	HE	פריט מועדף ‎#%s לא מוגדר.
+	IT	Preimpostazione #%s non definita.
+	NL	Voorinstelling #%s niet gedefinieerd.
+	NO	Forhåndsinnstilling nr. %s er ikke angitt.
+	PL	Ustawienie domyślne #%s nie zdefiniowane.
+	RU	Предустановки #%s не определены.
+	SV	Förinställningen #%s har inte angetts.
+
+PRESET_ADDING
+	CS	Ukládám předvolbu #%s...
+	DA	Gemmer fast indstilling #%s...
+	DE	Voreinstellung %s wird gespeichert...
+	EN	Saving preset #%s...
+	ES	Guardando memoria #%s...
+	FI	Tallennetaan esiasetusta #%s...
+	FR	Enregistrement de la présélection n°%s...
+	HE	שומר פריטים מועדפים...
+	IT	Salvataggio preimpostazione #%s in corso...
+	NL	Voorinstelling #%s wordt opgeslagen...
+	NO	Lagrer forhåndsinnstilling nr. %s ...
+	PL	Zapisywanie zdefiniowanego ustawienia #%s...
+	RU	Сохранение набора настроек #%s...
+	SV	Förinställning #%s sparas...
+	ZH_CN	保存最喜爱的...
+
+PRESET_HOLD_TO_SAVE
+# SLT: instruction for the user to hold the button if he wants to save that preset
+	CS	Předvolba #%s (pro uložení přidržte)
+	DA	Fast indstilling #%s (hold knappen nede for at gemme)
+	DE	Voreinstellung #%s (zum Speichern gedrückt halten)
+	EN	Preset #%s (hold to save)
+	ES	Memoria #%s (mantener pulsado para guardar)
+	FI	Esiasetus #%s (tallenna pitämällä pohjassa)
+	FR	Présélection #%s (maintenir enfoncé pour enregistrer)
+	IT	Preimpostazione #%s (tenere premuto per salvare)
+	NL	Voorinstelling #%s (vasthouden om op te slaan)
+	NO	Forhåndsinnstilling nr. %s (hold nede knappen for å lagre)
+	PL	Zdefiniowane ustawienie #%s (przytrzymaj, aby zapisać)
+	RU	Установить #%s (для сохранения нажать и удерживать)
+	SV	Förinställning av #%s (håll ner för att spara)
+
+PRESET
+# SLT: a preset button on eg. the Radio
+	CS	Předvolba #%s
+	DA	Fast indstilling #%s
+	DE	Voreinstellung #%s
+	EN	Preset #%s
+	ES	Memoria #%s
+	FI	Esiasetus #%s
+	FR	Présélection #%s
+	IT	Preimpostazione #%s
+	NL	Voorinstelling #%s
+	NO	Forhåndsinnstilling nr. %s
+	PL	Zdefiniowane ustawienie #%s
+	RU	Установить #%s
+	SV	Förinställning av #%s
+
+RETRYING
+# SLT: keep this short
+	CS	Chyba připojení, připojuji znovu...
+	DA	Forbindelse mistet, prøver igen...
+	DE	Verbindung unterbrochen, wiederholen...
+	EN	Connection lost, retrying...
+	ES	Conexión perdida, reintentando...
+	FI	Yhteys poikki. Uusi yritys...
+	FR	Tentative de reconnexion...
+	IT	Connessione persa, nuovo tentativo...
+	NL	Verbinding verbroken, nieuwe poging...
+	NO	Mistet forbindelsen, prøver igjen ...
+	PL	Wznawianie połączenia...
+	RU	Нет подключения, еще раз...
+	SV	Anslutning bröts. Försöker igen...
+
+RETRY_LIMIT_EXCEEDED
+# SLT: keep this short
+	CS	Pokusy o připojení selhaly
+	DA	Kunne ikke forbinde
+	DE	Erneute Verbindung fehlgeschlagen
+	EN	Connection retries failed
+	ES	Fallo reintentos conexión
+	FI	Yritys epäonnistui
+	FR	Echec des tentatives de connexion
+	IT	Tentativi di connessione falliti
+	NL	Verbindingspogingen mislukt
+	NO	Gjenopprettingsforsøk mislyktes
+	PL	Niepowodzenie prób połączenia
+	RU	Повторные попытки подключения закончились неудачей
+	SV	Anslutningsförsök misslyckades
+
+UPDATE
+	CS	Aktualizace
+	DA	Opdatering
+	DE	Aktualisierung
+	EN	Update
+	ES	actualización
+	FI	Päivittää
+	FR	Mise à jour
+	IT	Aggiornamento
+	NL	Update
+	NO	Oppdaterer
+	PL	Aktualizacja
+	SV	Uppdatera

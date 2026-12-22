@@ -1,0 +1,74 @@
+application:
+  tcpPort: 3483
+  # Perl: --playeraddr — the address the players connect to; empty: all (e.g. 192.168.0.100 behind a recording proxy)
+  playerAddress: ""
+  udpPort: 3483
+  autoStart: true
+
+jslimserver:
+  # data-dir: set by JSlimServer.main (Windows %ProgramData%\JSlimServer, else /var/lib/jslimserver),
+  # override with --jslimserver.data-dir=... (see DataDirectories)
+  prefs-dir: ${jslimserver.data-dir}/prefs
+  db-dir: ${jslimserver.data-dir}/db
+  log-dir: ${jslimserver.data-dir}/logs
+
+spring:
+  application:
+    name: JSlimServer
+  web:
+    resources:
+      # no static folders of Boot: the root serves the WebUI from the jar (web.WebUiConfig)
+      add-mappings: false
+  threads:
+    virtual:
+      enabled: true
+  datasource:
+    # async: (AsynchronousFileChannel) — a thread interrupted while H2 reads does not close the file for everyone,
+    # as the default FileChannel does (ClosedByInterruptException)
+    url: jdbc:h2:async:${jslimserver.db-dir}/jslimserver;AUTO_SERVER=TRUE;NON_KEYWORDS=VALUE
+    username: sa
+    password: password
+    driverClassName: org.h2.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      # the schema comes from the Flyway migrations (db/migration); Hibernate only checks it
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          batch_size: 50
+        order_inserts: true
+        order_updates: true
+server:
+  port: 8080
+  netty:
+    # Perl: Slim::Web::HTTP KEEPALIVETIMEOUT — idle keep-alive connections are closed after 75 s
+    idle-timeout: 75s
+
+logging:
+  file:
+    name: ${jslimserver.log-dir}/server.log
+  pattern:
+    console: "%d %-5level %logger : %msg%n"
+    file: "%d %-5level [%thread] %logger : %msg%n"
+  level:
+    # INFO by default, like the LMS (its log categories are WARN/INFO); to debug, raise a package, e.g.
+    # net.haraldkreuzer.jslimserver.control: DEBUG — then the requests are logged with their content, passwords too
+    ROOT: INFO
+
+    org.eclipse: ERROR
+    org.springframework: ERROR
+    org.hibernate: ERROR
+    org.flywaydb: INFO
+    com.zaxxer: ERROR
+    reactor.netty: ERROR
+    io.netty: ERROR
+    # JDK 24+: ProcessBuilder.start() logs every process start on DEBUG with a stack trace of the caller (ffmpeg)
+    java.lang.ProcessBuilder: INFO
+
+    net.haraldkreuzer: INFO
+    net.haraldkreuzer.jslimserver.control.cometd.CometdHandler: WARN
+    net.haraldkreuzer.jslimserver.control.cometd.CometdManager: WARN
+    net.haraldkreuzer.jslimserver.core.slimproto.DiscoveryServer: WARN
+

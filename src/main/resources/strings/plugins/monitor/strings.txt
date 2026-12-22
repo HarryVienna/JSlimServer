@@ -1,0 +1,23 @@
+PLUGIN_MONITOR_MODULE_NAME
+	DE	Server-Auslastung
+	EN	Server Monitor
+
+PLUGIN_MONITOR_DESC
+	DE	Zeigt Live-Auslastung von CPU, Arbeitsspeicher, I/O, Speicherplatz sowie alle laufenden JSlimServer-Prozesse (Java, ffmpeg, Soloist, PipeWire) in der Weboberfläche unter „System → Auslastung“.
+	EN	Shows live CPU, memory, I/O, storage utilization and all running JSlimServer processes (Java, ffmpeg, Soloist, PipeWire) in the web UI under “System → Utilization”.
+
+PLUGIN_MONITOR_SAMPLE_INTERVAL
+	DE	Messintervall (Sekunden)
+	EN	Sample interval (seconds)
+
+PLUGIN_MONITOR_SAMPLE_INTERVAL_DESC
+	DE	Abstand zwischen zwei Messpunkten im Speicher-Ringpuffer (1 bis 10 Sekunden, Standard: 2).
+	EN	Interval between consecutive samples in the in-memory ring buffer (1 to 10 seconds, default: 2).
+
+PLUGIN_MONITOR_HISTORY_MINUTES
+	DE	Verlauf im Speicher (Minuten)
+	EN	In-memory history (minutes)
+
+PLUGIN_MONITOR_HISTORY_MINUTES_DESC
+	DE	Zeitraum der im Arbeitsspeicher vorgehaltenen Live-Verlaufsdaten (5 bis 240 Minuten, Standard: 60).
+	EN	Duration of live history kept in memory (5 to 240 minutes, default: 60).

@@ -1,0 +1,23 @@
+// the styles of this component only; the tokens and shared patterns are global (src/styles)
+
+// "restart now" under the note that the server needs a restart
+.restart-btn {
+  display: block;
+  margin-top: 0.5rem;
+  color: var(--text-primary);
+}
+
+.plugin-area-title {
+  margin: 1.5rem 0 0.5rem;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.plugin-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}

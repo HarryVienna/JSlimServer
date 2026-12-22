@@ -1,0 +1,533 @@
+/* ==========================================================================
+   JSlimServer WebUI — Responsive App-Shell & Views
+   ========================================================================== */
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 248px 1fr;
+  grid-template-rows: 1fr 86px;
+  height: 100vh;
+  /* the height the browser shows: on a phone without what its address bar covers */
+  height: 100dvh;
+  width: 100%;
+  overflow: hidden;
+  background: var(--bg-base);
+  color: var(--text-primary);
+}
+
+/* --------------------------------------------------------------------------
+   1. LEFT SIDEBAR (Desktop)
+   -------------------------------------------------------------------------- */
+.sidebar {
+  grid-row: 1 / 2;
+  grid-column: 1 / 2;
+  background: var(--bg-surface);
+  border-right: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.sidebar-header {
+  min-height: 75px;
+  box-sizing: border-box;
+  padding: 0 0.9rem;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.sidebar-nav-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 1.1rem 0.9rem 1.25rem;
+  gap: 1.4rem;
+}
+
+
+.nav-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.nav-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  padding: 0 0.65rem 0.3rem;
+  font-weight: 600;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.62rem 0.75rem;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-align: left;
+
+  svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+  }
+
+  .count {
+    margin-left: auto;
+    font-size: 0.75rem;
+    background: var(--bg-elevated);
+    color: var(--text-secondary);
+    padding: 0.1rem 0.45rem;
+    border-radius: 999px;
+  }
+
+  &:hover {
+    background: var(--bg-hover);
+    color: var(--text-primary);
+  }
+
+  &.active {
+    background: var(--bg-active);
+    color: var(--accent);
+    font-weight: 600;
+  }
+}
+
+.sidebar-footer {
+  margin-top: auto;
+}
+
+/* a navigation entry with a small button beside it (settings and the theme) */
+.nav-row {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+
+  .nav-item {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+.nav-icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.15s ease;
+
+  svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  &:hover {
+    background: var(--bg-hover);
+    color: var(--text-primary);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. WORKSPACE & TOPBAR
+   -------------------------------------------------------------------------- */
+.workspace {
+  grid-row: 1 / 2;
+  grid-column: 2 / 3;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.topbar {
+  height: 66px;
+  padding: 0 1.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-glass);
+  backdrop-filter: blur(16px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  z-index: 30;
+}
+
+/* only a phone has the top row (player switcher and queue): wider, the side bar holds the player switcher and the
+   theme, the player bar the queue — the views begin at the top */
+@media (min-width: 760px) {
+  .topbar {
+    display: none;
+  }
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.player-switcher-wrap {
+  position: relative;
+  min-width: 0;
+
+  &.sidebar-player-switcher {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+.player-pill {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+
+  &.sidebar-player-pill {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 0.45rem 0.65rem;
+    border-radius: 10px;
+    background: var(--bg-base);
+    overflow: hidden;
+
+    .player-pill-info {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+
+      .p-name {
+        font-size: 0.8rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .p-model {
+        font-size: 0.66rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    }
+  }
+
+  &:hover {
+    border-color: var(--accent);
+  }
+
+  .power-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--text-muted);
+    flex-shrink: 0;
+
+    &.on {
+      background: var(--warning);
+    }
+    &.playing {
+      background: var(--success);
+      box-shadow: 0 0 8px var(--success);
+    }
+  }
+
+  .player-pill-info {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+
+    .p-name {
+      font-size: 0.84rem;
+      font-weight: 600;
+      line-height: 1.15;
+    }
+    .p-model {
+      font-size: 0.7rem;
+      color: var(--text-secondary);
+    }
+  }
+
+  .chevron {
+    width: 15px;
+    height: 15px;
+    color: var(--text-secondary);
+    flex-shrink: 0;
+  }
+}
+
+/* Multi-Player Popover */
+.popover-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+/* one popover at the level of the shell (PlayerPopoverComponent) for both pills: wider below the side bar's pill, on a
+   phone below the top row — never inside the side bar, whose drawer a phone moves away with a transform */
+.player-popover {
+  position: fixed;
+  top: 64px;
+  left: 14px;
+  width: 280px;
+  max-height: calc(100dvh - 80px);
+  overflow-y: auto;
+  box-sizing: border-box;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 14px;
+  box-shadow: var(--shadow-lg);
+  padding: 0.85rem;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+
+  @media (max-width: 759px) {
+    top: 74px;
+    left: 16px;
+    right: 16px;
+    width: auto;
+    max-height: calc(100dvh - 90px);
+  }
+
+  .popover-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    padding: 0 0.25rem 0.35rem;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+}
+
+.player-card-item {
+  padding: 0.65rem 0.75rem;
+  border-radius: 10px;
+  background: var(--bg-base);
+  border: 1px solid var(--border-subtle);
+  cursor: pointer;
+  transition: all 0.15s;
+
+  &.selected {
+    border-color: var(--accent);
+    background: var(--bg-active);
+  }
+
+  .p-row-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .p-title-group {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    flex: 1;
+    min-width: 0;
+
+    > div {
+      min-width: 0;
+      flex: 1;
+    }
+  }
+
+  .status-led {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--text-muted);
+    flex-shrink: 0;
+    &.on { background: var(--warning); }
+    &.playing { background: var(--success); }
+  }
+
+  .p-item-name {
+    font-size: 0.84rem;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .p-item-meta {
+    font-size: 0.68rem;
+    color: var(--text-secondary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .p-Quick-btns {
+    display: flex;
+    gap: 0.35rem;
+  }
+
+  .p-row-vol {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+
+    input[type="range"] {
+      flex: 1;
+      accent-color: var(--accent);
+    }
+    .vol-num {
+      width: 34px;
+      text-align: right;
+      color: var(--text-secondary);
+    }
+  }
+}
+
+.top-icon-btn {
+  position: relative;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+
+  svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  &.active {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--bg-active);
+  }
+
+  .badge-count {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: var(--accent);
+    color: #090d16;
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 0.05rem 0.35rem;
+    border-radius: 999px;
+  }
+}
+
+/* An icon of the set (app-icon): inline with the text, its colour */
+.app-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  line-height: 0;
+  vertical-align: -0.15em;
+
+  svg {
+    display: block;
+  }
+}
+
+/* an icon before a text, and after one */
+.app-icon.with-text {
+  margin-right: 0.4em;
+}
+
+.app-icon.after-text {
+  margin-left: 0.35em;
+}
+
+/* the transport keys (previous, play, pause, next) are filled */
+.app-icon.filled svg {
+  fill: currentColor;
+}
+
+/* a scan runs (serverstatus rescan): a hint under the label of the library */
+.scan-hint {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: -0.35rem 0.6rem 0.4rem;
+  font-size: 0.75rem;
+  color: var(--accent);
+}
+
+.app-icon.spin svg {
+  animation: icon-spin 1.2s linear infinite;
+}
+
+@keyframes icon-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* the server cannot be reached (ConnectionBannerComponent) */
+.connection-banner {
+  position: fixed;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: calc(100vw - 32px);
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: #b45309;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  width: max-content;
+
+  app-icon svg { width: 18px; height: 18px; }
+}
+
+@media (max-width: 759px) {
+  /* on a phone across the top, the text may wrap */
+  .connection-banner {
+    left: 16px;
+    right: 16px;
+    width: auto;
+    max-width: none;
+    transform: none;
+    border-radius: 12px;
+    font-size: 0.85rem;
+  }
+}

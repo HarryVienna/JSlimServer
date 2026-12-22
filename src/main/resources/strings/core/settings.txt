@@ -1,0 +1,1055 @@
+# The settings of the server and the players as the WebUI draws them from their description (core.settings). Own
+# texts of JSlimServer: the LMS shows its settings on its own web pages. The labels and help of the fields, the pages
+# and the options; the errors of a value.
+
+# =====================================================================================================================
+# The pages: the records within ServerSettings and PlayerSettings
+# =====================================================================================================================
+
+SETTINGS_SERVER
+	DE	Server
+	EN	Server
+
+SETTINGS_LIBRARY_AREA
+	DE	Bibliothek
+	EN	Library
+
+SETTINGS_IDENTITY
+	DE	Name
+	EN	Name
+
+SETTINGS_IDENTITY_DESC
+	DE	Wie Player und Apps den Server nennen
+	EN	What players and apps call the server
+
+SETTINGS_LIBRARY
+	DE	Medienbibliothek & Scanner
+	EN	Media library & scanner
+
+SETTINGS_LIBRARY_DESC
+	DE	Musikordner, Playlists und das Durchsuchen der Bibliothek
+	EN	Music folders, playlists and the scan of the library
+
+SETTINGS_RESCAN
+	DE	Geplanter Scan
+	EN	Scheduled scan
+
+SETTINGS_RESCAN_DESC
+	DE	Die Bibliothek jeden Tag zu einer festen Zeit durchsuchen
+	EN	Scan the library every day at a set time
+
+SETTINGS_BROWSE
+	DE	Navigation & Suche
+	EN	Browsing & search
+
+SETTINGS_BROWSE_DESC
+	DE	Wie die Bibliothek gezeigt, gefiltert und durchsucht wird
+	EN	How the library is shown, filtered and searched
+
+SETTINGS_QUEUE
+	DE	Queue
+	EN	Queue
+
+SETTINGS_QUEUE_DESC
+	DE	Warteschlange und Zufallswiedergabe
+	EN	Queue and shuffle
+
+SETTINGS_STREAMING
+	DE	Streaming
+	EN	Streaming
+
+SETTINGS_STREAMING_DESC
+	DE	Puffer für Internetradio und das Format, in dem Musik zu den Playern geht
+	EN	The buffer of internet radio and the format music goes to the players in
+
+SETTINGS_TEXT
+	DE	Sprache & Formate
+	EN	Language & formats
+
+SETTINGS_TEXT_DESC
+	DE	Sprache, Datum, Uhrzeit und wie Titel angezeigt werden
+	EN	Language, date, time and how tracks are shown
+
+SETTINGS_RANDOMMIX
+	DE	Random Mix
+	EN	Random Mix
+
+SETTINGS_RANDOMMIX_DESC
+	DE	Wie viele Titel ein Random Mix in der Warteschlange hält. Die Genres wählst du auf der Seite Random Mix.
+	EN	How many songs a Random Mix keeps in the queue. Choose the genres on the Random Mix page.
+
+SETTINGS_PLAYER
+	DE	Allgemein
+	EN	General
+
+SETTINGS_PLAYER_DESC
+	DE	Der Name des Players
+	EN	The name of the player
+
+SETTINGS_AUDIO
+	DE	Audio & Überblendung
+	EN	Audio & transitions
+
+SETTINGS_AUDIO_DESC
+	DE	Wiedergabe-Einstellungen des aktuell gewählten Players
+	EN	Playback settings of the chosen player
+
+SETTINGS_POWER
+	DE	Ein- und Ausschalten
+	EN	Power
+
+SETTINGS_POWER_DESC
+	DE	Was beim Aus- und Einschalten mit der Wiedergabe passiert
+	EN	What power off and on do with the playback
+
+SETTINGS_PLAYER_BROWSE
+	DE	Navigation
+	EN	Browsing
+
+SETTINGS_PLAYER_BROWSE_DESC
+	DE	Eigene Werte dieses Players; „Wie der Server“ übernimmt die Einstellung des Servers
+	EN	This player's own values; "As the server" takes the server's setting
+
+SETTINGS_PLAYER_STREAMING
+	DE	Streaming
+	EN	Streaming
+
+SETTINGS_PLAYER_STREAMING_DESC
+	DE	Wie Musik zu diesem Player kommt
+	EN	How music reaches this player
+
+SETTINGS_HARDWARE
+	DE	Hardware
+	EN	Hardware
+
+SETTINGS_HARDWARE_DESC
+	DE	Ausgänge, Takt und Eingänge dieses Players
+	EN	Outputs, clock and inputs of this player
+
+SETTINGS_DISPLAY
+	DE	Display
+	EN	Display
+
+SETTINGS_DISPLAY_DESC
+	DE	Hardware-Anzeige für Squeezebox Classic, Boom & Transporter
+	EN	The display of Squeezebox Classic, Boom & Transporter
+
+SETTINGS_SCREENSAVERS
+	DE	Bildschirmschoner
+	EN	Screensavers
+
+SETTINGS_SCREENSAVERS_DESC
+	DE	Was das Display nach einer Weile Ruhe zeigt
+	EN	What the display shows after a while without input
+
+# =====================================================================================================================
+# The server: library
+# =====================================================================================================================
+
+SETTINGS_LIBRARY_NAME
+	DE	Name der Musikbibliothek
+	EN	Name of the music library
+
+SETTINGS_LIBRARY_FOLDERS
+	DE	Musikordner
+	EN	Music folders
+
+SETTINGS_LIBRARY_PLAYLIST_FOLDER
+	DE	Playlist-Verzeichnis
+	EN	Playlist folder
+
+SETTINGS_LIBRARY_IGNORED_FOLDERS
+	DE	Ordner überspringen (Muster)
+	EN	Skip folders (pattern)
+
+SETTINGS_LIBRARY_IGNORED_FOLDERS_DESC
+	DE	Ordner, deren Name zu diesem regulären Ausdruck passt, werden nicht durchsucht. Leer: keiner.
+	EN	Folders whose name matches this regular expression are not scanned. Empty: none.
+
+SETTINGS_LIBRARY_SKIP_MARKER
+	DE	Markierte Ordner überspringen
+	EN	Skip sentinel file name
+
+SETTINGS_LIBRARY_SKIP_MARKER_DESC
+	DE	Ein Ordner, der eine Datei mit diesem Namen enthält, wird nicht durchsucht. Leer: aus.
+	EN	A folder holding a file of this name is not scanned. Empty: off.
+
+SETTINGS_LIBRARY_GROUP_DISCS
+	DE	Mehrfach-CDs als ein Album zusammenfassen
+	EN	Treat multi-disc sets as one album
+
+SETTINGS_REBUILDS_LIBRARY
+	DE	Eine Änderung baut die Bibliothek neu auf.
+	EN	A change rebuilds the library.
+
+SETTINGS_LIBRARY_TPE2
+	DE	TPE2 ist der Albuminterpret
+	EN	TPE2 is the album artist
+
+SETTINGS_LIBRARY_TPE2_DESC
+	DE	Das MP3-Tag TPE2 („Band“) als Albuminterpret lesen, wie es iTunes und Windows Media Player schreiben. Eine Änderung baut die Bibliothek neu auf.
+	EN	Read the MP3 tag TPE2 ("band") as the album artist, as iTunes and Windows Media Player write it. A change rebuilds the library.
+
+SETTINGS_LIBRARY_DETECT_VA
+	DE	Compilations automatisch erkennen
+	EN	Detect compilations automatically
+
+SETTINGS_LIBRARY_IGNORED_ARTICLES
+	DE	Artikel beim Sortieren ignorieren
+	EN	Articles to ignore when sorting
+
+SETTINGS_LIBRARY_IGNORED_ARTICLES_DESC
+	DE	Z. B. „The“, „Der“, „Die“, „Das“. Eine Änderung baut die Bibliothek neu auf.
+	EN	E.g. "The", "El", "La". A change rebuilds the library.
+
+SETTINGS_LIBRARY_PRECACHE_ARTWORK
+	DE	Cover-Bilder beim Scan vorab skalieren
+	EN	Pre-scale artwork while scanning
+
+SETTINGS_LIBRARY_SPLIT_LIST
+	DE	Trennzeichen für mehrere Werte
+	EN	Multiple value separators
+
+SETTINGS_LIBRARY_SPLIT_LIST_DESC
+	DE	Teilt Interpreten und Genres in einem Tag auf, z. B. „; /“ (mit Leerzeichen getrennt). Leer: nicht teilen. Eine Änderung baut die Bibliothek neu auf.
+	EN	Splits artists and genres in one tag, e.g. "; /" (separated by spaces). Empty: no splitting. A change rebuilds the library.
+
+SETTINGS_LIBRARY_VA_NAME
+	DE	Name für Sampler-Interpreten
+	EN	Name of Various Artists
+
+SETTINGS_LIBRARY_VA_NAME_DESC
+	DE	Der Interpret von Compilations. Leer: „Diverse Interpreten“ in der Sprache des Servers. Eine Änderung benennt ihn sofort um.
+	EN	The artist of compilations. Empty: "Various Artists" in the language of the server. A change renames it at once.
+
+# =====================================================================================================================
+# The server: scheduled scan
+# =====================================================================================================================
+
+SETTINGS_RESCAN_TIME
+	DE	Uhrzeit des täglichen Scans
+	EN	Time of the daily scan
+
+SETTINGS_RESCAN_SCHEDULED
+	DE	Bibliothek täglich automatisch durchsuchen
+	EN	Scan the library automatically every day
+
+SETTINGS_RESCAN_TYPE
+	DE	Art des geplanten Suchlaufs
+	EN	Kind of scheduled scan
+
+# =====================================================================================================================
+# The server: browsing
+# =====================================================================================================================
+
+SETTINGS_BROWSE_ITEMS_PER_PAGE
+	DE	Einträge pro Seite
+	EN	Items per page
+
+SETTINGS_BROWSE_NEW_MUSIC
+	DE	Anzahl der Alben in „Neue Musik“
+	EN	Albums in "New music"
+
+SETTINGS_BROWSE_SEARCH_SUBSTRING
+	DE	Innerhalb von Wörtern suchen
+	EN	Search within words
+
+SETTINGS_BROWSE_UNIFIED_ARTISTS
+	DE	Einheitliche Interpretenliste
+	EN	Unified artist list
+
+SETTINGS_BROWSE_ROLES_IN_ARTISTS
+	DE	Bei den Interpreten auch aufführen
+	EN	Also list among the artists
+
+SETTINGS_BROWSE_GENRE_FILTER
+	DE	Alben eines Interpreten nach Genre
+	EN	Albums of an artist by genre
+
+SETTINGS_BROWSE_GENRE_FILTER_DESC
+	DE	Kommt man über ein Genre zu einem Interpreten: nur seine Alben dieses Genres zeigen.
+	EN	Reaching an artist through a genre: show only their albums of that genre.
+
+SETTINGS_BROWSE_ROLE_FILTER
+	DE	Alben eines Interpreten nach Rolle
+	EN	Albums of an artist by role
+
+SETTINGS_BROWSE_ROLE_FILTER_DESC
+	DE	Kommt man über eine Rolle (z. B. Komponist) zu einem Interpreten: nur die Alben in dieser Rolle zeigen.
+	EN	Reaching an artist through a role (e.g. composer): show only the albums in that role.
+
+SETTINGS_FILTER
+	DE	Filtern
+	EN	Filter
+
+SETTINGS_NO_FILTER
+	DE	Nicht filtern
+	EN	Do not filter
+
+SETTINGS_BROWSE_JIVE_ALBUM_SORT
+	DE	Sortierung der Alben auf Touch, Radio und Apps
+	EN	Album sort on Touch, Radio and apps
+
+SETTINGS_SORT_ALBUM
+	DE	Album
+	EN	Album
+
+SETTINGS_SORT_ARTIST_ALBUM
+	DE	Interpret, Album
+	EN	Artist, album
+
+SETTINGS_SORT_ARTFLOW
+	DE	Interpret, Jahr, Album
+	EN	Artist, year, album
+
+SETTINGS_PLAY_WHOLE_ALBUM
+	DE	Andere Titel des Albums mitspielen
+	EN	Play other songs in the album
+
+SETTINGS_PLAY_WHOLE_ALBUM_DESC
+	DE	Ein Titel aus einer Liste spielt die ganze Liste ab diesem Titel.
+	EN	A track of a list plays the whole list from that track.
+
+SETTINGS_TOUCH_TO_PLAY
+	DE	Queue beim Antippen eines Titels schützen
+	EN	Protect the queue when a track is touched
+
+SETTINGS_TOUCH_TO_PLAY_DESC
+	DE	Auf Touch, Radio und in Apps: wann ein angetippter Titel die Queue nicht einfach ersetzt, sondern nachgefragt wird.
+	EN	On Touch, Radio and in apps: when a touched track asks instead of replacing the queue.
+
+SETTINGS_TTP_REPLACE
+	DE	Queue immer ersetzen
+	EN	Always replace the queue
+
+SETTINGS_TTP_PROTECT
+	DE	Immer nachfragen
+	EN	Always ask
+
+SETTINGS_TTP_LONG_QUEUE
+	DE	Nachfragen, wenn die Queue mehr als einen Titel hat
+	EN	Ask if the queue has more than one track
+
+SETTINGS_TTP_PLAYING_LONG_QUEUE
+	DE	Nachfragen, wenn die Wiedergabe läuft und die Queue mehr als einen Titel hat
+	EN	Ask if playing and the queue has more than one track
+
+SETTINGS_TTP_UNLESS_RADIO
+	DE	Nachfragen, wenn die Wiedergabe läuft und kein Radio spielt
+	EN	Ask if playing and not a radio stream
+
+SETTINGS_AS_SERVER
+	DE	Wie der Server
+	EN	As the server
+
+SETTINGS_YES
+	DE	Ja
+	EN	Yes
+
+SETTINGS_NO
+	DE	Nein
+	EN	No
+
+# =====================================================================================================================
+# The server: queue, streaming
+# =====================================================================================================================
+
+SETTINGS_QUEUE_MAX_LENGTH
+	DE	Maximale Titelanzahl in der Queue
+	EN	Maximum number of tracks in the queue
+
+SETTINGS_QUEUE_MAX_LENGTH_DESC
+	DE	Leer = unbegrenzt, sonst mindestens 10.
+	EN	Empty = unlimited, otherwise at least 10.
+
+SETTINGS_QUEUE_BALANCED_SHUFFLE
+	DE	Ausgewogene Zufallswiedergabe
+	EN	Balanced shuffle
+
+SETTINGS_QUEUE_RESHUFFLE
+	DE	Bei Wiederholung neu mischen
+	EN	Reshuffle on repeat
+
+SETTINGS_QUEUE_SAVE_SHUFFLED
+	DE	Gemischte Reihenfolge beim Speichern behalten
+	EN	Keep the shuffled order when saving
+
+SETTINGS_STREAMING_BUFFER
+	DE	Puffer für Internetradio (Sekunden)
+	EN	Internet radio buffer (seconds)
+
+SETTINGS_STREAMING_NATIVE
+	DE	Formate des Players bevorzugen
+	EN	Prefer the player's own formats
+
+SETTINGS_STREAMING_NATIVE_DESC
+	DE	Ein Format, das der Player selbst abspielt, geht vor dem Umwandeln (Transkodieren).
+	EN	A format the player decodes itself goes before transcoding.
+
+# =====================================================================================================================
+# The server: language and formats
+# =====================================================================================================================
+
+SETTINGS_TEXT_LANGUAGE
+	DE	Sprache
+	EN	Language
+
+SETTINGS_TEXT_LONG_DATE
+	DE	Langes Datumsformat
+	EN	Long date format
+
+SETTINGS_TEXT_SHORT_DATE
+	DE	Kurzes Datumsformat
+	EN	Short date format
+
+SETTINGS_TEXT_TIME
+	DE	Zeitformat
+	EN	Time format
+
+SETTINGS_TEXT_TITLE_FORMATS
+	DE	Titelformate
+	EN	Title formats
+
+SETTINGS_TEXT_TITLE_FORMATS_DESC
+	DE	Aus diesen Mustern wählen Player und Webseiten, wie ein Titel erscheint (TITLE, ARTIST, ALBUM, TRACKNUM, DISC …).
+	EN	Players and web pages pick from these patterns how a track appears (TITLE, ARTIST, ALBUM, TRACKNUM, DISC …).
+
+SETTINGS_TEXT_MESSAGE_DURATION
+	DE	Dauer kurzer Meldungen (Sekunden)
+	EN	Duration of short messages (seconds)
+
+SETTINGS_ON_PLAYER_DISPLAY
+	DE	Am Display der Player (Classic, Boom, Transporter).
+	EN	On the display of the players (Classic, Boom, Transporter).
+
+SETTINGS_TEXT_SHOW_ARTIST
+	DE	Interpret bei Alben zeigen
+	EN	Show the artist with albums
+
+SETTINGS_TEXT_SHOW_YEAR
+	DE	Jahr bei Alben zeigen
+	EN	Show the year with albums
+
+# =====================================================================================================================
+# The server: Random Mix
+# =====================================================================================================================
+
+SETTINGS_RANDOMMIX_NEW
+	DE	Kommende Titel
+	EN	Upcoming songs
+
+SETTINGS_RANDOMMIX_NEW_DESC
+	DE	So viele Titel stehen immer nach dem laufenden
+	EN	This many songs always follow the playing one
+
+SETTINGS_RANDOMMIX_OLD
+	DE	Gespielte Titel behalten
+	EN	Played songs to keep
+
+SETTINGS_RANDOMMIX_OLD_DESC
+	DE	Ältere gespielte Titel werden aus der Warteschlange entfernt
+	EN	Older played songs are removed from the queue
+
+SETTINGS_RANDOMMIX_CONTINUOUS
+	DE	Fortlaufend
+	EN	Continuous
+
+SETTINGS_RANDOMMIX_CONTINUOUS_DESC
+	DE	Neue Titel kommen dazu, solange der Mix läuft
+	EN	New songs are added as long as the mix goes on
+
+# =====================================================================================================================
+# A player: general, audio, power, streaming
+# =====================================================================================================================
+
+SETTINGS_PLAYER_NAME
+	DE	Name des Players
+	EN	Name of the player
+
+SETTINGS_AUDIO_BASS
+	DE	Bass
+	EN	Bass
+
+SETTINGS_AUDIO_TREBLE
+	DE	Höhen
+	EN	Treble
+
+SETTINGS_AUDIO_BALANCE
+	DE	Balance
+	EN	Balance
+
+SETTINGS_AUDIO_STEREOXL
+	DE	StereoXL
+	EN	StereoXL
+
+SETTINGS_AUDIO_DIGITAL_VOLUME
+	DE	Lautstärke am Digitalausgang
+	EN	Volume at the digital output
+
+SETTINGS_AUDIO_DIGITAL_VOLUME_DESC
+	DE	Fest: der Digitalausgang gibt immer volle Lautstärke aus, z. B. für einen eigenen Verstärker.
+	EN	Fixed: the digital output always plays at full volume, e.g. for an amplifier of its own.
+
+SETTINGS_VOLUME_ADJUSTABLE
+	DE	Regelbar
+	EN	Adjustable
+
+SETTINGS_VOLUME_FIXED
+	DE	Fest (100 %)
+	EN	Fixed (100 %)
+
+SETTINGS_AUDIO_PREAMP
+	DE	Abschwächung der Analogausgänge (dB)
+	EN	Attenuation of the analog outputs (dB)
+
+SETTINGS_AUDIO_PREAMP_DESC
+	DE	0 bis 63 dB in Schritten von 0,5.
+	EN	0 to 63 dB in steps of 0.5.
+
+SETTINGS_AUDIO_TRANSITION
+	DE	Überblendung
+	EN	Transition
+
+SETTINGS_TRANSITION_NONE
+	DE	Keine Überblendung
+	EN	No transition
+
+SETTINGS_TRANSITION_CROSSFADE
+	DE	Crossfade (Überblenden)
+	EN	Crossfade
+
+SETTINGS_TRANSITION_FADE_IN
+	DE	Fade-In
+	EN	Fade in
+
+SETTINGS_TRANSITION_FADE_OUT
+	DE	Fade-Out
+	EN	Fade out
+
+SETTINGS_TRANSITION_FADE_IN_OUT
+	DE	Fade-In & Fade-Out
+	EN	Fade in & fade out
+
+SETTINGS_AUDIO_TRANSITION_DURATION
+	DE	Überblend-Dauer in Sekunden
+	EN	Transition length in seconds
+
+SETTINGS_AUDIO_SMART_TRANSITION
+	DE	Smart Transition
+	EN	Smart transition
+
+SETTINGS_AUDIO_FADE_IN
+	DE	Einblenden beim Start (Sekunden)
+	EN	Fade in on play (seconds)
+
+SETTINGS_AUDIO_FADE_IN_DESC
+	DE	Beim Abspielen und Fortsetzen die Lautstärke langsam hochfahren.
+	EN	Raise the volume slowly on play and resume.
+
+SETTINGS_AUDIO_REPLAY_GAIN
+	DE	Lautstärkeanpassung / ReplayGain
+	EN	Volume adjustment / ReplayGain
+
+SETTINGS_REPLAY_GAIN_OFF
+	DE	Deaktiviert
+	EN	Off
+
+SETTINGS_REPLAY_GAIN_TRACK
+	DE	Titel-Gain
+	EN	Track gain
+
+SETTINGS_REPLAY_GAIN_ALBUM
+	DE	Album-Gain
+	EN	Album gain
+
+SETTINGS_REPLAY_GAIN_SMART
+	DE	Smart Gain (automatisch)
+	EN	Smart gain (automatic)
+
+SETTINGS_AUDIO_REMOTE_REPLAY_GAIN
+	DE	Lautstärkeanpassung für Streams (dB)
+	EN	Gain of remote streams (dB)
+
+SETTINGS_AUDIO_REMOTE_REPLAY_GAIN_DESC
+	DE	Für Internetradio und andere Streams ohne ReplayGain-Angabe.
+	EN	For internet radio and other streams without replay gain.
+
+SETTINGS_AUDIO_OUTPUT_CHANNELS
+	DE	Ausgangskanäle
+	EN	Output channels
+
+SETTINGS_CHANNELS_STEREO
+	DE	Stereo
+	EN	Stereo
+
+SETTINGS_CHANNELS_LEFT
+	DE	Nur links
+	EN	Left only
+
+SETTINGS_CHANNELS_RIGHT
+	DE	Nur rechts
+	EN	Right only
+
+SETTINGS_CHANNELS_COMBINED
+	DE	Mono (beide Kanäle gemischt)
+	EN	Mono (both channels mixed)
+
+SETTINGS_AUDIO_MP3_SILENCE
+	DE	Audio-Startzeit (Sekunden)
+	EN	Audio startup time (seconds)
+
+SETTINGS_AUDIO_MP3_SILENCE_DESC
+	DE	Stille vor MP3-Titeln am Digitalausgang, damit ein Receiver den Anfang nicht verschluckt.
+	EN	Silence before MP3 tracks at the digital output, so a receiver does not cut off the start.
+
+SETTINGS_POWER_ON_RESUME
+	DE	Beim Aus- und Einschalten
+	EN	At power off and on
+
+SETTINGS_RESUME_PAUSE_PLAY
+	DE	Beim Ausschalten anhalten, beim Einschalten fortsetzen
+	EN	Pause at power off, resume at power on
+
+SETTINGS_RESUME_PAUSE_NONE
+	DE	Beim Ausschalten anhalten, beim Einschalten angehalten bleiben
+	EN	Pause at power off, remain paused at power on
+
+SETTINGS_RESUME_STOP_PLAY
+	DE	Beim Ausschalten stoppen, beim Einschalten den Titel neu starten
+	EN	Stop at power off, restart the song at power on
+
+SETTINGS_RESUME_STOP_NONE
+	DE	Beim Ausschalten stoppen, beim Einschalten gestoppt bleiben
+	EN	Stop at power off, remain stopped at power on
+
+SETTINGS_RESUME_STOP_RESET_PLAY
+	DE	Beim Ausschalten stoppen, beim Einschalten die Queue von vorn spielen
+	EN	Stop at power off, restart the playlist at power on
+
+SETTINGS_RESUME_STOP_RESET
+	DE	Beim Ausschalten stoppen, beim Einschalten die Queue zurücksetzen
+	EN	Stop at power off, reset the playlist at power on
+
+SETTINGS_PLAYER_MAX_BITRATE
+	DE	Bitraten-Begrenzung
+	EN	Bitrate limiting
+
+SETTINGS_PLAYER_MAX_BITRATE_DESC
+	DE	Darüber wird für diesen Player in MP3 umgewandelt.
+	EN	Above it the server transcodes to MP3 for this player.
+
+SETTINGS_NO_LIMIT
+	DE	Keine Begrenzung
+	EN	No limit
+
+# =====================================================================================================================
+# A player: hardware
+# =====================================================================================================================
+
+SETTINGS_HARDWARE_DIGITAL_OUTPUT
+	DE	Kodierung des Digitalausgangs
+	EN	Digital output encoding
+
+SETTINGS_HARDWARE_WORD_CLOCK
+	DE	Word Clock an den S/PDIF-Ausgängen
+	EN	Word clock on the S/PDIF outputs
+
+SETTINGS_HARDWARE_CLOCK_SOURCE
+	DE	Taktquelle
+	EN	Clock source
+
+SETTINGS_CLOCK_INTERNAL
+	DE	Intern
+	EN	Internal
+
+SETTINGS_CLOCK_WORD_CLOCK
+	DE	Word Clock
+	EN	Word Clock
+
+SETTINGS_SOURCE_SPDIF
+	DE	S/PDIF
+	EN	S/PDIF
+
+SETTINGS_SOURCE_AES_EBU
+	DE	AES/EBU
+	EN	AES/EBU
+
+SETTINGS_SOURCE_BALANCED_AES
+	DE	AES/EBU symmetrisch
+	EN	Balanced AES/EBU
+
+SETTINGS_SOURCE_BNC_SPDIF
+	DE	BNC S/PDIF
+	EN	BNC S/PDIF
+
+SETTINGS_SOURCE_RCA_SPDIF
+	DE	Cinch S/PDIF
+	EN	RCA S/PDIF
+
+SETTINGS_SOURCE_OPTICAL_SPDIF
+	DE	Optisch S/PDIF
+	EN	Optical S/PDIF
+
+SETTINGS_HARDWARE_DAC_OFF
+	DE	Audio ausschalten, wenn der Player aus ist
+	EN	Turn audio off while the player is off
+
+SETTINGS_HARDWARE_POLARITY
+	DE	Polarität
+	EN	Polarity
+
+SETTINGS_POLARITY_NORMAL
+	DE	Normal
+	EN	Normal
+
+SETTINGS_POLARITY_INVERTED
+	DE	Umgekehrt
+	EN	Inverted
+
+SETTINGS_HARDWARE_FX_LOOP_SOURCE
+	DE	Eingang der Effektschleife
+	EN	Effects loop input
+
+SETTINGS_FX_LOOP_OFF
+	DE	Aus
+	EN	Off
+
+SETTINGS_HARDWARE_FX_LOOP_CLOCK
+	DE	Takt der Effektschleife
+	EN	Effects loop clock
+
+SETTINGS_FX_LOOP_SYNCHRONOUS
+	DE	Synchron
+	EN	Synchronous
+
+SETTINGS_FX_LOOP_ASYNCHRONOUS
+	DE	Asynchron
+	EN	Asynchronous
+
+SETTINGS_HARDWARE_ROLLOFF
+	DE	Roll-off-Filter des D/A-Wandlers
+	EN	DAC roll-off filter
+
+SETTINGS_ROLLOFF_FAST
+	DE	Schnell
+	EN	Fast
+
+SETTINGS_ROLLOFF_SLOW
+	DE	Langsam
+	EN	Slow
+
+SETTINGS_HARDWARE_ANALOG_OUT
+	DE	Line-Out
+	EN	Line out
+
+SETTINGS_NOT_SET
+	DE	Nicht festgelegt
+	EN	Not set
+
+SETTINGS_LINE_OUT_HEADPHONES
+	DE	Kopfhörer
+	EN	Headphones
+
+SETTINGS_LINE_OUT_SUBWOOFER
+	DE	Subwoofer
+	EN	Subwoofer
+
+SETTINGS_LINE_OUT_ALWAYS_ON
+	DE	Immer an
+	EN	Always on
+
+SETTINGS_LINE_OUT_ALWAYS_OFF
+	DE	Immer aus
+	EN	Always off
+
+SETTINGS_HARDWARE_LINE_IN_LEVEL
+	DE	Line-In-Pegel
+	EN	Line in level
+
+SETTINGS_HARDWARE_LINE_IN_ALWAYS_ON
+	DE	Line-In immer an
+	EN	Line in always on
+
+# =====================================================================================================================
+# A player: display, screensavers
+# =====================================================================================================================
+
+SETTINGS_DISPLAY_BRIGHTNESS
+	DE	Helligkeit
+	EN	Brightness
+
+SETTINGS_BRIGHTNESS_ON
+	DE	Helligkeit im Betrieb
+	EN	Brightness when on
+
+SETTINGS_BRIGHTNESS_OFF
+	DE	Helligkeit im Standby
+	EN	Brightness when off
+
+SETTINGS_BRIGHTNESS_IDLE
+	DE	Helligkeit im Ruhemodus
+	EN	Brightness when idle
+
+SETTINGS_BRIGHTNESS_MIN_AUTO
+	DE	Mindesthelligkeit (automatisch)
+	EN	Minimal brightness (automatic)
+
+SETTINGS_BRIGHTNESS_SENSITIVITY
+	DE	Empfindlichkeit des Lichtsensors
+	EN	Light sensor sensitivity
+
+SETTINGS_DISPLAY_FONTS
+	DE	Schrift
+	EN	Text size
+
+SETTINGS_FONT_ACTIVE
+	DE	Schriftgröße
+	EN	Text size
+
+SETTINGS_FONT_IDLE
+	DE	Schriftgröße, wenn ausgeschaltet
+	EN	Text size when off
+
+SETTINGS_DISPLAY_SCROLLING
+	DE	Laufschrift
+	EN	Scrolling
+
+SETTINGS_SCROLL_MODE
+	DE	Laufschrift
+	EN	Scrolling
+
+SETTINGS_SCROLL_STANDARD
+	DE	Immer wieder laufen
+	EN	Standard scrolling
+
+SETTINGS_SCROLL_ONCE
+	DE	Einmal laufen, dann anhalten
+	EN	Scroll once and stop
+
+SETTINGS_SCROLL_NONE
+	DE	Keine Laufschrift
+	EN	Do not scroll
+
+SETTINGS_SCROLL_PAUSE
+	DE	Pause vor der Laufschrift (Sekunden)
+	EN	Scroll pause (seconds)
+
+SETTINGS_SCROLL_PAUSE_DOUBLE
+	DE	Pause vor der Laufschrift, große Schrift (Sekunden)
+	EN	Scroll pause, large font (seconds)
+
+SETTINGS_SCROLL_RATE
+	DE	Takt der Laufschrift (Sekunden je Schritt)
+	EN	Scroll rate (seconds per step)
+
+SETTINGS_SCROLL_RATE_DOUBLE
+	DE	Takt der Laufschrift, große Schrift (Sekunden je Schritt)
+	EN	Scroll rate, large font (seconds per step)
+
+SETTINGS_SCROLL_PIXELS
+	DE	Pixel je Schritt
+	EN	Pixels per step
+
+SETTINGS_SCROLL_PIXELS_DOUBLE
+	DE	Pixel je Schritt, große Schrift
+	EN	Pixels per step, large font
+
+SETTINGS_DISPLAY_SHOW_COUNT
+	DE	Position in Listen immer zeigen („3 von 10“)
+	EN	Always show the position in lists ("3 of 10")
+
+SETTINGS_PLAYING_DISPLAY
+	DE	Anzeige während der Wiedergabe
+	EN	Display while playing
+
+SETTINGS_VISUALIZER
+	DE	Visualizer (zweites Display)
+	EN	Visualizer (second display)
+
+SETTINGS_TITLE_FORMAT_PLAYER
+	DE	Titelformat am Display
+	EN	Title format on the display
+
+SETTINGS_TITLE_FORMAT_PLAYER_DESC
+	DE	Die Formate des Players stammen aus den Titelformaten des Servers (Sprache & Formate).
+	EN	The player's formats come from the server's title formats (Language & formats).
+
+SETTINGS_DISPLAY_TEXT
+	DE	Textdisplay
+	EN	Text display
+
+SETTINGS_TEXT_DOUBLE_SIZE
+	DE	Große Schrift
+	EN	Large text
+
+SETTINGS_TEXT_OFF_DOUBLE_SIZE
+	DE	Große Schrift, wenn ausgeschaltet
+	EN	Large text when off
+
+SETTINGS_TEXT_LARGE_FONT
+	DE	Schrift für große Zeichen
+	EN	Large text font
+
+SETTINGS_SAVER_PLAYING
+	DE	Während der Wiedergabe
+	EN	While playing
+
+SETTINGS_SAVER_STOPPED
+	DE	Angehalten
+	EN	When stopped
+
+SETTINGS_SAVER_OFF
+	DE	Ausgeschaltet
+	EN	When off
+
+SETTINGS_SAVER_ALARM
+	DE	Während des Weckers
+	EN	During an alarm
+
+SETTINGS_SAVER_TIMEOUT
+	DE	Bildschirmschoner nach X Sekunden Ruhe
+	EN	Screensaver after X seconds idle
+
+# =====================================================================================================================
+# Errors of a value (SettingsValues) and the rules of the records
+# =====================================================================================================================
+
+SETTINGS_ERROR_UNKNOWN
+	DE	Unbekannte Einstellung
+	EN	Unknown setting
+
+SETTINGS_ERROR_UNKNOWN_KEY
+	DE	Unbekannte Einstellung: %s
+	EN	Unknown setting: %s
+
+SETTINGS_ERROR_PROTECTED
+	DE	Lässt sich hier nicht ändern
+	EN	Cannot be changed here
+
+SETTINGS_ERROR_VALUE
+	DE	Kein gültiger Wert: %s
+	EN	Not a valid value: %s
+
+SETTINGS_ERROR_MISSING
+	DE	Fehlt
+	EN	Missing
+
+SETTINGS_ERROR_MIN
+	DE	Mindestens %s
+	EN	At least %s
+
+SETTINGS_ERROR_MAX
+	DE	Höchstens %s
+	EN	At most %s
+
+SETTINGS_ERROR_CHOICE
+	DE	Keiner der möglichen Werte
+	EN	Not one of the possible values
+
+SETTINGS_ERROR_REQUIRED
+	DE	Darf nicht leer sein
+	EN	Must not be empty
+
+SETTINGS_ERROR_PATTERN
+	DE	Hat nicht die verlangte Form
+	EN	Not in the required form
+
+SETTINGS_ERROR_SIZE
+	DE	Höchstens %s Zeichen
+	EN	At most %s characters
+
+SETTINGS_ERROR_TEXT
+	DE	%s
+	EN	%s
+
+SETTINGS_ERROR_FOLDER_TWICE
+	DE	Ein Musikordner steht doppelt in der Liste
+	EN	A music folder is listed twice
+
+SETTINGS_ERROR_FOLDER_ABSOLUTE
+	DE	Ein Musikordner muss ein vollständiger Pfad sein
+	EN	A music folder must be an absolute path
+
+SETTINGS_ERROR_PLAYLIST_FOLDER_ABSOLUTE
+	DE	Das Playlist-Verzeichnis muss ein vollständiger Pfad sein
+	EN	The playlist folder must be an absolute path
+
+SETTINGS_ERROR_IGNORED_FOLDERS
+	DE	Kein gültiger regulärer Ausdruck
+	EN	Not a valid regular expression
+
+SETTINGS_ERROR_ROLES_IN_ARTISTS
+	DE	Nur Komponisten, Dirigenten und Bands lassen sich bei den Interpreten aufführen
+	EN	Only composers, conductors and bands can be listed among the artists
+
+SETTINGS_ERROR_CLI_PORT
+	DE	Der CLI-Port ist 0 (aus) oder 1024–65535
+	EN	The CLI port is 0 (off) or 1024–65535
+
+SETTINGS_ERROR_PLUGIN_ON_AND_OFF
+	DE	Ein Plugin ist entweder ein- oder ausgeschaltet
+	EN	A plugin is either enabled or disabled
+
+SETTINGS_ERROR_PRESET_SLOT
+	DE	Ein Preset-Platz ist doppelt belegt
+	EN	A preset slot is used twice
+
+SETTINGS_ALARMS
+	DE	Einstellungen für alle Wecker
+	EN	Settings for all alarms
+
+SETTINGS_ALARMS_ENABLED
+	DE	Wecker aktiv
+	EN	Alarms on
+
+SETTINGS_ALARMS_ENABLED_DESC
+	DE	Ist dies aus, wird kein Wecker ausgelöst.
+	EN	When this is off, no alarm goes off.
+
+SETTINGS_ALARMS_DEFAULT_VOLUME
+	DE	Standardlautstärke
+	EN	Default volume
+
+SETTINGS_ALARMS_DEFAULT_VOLUME_DESC
+	DE	Die Lautstärke eines Weckers, der keine eigene hat.
+	EN	The volume of an alarm that has none of its own.
+
+SETTINGS_ALARMS_SNOOZE
+	DE	Schlummern
+	EN	Snooze
+
+SETTINGS_ALARMS_SNOOZE_DESC
+	DE	So lange pausiert ein Wecker, wenn man Schlummern drückt.
+	EN	How long an alarm pauses when you press snooze.
+
+SETTINGS_ALARMS_TIMEOUT
+	DE	Abschalten nach
+	EN	Stop after
+
+SETTINGS_ALARMS_TIMEOUT_DESC
+	DE	Nach dieser Zeit hört ein Wecker von selbst auf. Leer: Er spielt, bis man ihn beendet.
+	EN	An alarm stops by itself after this time. Empty: it plays until it is stopped.
+
+SETTINGS_ALARMS_TIMEOUT_NEVER
+	DE	nie
+	EN	never
+
+SETTINGS_ALARMS_FADE_IN
+	DE	Einblenden
+	EN	Fade in
+
+SETTINGS_ALARMS_FADE_IN_DESC
+	DE	Ein Wecker beginnt leise und wird lauter.
+	EN	An alarm starts quietly and grows louder.
+
+SETTINGS_ERROR_ALARM_ID_TWICE
+	DE	Zwei Wecker haben dieselbe Kennung
+	EN	Two alarms have the same id
+
+SETTINGS_ERROR_ALARM_DATE_OR_DAYS
+	DE	Ein Wecker für ein Datum hat keine Wochentage
+	EN	An alarm for a date has no days of the week
+
+SETTINGS_ERROR_FAVORITE_ENTRY_OR_FOLDER
+	DE	Ein Favorit hat eine Adresse und eine Art und keine Einträge, ein Ordner weder Adresse noch Art
+	EN	A favorite has a URL and a kind and no entries, a folder neither URL nor kind

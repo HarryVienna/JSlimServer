@@ -1,0 +1,181 @@
+// the styles of this component only; the tokens and shared patterns are global (src/styles)
+
+/* the backdrop of the technical details: above the full-screen player too, from which they open as well */
+.dialog-backdrop {
+  z-index: var(--z-dialog-backdrop);
+}
+
+/* Technical Track Details Modal */
+.track-details-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(680px, 92vw);
+  max-height: 86vh;
+  overflow-y: auto;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 18px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow-lg);
+  z-index: var(--z-dialog);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+
+  .td-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-subtle);
+
+    .td-cover {
+      width: 64px;
+      height: 64px;
+      border-radius: 12px;
+      flex-shrink: 0;
+    }
+
+    .td-title-block {
+      flex: 1;
+      min-width: 0;
+
+      .td-eyebrow {
+        font-size: 0.7rem;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--accent);
+        font-weight: 700;
+      }
+
+      h3 {
+        margin: 0.2rem 0;
+        font-size: 1.2rem;
+      }
+
+      p {
+        margin: 0;
+        font-size: 0.85rem;
+        color: var(--text-secondary);
+      }
+    }
+  }
+
+  .td-grid {
+    display: grid;
+    // minmax(0, 1fr): a long unbreakable value (an ID3 comment, a URL) must not widen its column
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+
+  .td-section {
+    background: var(--bg-base);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 1rem;
+
+    h4 {
+      margin: 0 0 0.75rem;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+    }
+
+    .td-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.35rem 0;
+      font-size: 0.82rem;
+      border-bottom: 1px solid var(--border-subtle);
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      span {
+        color: var(--text-secondary);
+        flex-shrink: 0;
+      }
+
+      strong {
+        text-align: right;
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+    }
+  }
+
+  .td-filepath {
+    background: var(--bg-base);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+
+    span {
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+    }
+
+    code {
+      font-size: 0.78rem;
+      color: var(--accent);
+      word-break: break-all;
+    }
+  }
+
+  .td-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.65rem;
+  }
+}
+
+.sleep-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+
+  button {
+    padding: 0.55rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-base);
+    cursor: pointer;
+    font-size: 0.82rem;
+
+    &:hover {
+      border-color: var(--accent);
+    }
+    &.off {
+      color: var(--danger);
+    }
+  }
+}
+
+.toast-banner {
+  position: fixed;
+  bottom: 102px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent);
+  color: #090d16;
+  font-weight: 700;
+  font-size: 0.86rem;
+  padding: 0.6rem 1.25rem;
+  border-radius: 999px;
+  box-shadow: var(--shadow-lg);
+  z-index: 250;
+}
+
+@media (max-width: 960px) {
+  .track-details-modal .td-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+}

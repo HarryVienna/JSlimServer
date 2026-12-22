@@ -1,0 +1,26 @@
+# The server's own sounds (core.tones.Tone; dev/migration/DESIGN_TONES.md) — not in the LMS, DE and EN only, the other
+# languages fall back to EN. TONES is the kind in the choice of alarm sounds, TONE_<NAME> the name of one sound.
+
+TONES
+	DE	Klänge
+	EN	Sounds
+
+TONE_BEEP
+	DE	Piepen
+	EN	Beep
+
+TONE_SINGING_BOWL
+	DE	Klangschale
+	EN	Singing Bowl
+
+TONE_CHIME
+	DE	Dreiklang
+	EN	Chime
+
+TONE_GENTLE
+	DE	Sanft
+	EN	Gentle
+
+TONE_MARIMBA
+	DE	Melodie
+	EN	Marimba

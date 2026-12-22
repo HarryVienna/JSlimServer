@@ -1,0 +1,101 @@
+// the styles of this component only; the tokens and shared patterns are global (src/styles)
+
+/* Generic Settings Center Layout (Server, Player, Plugins) */
+.settings-scope-bar {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+
+  button {
+    padding: 0.65rem 1.15rem;
+    border-radius: 10px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+    color: var(--text-secondary);
+    font-weight: 600;
+    font-size: 0.88rem;
+    cursor: pointer;
+
+    &.active {
+      background: var(--accent);
+      color: #090d16;
+      border-color: var(--accent);
+    }
+  }
+}
+
+.scanner-section {
+  margin-top: 1.25rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--border-subtle);
+
+  h4 {
+    margin: 0 0 0.75rem;
+    font-size: 0.92rem;
+  }
+}
+
+.scan-progress-box {
+  background: var(--bg-base);
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1rem;
+
+  .scan-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.84rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .progress-bar-bg {
+    height: 8px;
+    background: var(--bg-elevated);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .progress-bar-fill {
+    height: 100%;
+    background: var(--accent);
+    transition: width 0.3s ease;
+  }
+}
+
+.scan-actions {
+  --control-h: 34px;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: nowrap;
+  margin-bottom: 1rem;
+
+  .scan-select {
+    flex: 1 1 auto;
+    max-width: 420px;
+    min-width: 0;
+
+    select {
+      width: 100%;
+    }
+  }
+
+  .btn-primary {
+    height: var(--control-h);
+    padding-block: 0;
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+}
+
+/* while the total is not known: a bar that moves */
+@keyframes scan-indeterminate {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(340%); }
+}
+
+.progress-bar-fill.indeterminate {
+  width: 30% !important;
+  animation: scan-indeterminate 1.4s ease-in-out infinite;
+}

@@ -1,0 +1,130 @@
+// the styles of this component only; the tokens and shared patterns are global (src/styles)
+
+/* --------------------------------------------------------------------------
+   4. RIGHT PLAY-QUEUE PANEL
+   -------------------------------------------------------------------------- */
+.queue-panel {
+  width: 330px;
+  background: var(--bg-surface);
+  border-left: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  flex-shrink: 0;
+}
+
+.queue-header {
+  min-height: 75px;
+  box-sizing: border-box;
+  padding: 1rem 1.15rem;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+
+  h3 {
+    margin: 0;
+    font-size: 0.98rem;
+  }
+  .queue-sub {
+    font-size: 0.74rem;
+    color: var(--text-secondary);
+  }
+  .queue-header-btns {
+    display: flex;
+    gap: 0.35rem;
+  }
+}
+
+.queue-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.5rem;
+}
+
+.queue-item {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.55rem 0.65rem;
+  border-radius: 10px;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--bg-hover);
+    .q-del { opacity: 1; }
+  }
+
+  &.playing {
+    background: var(--bg-active);
+    .q-title { color: var(--accent); font-weight: 700; }
+  }
+
+  .q-cover {
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 0.75rem;
+    color: #fff;
+  }
+
+  .q-meta {
+    flex: 1;
+    min-width: 0;
+    .q-title {
+      font-size: 0.84rem;
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .q-artist {
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+
+  .q-dur {
+    font-size: 0.74rem;
+    color: var(--text-muted);
+  }
+
+  .q-del {
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    opacity: 0;
+    cursor: pointer;
+    padding: 0.2rem;
+
+    &:focus-visible { opacity: 1; }
+    &:disabled { visibility: hidden; }
+  }
+}
+
+/* a touch screen has no hover: the buttons of every title are always there */
+@media (hover: none) {
+  .queue-item .q-del { opacity: 1; }
+}
+
+/* below 1200px the queue has no column: it lies over the view from the right, above the player bar */
+@media (max-width: 1199px) {
+  .queue-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: var(--player-h, 86px);
+    height: auto;
+    width: min(380px, 100vw);
+    z-index: 70;
+    box-shadow: -12px 0 32px rgba(0, 0, 0, 0.45);
+  }
+}

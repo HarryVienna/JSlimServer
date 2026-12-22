@@ -1,0 +1,222 @@
+// the styles of this component only; the tokens and shared patterns are global (src/styles)
+
+/* Favorites & Radio Stations */
+.favorites-list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 1rem;
+}
+
+/* a card: the logo or symbol, title, kind, address, its buttons */
+.station-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  cursor: pointer;
+  user-select: none;
+  transition: border-color 0.15s;
+
+  &:hover {
+    border-color: var(--accent);
+  }
+
+  .station-art {
+    width: 72px;
+    height: 72px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: #fff;
+    flex-shrink: 0;
+
+    .preset-num {
+      font-size: 0.62rem;
+      text-transform: uppercase;
+      opacity: 0.85;
+    }
+    .station-icon {
+      font-size: 1.5rem;
+    }
+
+    .station-logo {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 12px;
+      background: #fff;
+    }
+  }
+
+  .station-body {
+    flex: 1;
+    min-width: 0;
+    h3 {
+      margin: 0.15rem 0;
+      font-size: 0.96rem;
+    }
+    p {
+      margin: 0;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+    .station-url {
+      font-size: 0.68rem;
+      color: var(--text-muted);
+      margin-top: 0.25rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+}
+
+/* the grip of a card: dragging it sorts the favorites (drag and drop) */
+.drag-grip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  width: 22px;
+  margin: -0.5rem -0.5rem -0.5rem -0.6rem;
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: grab;
+  touch-action: none;
+
+  &:hover {
+    color: var(--text-primary);
+    background: var(--bg-hover);
+  }
+
+  &:active {
+    cursor: grabbing;
+  }
+}
+
+/* the card in the hand: a small chip (the whole card would cover the folder under the pointer) */
+.drag-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  max-width: 260px;
+  padding: 0.4rem 0.8rem 0.4rem 0.4rem;
+  border-radius: 10px;
+  border: 1px solid var(--accent);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  cursor: grabbing;
+
+  img {
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    object-fit: contain;
+    background: #fff;
+  }
+
+  span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
+.station-card.drag-placeholder {
+  min-height: 104px;
+  border: 2px dashed var(--border-strong);
+  background: transparent;
+}
+
+/* no flight back on drop: the chip would fly to the placeholder — the old place, nothing moves aside while
+   dragging — before the card shows at its new one. Without a transition the CDK ends the drag at once. */
+.drag-chip.cdk-drag-animating {
+  transition: none;
+}
+
+/* the card at its new place (or the folder it went into) lights up for a moment */
+.station-card.just-moved {
+  animation: just-moved 0.9s ease-out;
+}
+
+@keyframes just-moved {
+  0% {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
+
+/* the buttons of a card */
+.station-actions {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+/* a folder: opens on a click; the arrow says so (no play — it would queue every station in it) */
+.folder-card .open-folder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.breadcrumbs .crumb-btn.current {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* while dragging: the folder or breadcrumb under the pointer, which takes the card when it is dropped */
+.station-card.folder-card.drop-into {
+  border-color: var(--accent);
+  background: var(--bg-active);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+.breadcrumbs .crumb-btn.drop-into {
+  border-color: var(--accent);
+  background: var(--bg-active);
+  color: var(--accent);
+}
+
+/* while dragging nothing moves aside: a mark in the gap before or behind a card shows where the card goes */
+.favorites-list-grid .station-card {
+  position: relative;
+}
+
+.station-card.insert-before::before,
+.station-card.insert-after::after {
+  content: '';
+  position: absolute;
+  top: 6%;
+  bottom: 6%;
+  width: 4px;
+  border-radius: 2px;
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+  pointer-events: none;
+}
+
+/* in the middle of the gap of the grid (1rem) */
+.station-card.insert-before::before {
+  left: calc(-0.5rem - 3px);
+}
+
+.station-card.insert-after::after {
+  right: calc(-0.5rem - 3px);
+}

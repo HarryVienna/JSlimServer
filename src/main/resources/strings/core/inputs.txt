@@ -1,0 +1,172 @@
+# line in, digital input, line out (Perl: Slim::Plugin::LineIn, DigitalInput, LineOut) — the texts the core uses, taken from LMS 8.3.0.
+# The core's names: LINE_IN, LINE_OUT, DIGITAL_INPUT … are Perl's PLUGIN_LINE_IN, PLUGIN_LINE_OUT, PLUGIN_DIGITAL_INPUT ….
+
+DIGITAL_INPUT
+	CS	Digitální vstupy
+	DA	Digitale indgange
+	DE	Digitale Eingänge
+	EN	Digital Inputs
+	ES	Entradas digitales
+	FI	Digitaaliset tulot
+	FR	Entrées numériques
+	HE	פריטי קלט דיגיטלי
+	IT	Ingressi digitali
+	NL	Digitale Ingangen
+	NO	Digitale innganger
+	PL	Wejścia cyfrowe
+	RU	Цифровые входы
+	SV	Digital ingångar
+
+DIGITAL_INPUT_BALANCED_AES
+	CS	Vyvážený AES/EBU
+	DA	Afbalanceret AES/EBU
+	DE	AES/EBU symmetrisch
+	EN	Balanced AES/EBU
+	ES	AES/EBU equilibrado
+	FI	Tasapainotettu AES/EBU
+	FR	AES/EBU équilibré
+	HE	AES/EBU מאוזן
+	IT	AES/EBU bilanciato
+	NL	Gebalanceerde AES/EBU
+	NO	Balansert AES/EBU
+	PL	Zbalansowane AES/EBU
+	RU	Сбалансированный AES/EBU
+	SV	Balanserat AES/EBU
+
+DIGITAL_INPUT_BNC_SPDIF
+	CS	BNC Coax S/PDIF
+	DA	BNC, Koaksial, S/PDIF
+	DE	BNC Koax S/PDIF
+	EN	BNC Coax S/PDIF
+	ES	BNC Coax S/PDIF
+	FI	BNC S/PDIF -koaksiaalijohto
+	FR	Coax BNC S/PDIF
+	HE	BNC Coax S/PDIF
+	IT	S/PDIF coassiale per BNC
+	NL	BNC coaxiale S/PDIF
+	NO	BNC koaks S/PDIF
+	PL	BNC koncentryczne S/PDIF
+	RU	Коаксиальный BNC S/PDIF
+	SV	BNC-koaxial S/PDIF
+
+DIGITAL_INPUT_RCA_SPDIF
+	CS	RCA Coax S/PDIF
+	DA	RCA, Koaksial, S/PDIF
+	DE	Cinch Koax S/PDIF
+	EN	RCA Coax S/PDIF
+	ES	RCA Coax S/PDIF
+	FI	RCA S/PDIF -koaksiaalijohto
+	FR	Coax RCA S/PDIF
+	HE	RCA Coax S/PDIF
+	IT	S/PDIF RCA coassiale
+	NL	RCA coaxiale S/PDIF
+	NO	RCA koaks S/PDIF
+	PL	RCA koncentryczne S/PDIF
+	RU	Коаксиальный RCA S/PDIF
+	SV	RCA-koaxial S/PDIF
+
+DIGITAL_INPUT_OPTICAL_SPDIF
+	CS	Optický S/PDIF (TOSLINK)
+	DA	Optisk S/PDIF (TOSLINK)
+	DE	Optisch S/PDIF (TOSLINK)
+	EN	Optical S/PDIF (TOSLINK)
+	ES	S/PDIF óptico (TOSLINK)
+	FI	Optinen S/PDIF (TOSLINK)
+	FR	S/PDIF optique (TOSLINK)
+	HE	Optical S/PDIF (TOSLINK)‎
+	IT	S/PDIF ottico (TOSLINK)
+	NL	Optische S/PDIF (TOSLINK)
+	NO	Optisk S/PDIF (TOSLINK)
+	PL	Optyczne S/PDIF (TOSLINK)
+	RU	Оптический S/PDIF (TOSLINK)
+	SV	Optisk S/PDIF (TOSLINK)
+
+LINE_IN
+	CS	Vstupní linka
+	DA	Linjeindgang
+	DE	Line-In
+	EN	Line In
+	ES	Entrada de línea
+	FI	Linjatulo
+	FR	Entrée ligne
+	IT	Ingresso
+	NL	Lijningang
+	NO	Lydinngang
+	PL	Wejście liniowe
+	RU	Линейный вход
+	SV	Ljudingång
+
+LINE_IN_LINE_IN
+	CS	Vstupní linka
+	DA	Linjeindgang
+	DE	Line-In
+	EN	Line In
+	ES	Entrada de línea
+	FI	Linjatulo
+	FR	Entrée ligne
+	IT	Ingresso
+	NL	Lijningang
+	NO	Lydinngang
+	PL	Wejście liniowe
+	RU	Линейный вход
+	SV	Ljudingång
+
+LINE_IN_IN_USE
+	CS	Vstupní linka aktivní
+	DA	Linjeindgangen er valgt
+	DE	Line-In ist aktiv
+	EN	Line In is active
+	ES	Entrada de línea activa
+	FI	Linjatulo on aktiivinen
+	FR	L'entrée ligne est active.
+	IT	Ingresso attivo
+	NL	Lijningang is actief
+	NO	Lydinngang aktiv
+	PL	Wejście liniowe jest aktywne
+	RU	Линейный вход активен
+	SV	Ljudingången är aktiv
+
+LINE_IN_LEVEL
+	CS	Hladina vstupní linky
+	DA	Niveau for linjeindgang
+	DE	Line-In-Pegel
+	EN	Line In Level
+	ES	Nivel de entrada de línea
+	FI	Linjatulon äänenvoimakkuus
+	FR	Niveau de l'entrée ligne
+	IT	Livello ingresso
+	NL	Niveau van lijningang
+	NO	Lydinngangsnivå
+	PL	Poziom sygnału wejścia liniowego
+	RU	Уровень линейного входа
+	SV	Nivå för linjeingång
+
+LINE_IN_ALWAYS_ON
+	CS	Vstupní linka vždy zapnuta
+	DA	Linjeindgang altid til
+	DE	Line-In immer aktiv
+	EN	Line In Always On
+	ES	Entrada de línea siempre activada
+	FI	Linjatulo jatkuvasti käytössä
+	FR	Entrée ligne toujours activée
+	IT	Ingresso sempre attivato
+	NL	Lijningang altijd ingeschakeld
+	NO	Lydinngang alltid på
+	PL	Wejście liniowe zawsze włączone
+	RU	Линейный вход всегда включен
+	SV	Linjeingång alltid på
+
+LINE_OUT
+	CS	Linkový výstup
+	DA	Linjeudgang
+	DE	Line-Out
+	EN	Line Out
+	ES	Salida de línea
+	FI	Linjalähtö
+	FR	Sortie ligne
+	IT	Uscita
+	NL	Lijnuitgang
+	NO	Utgang
+	PL	Wyjście liniowe
+	RU	Линейный выход
+	SV	Utgång

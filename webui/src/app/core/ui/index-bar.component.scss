@@ -1,0 +1,52 @@
+// the styles of this component only; the tokens and shared patterns are global (src/styles)
+
+:host {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0.75rem 0.85rem 0.75rem 0;
+  padding: 0.4rem 0.25rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  user-select: none;
+  flex-shrink: 0;
+  overflow: hidden;
+
+  /* the entries share the height evenly, each at most 26px and never below 20px (ENTRY_HEIGHT of the component
+     counts with 20px: what does not fit is shown as a dot) */
+  .az-btn {
+    min-width: 28px;
+    flex: 1 1 20px;
+    min-height: 20px;
+    max-height: 26px;
+    border: none;
+    background: transparent;
+    border-radius: 6px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0.25rem;
+
+    &:hover {
+      background: var(--bg-hover);
+      color: var(--accent);
+    }
+
+    &.active {
+      background: var(--accent);
+      color: #090d16;
+      font-weight: 700;
+    }
+  }
+}
+
+:host .az-btn.az-dot {
+  color: var(--text-muted);
+  font-size: 0.6rem;
+}

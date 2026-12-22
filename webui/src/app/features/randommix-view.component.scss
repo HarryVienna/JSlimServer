@@ -1,0 +1,43 @@
+.list-row.playing .list-title {
+  color: var(--accent);
+}
+
+.list-avatar.stop {
+  background: var(--bg-active);
+  color: var(--text-secondary);
+}
+
+.genre-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 2rem 0 0.75rem;
+
+  h2 {
+    margin: 0;
+  }
+}
+
+.genre-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.genre-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 0.35rem 1rem;
+  padding-bottom: 2rem;
+
+  .check-item {
+    min-width: 0;
+
+    span {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+  }
+}

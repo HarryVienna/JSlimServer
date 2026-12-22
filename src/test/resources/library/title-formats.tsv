@@ -1,0 +1,116 @@
+# Perl: Slim::Music::TitleFormatter _parseFormat/_fillFormat on the tracks of TitleFormatTest (track, format, text)
+0	TITLE	Lucky
+0	DISC-TRACKNUM. TITLE	2-3. Lucky
+0	TRACKNUM. TITLE	3. Lucky
+0	TRACKNUM. ARTIST - TITLE	3. Radiohead - Lucky
+0	TRACKNUM. TITLE (ARTIST)	3. Lucky (Radiohead)
+0	TRACKNUM. TITLE - ARTIST - ALBUM	3. Lucky - Radiohead - OK Computer
+0	TRACKNUM. TITLE from ALBUM by ARTIST	3. Lucky from OK Computer by Radiohead
+0	TITLE (ARTIST)	Lucky (Radiohead)
+0	ARTIST - TITLE	Radiohead - Lucky
+0	TITLE FROM ALBUM BY ARTIST	Lucky from OK Computer by Radiohead
+0	(ARTIST) TITLE	(Radiohead) Lucky
+0	[TRACKNUM] TITLE [ARTIST] end	[3] Lucky [Radiohead] end
+0	TITLE "ARTIST" 'ALBUM'	Lucky "Radiohead" 'OK Computer'
+0	{ARTIST - ALBUM} TITLE	{Radiohead - OK Computer} Lucky
+0	TITLE (ARTIST (ALBUM) x) y	Lucky (Radiohead (OK Computer) x) y
+0	Don't TITLE	Don't Lucky
+0	just text	just text
+0	TITLE%2F%ARTIST	Lucky/Radiohead
+0	TITLESORT TITLE	Lucky
+0	ARTIST, ALBUM: TITLE!	Radiohead, OK Computer: Lucky!
+0	<TITLE>	<Lucky>
+0	(ARTIST)	(Radiohead)
+0	TITLE (unclosed ARTIST	Lucky (unclosed Radiohead
+1	TITLE	Lucky
+1	DISC-TRACKNUM. TITLE	Lucky
+1	TRACKNUM. TITLE	Lucky
+1	TRACKNUM. ARTIST - TITLE	Lucky
+1	TRACKNUM. TITLE (ARTIST)	Lucky
+1	TRACKNUM. TITLE - ARTIST - ALBUM	Lucky
+1	TRACKNUM. TITLE from ALBUM by ARTIST	Lucky
+1	TITLE (ARTIST)	Lucky
+1	ARTIST - TITLE	Lucky
+1	TITLE FROM ALBUM BY ARTIST	Lucky from by
+1	(ARTIST) TITLE	Lucky
+1	[TRACKNUM] TITLE [ARTIST] end	Lucky
+1	TITLE "ARTIST" 'ALBUM'	Lucky
+1	{ARTIST - ALBUM} TITLE	Lucky
+1	TITLE (ARTIST (ALBUM) x) y	Lucky
+1	Don't TITLE	Don't Lucky
+1	just text	just text
+1	TITLE%2F%ARTIST	Lucky
+1	TITLESORT TITLE	Lucky
+1	ARTIST, ALBUM: TITLE!	Lucky!
+1	<TITLE>	<Lucky>
+1	(ARTIST)	
+1	TITLE (unclosed ARTIST	Lucky
+2	TITLE	Lucky
+2	DISC-TRACKNUM. TITLE	3. Lucky
+2	TRACKNUM. TITLE	3. Lucky
+2	TRACKNUM. ARTIST - TITLE	3 - Lucky
+2	TRACKNUM. TITLE (ARTIST)	3. Lucky
+2	TRACKNUM. TITLE - ARTIST - ALBUM	3. Lucky
+2	TRACKNUM. TITLE from ALBUM by ARTIST	3. Lucky
+2	TITLE (ARTIST)	Lucky
+2	ARTIST - TITLE	Lucky
+2	TITLE FROM ALBUM BY ARTIST	Lucky from by
+2	(ARTIST) TITLE	Lucky
+2	[TRACKNUM] TITLE [ARTIST] end	[3] Lucky
+2	TITLE "ARTIST" 'ALBUM'	Lucky
+2	{ARTIST - ALBUM} TITLE	Lucky
+2	TITLE (ARTIST (ALBUM) x) y	Lucky
+2	Don't TITLE	Don't Lucky
+2	just text	just text
+2	TITLE%2F%ARTIST	Lucky
+2	TITLESORT TITLE	Lucky
+2	ARTIST, ALBUM: TITLE!	Lucky!
+2	<TITLE>	<Lucky>
+2	(ARTIST)	
+2	TITLE (unclosed ARTIST	Lucky
+3	TITLE	Lucky
+3	DISC-TRACKNUM. TITLE	Lucky
+3	TRACKNUM. TITLE	Lucky
+3	TRACKNUM. ARTIST - TITLE	Radiohead - Lucky
+3	TRACKNUM. TITLE (ARTIST)	Lucky (Radiohead)
+3	TRACKNUM. TITLE - ARTIST - ALBUM	Lucky - Radiohead
+3	TRACKNUM. TITLE from ALBUM by ARTIST	Lucky by Radiohead
+3	TITLE (ARTIST)	Lucky (Radiohead)
+3	ARTIST - TITLE	Radiohead - Lucky
+3	TITLE FROM ALBUM BY ARTIST	Lucky from by Radiohead
+3	(ARTIST) TITLE	(Radiohead) Lucky
+3	[TRACKNUM] TITLE [ARTIST] end	Lucky [Radiohead] end
+3	TITLE "ARTIST" 'ALBUM'	Lucky "Radiohead"
+3	{ARTIST - ALBUM} TITLE	{Radiohead} Lucky
+3	TITLE (ARTIST (ALBUM) x) y	Lucky (Radiohead) x) y
+3	Don't TITLE	Don't Lucky
+3	just text	just text
+3	TITLE%2F%ARTIST	Lucky/Radiohead
+3	TITLESORT TITLE	Lucky
+3	ARTIST, ALBUM: TITLE!	Radiohead: Lucky!
+3	<TITLE>	<Lucky>
+3	(ARTIST)	(Radiohead)
+3	TITLE (unclosed ARTIST	Lucky (unclosed Radiohead
+4	TITLE	
+4	DISC-TRACKNUM. TITLE	3
+4	TRACKNUM. TITLE	3
+4	TRACKNUM. ARTIST - TITLE	3. Radiohead
+4	TRACKNUM. TITLE (ARTIST)	3 (Radiohead)
+4	TRACKNUM. TITLE - ARTIST - ALBUM	3 - Radiohead
+4	TRACKNUM. TITLE from ALBUM by ARTIST	3 by Radiohead
+4	TITLE (ARTIST)	(Radiohead)
+4	ARTIST - TITLE	Radiohead
+4	TITLE FROM ALBUM BY ARTIST	from by Radiohead
+4	(ARTIST) TITLE	(Radiohead)
+4	[TRACKNUM] TITLE [ARTIST] end	[3] [Radiohead] end
+4	TITLE "ARTIST" 'ALBUM'	"Radiohead"
+4	{ARTIST - ALBUM} TITLE	{Radiohead}
+4	TITLE (ARTIST (ALBUM) x) y	(Radiohead) x) y
+4	Don't TITLE	
+4	just text	just text
+4	TITLE%2F%ARTIST	Radiohead
+4	TITLESORT TITLE	
+4	ARTIST, ALBUM: TITLE!	Radiohead
+4	<TITLE>	
+4	(ARTIST)	(Radiohead)
+4	TITLE (unclosed ARTIST	Radiohead

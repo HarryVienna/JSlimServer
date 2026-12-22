@@ -1,0 +1,203 @@
+// the styles of this component only; the tokens and shared patterns are global (src/styles)
+
+/* the delete button of an entry (its place is set by the box it stands in) */
+.chip-del {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 0;
+  &:hover {
+    color: var(--danger);
+  }
+}
+
+.plugin-entries {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.4rem;
+  width: 100%;
+}
+
+.plugin-entry {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  width: 100%;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  background: var(--bg-hover);
+  font-size: 0.85rem;
+
+  .chip-del {
+    margin-left: auto;
+  }
+}
+
+.plugin-entry-part small {
+  color: var(--text-muted);
+}
+
+.plugin-entry-empty {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.secret-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+
+  .plugin-entry {
+    flex: 1;
+    max-width: 360px;
+    padding: 0.52rem 0.75rem;
+    background: var(--bg-base);
+    border-color: var(--border-strong);
+    font-size: 0.86rem;
+  }
+
+  .btn-secondary-sm {
+    flex-shrink: 0;
+  }
+}
+
+// a duration with its unit (s, min)
+.with-unit {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+// a strip of a few fields (the settings of all alarms): label and control side by side, wrapping as the width
+// allows; the help is the tooltip, a switch stands before its label, a number is a field (no slider)
+.generic-fields.compact {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+
+  .generic-field-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0;
+    border-bottom: none;
+
+    &.switch {
+      flex-direction: row-reverse;
+    }
+  }
+
+  .field-label-col label {
+    font-weight: normal;
+    font-size: inherit;
+  }
+
+  .field-help,
+  .check-item span {
+    display: none;
+  }
+
+  .field-control-col {
+    input[type="number"] {
+      width: 4.5rem;
+      padding: 0.3rem 0.5rem;
+      font-size: inherit;
+    }
+
+    input[type="checkbox"] {
+      accent-color: var(--accent);
+    }
+  }
+}
+
+// the heading of a record within a page (e.g. Brightness, Scrolling on the display page)
+.schema-group-title {
+  margin: 1.1rem 0 0.1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.92rem;
+
+  // at the top of a page the header has its own line
+  &:first-child {
+    margin-top: 0.4rem;
+    padding-top: 0;
+    border-top: none;
+  }
+}
+
+// several of a few options (the roles listed among the artists)
+.check-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+}
+
+// a list of paths or texts: one box per entry (delete button inside at the right edge), limited in width;
+// a long path (network share) is cut with … and scrolls when marked; shown whole as the tooltip
+.dir-chips {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  max-width: 480px;
+
+  .dir-chip {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: var(--bg-base);
+    border: 1px solid var(--border-subtle);
+    padding: 0.4rem 0.75rem;
+    border-radius: 8px;
+    font-size: 0.82rem;
+
+    app-icon {
+      flex-shrink: 0;
+    }
+
+    // a read-only text field without its own frame: the path can be marked and copied, and marking past
+    // the right edge scrolls the rest of a long path into view (a span would just be cut off)
+    .dir-path {
+      flex: 1;
+      min-width: 0;
+      max-width: none;
+      padding: 0;
+      border: none;
+      border-radius: 0;
+      background: transparent;
+      color: inherit;
+      font: inherit;
+      outline: none;
+      text-overflow: ellipsis;
+    }
+
+    // the delete button stays inside the box, fixed at its right edge
+    .chip-del {
+      flex-shrink: 0;
+      margin-left: auto;
+    }
+  }
+
+  .dir-add {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 0.35rem;
+
+    input {
+      flex: 1;
+      min-width: 0;
+      max-width: none;
+    }
+
+    button {
+      flex-shrink: 0;
+    }
+  }
+}

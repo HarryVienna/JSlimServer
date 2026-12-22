@@ -1,0 +1,132 @@
+.bar-left {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  min-width: 0;
+  cursor: pointer;
+
+  .bar-cover {
+    width: 54px;
+    height: 54px;
+    border-radius: 10px;
+    flex-shrink: 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-sm);
+
+    .expand-hint {
+      opacity: 0;
+      background: rgba(0, 0, 0, 0.6);
+      color: #fff;
+      width: 100%;
+      height: 100%;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.15s;
+    }
+
+    &:hover .expand-hint {
+      opacity: 1;
+    }
+  }
+
+  .bar-track-info {
+    min-width: 0;
+    .bar-title {
+      font-weight: 600;
+      font-size: 0.92rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .bar-artist {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+}
+
+.ctrl-btn {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  padding: 0;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 0.15s, background 0.15s;
+
+  svg {
+    width: 19px;
+    height: 19px;
+    display: block;
+    flex-shrink: 0;
+  }
+
+  .mode-sub-badge {
+    position: absolute;
+    bottom: 3px;
+    right: 3px;
+    font-size: 0.58rem;
+    font-weight: 800;
+    line-height: 1;
+    background: var(--accent);
+    color: #090d16;
+    padding: 1px 3px;
+    border-radius: 4px;
+  }
+
+  &:hover {
+    color: var(--text-primary);
+    background: var(--bg-hover);
+  }
+
+  &.active {
+    color: var(--accent);
+  }
+}
+
+.play-main-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background: var(--accent);
+  color: #090d16;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 14px var(--accent-glow);
+  transition: transform 0.12s;
+
+  svg {
+    width: 22px;
+    height: 22px;
+    display: block;
+    flex-shrink: 0;
+  }
+
+  // the triangle a little to the right: in the middle for the eye
+  .play-triangle svg {
+    transform: translateX(1px);
+  }
+
+  &:hover {
+    transform: scale(1.06);
+  }
+}

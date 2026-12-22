@@ -1,0 +1,9 @@
+# A plugin of the tests: its own text, and one of the core it must not replace (Translations.ownsToken)
+
+PLUGIN_TESTPLUGIN_HELLO
+	DE	Hallo
+	EN	Hello
+
+ALBUM
+	DE	Nicht vom Plugin
+	EN	Not from the plugin

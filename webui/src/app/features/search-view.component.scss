@@ -1,0 +1,109 @@
+// the styles of this component only; the tokens and shared patterns are global (src/styles)
+
+/* the search: a row of its own below the title, in the middle — the field and its button */
+.search-form {
+  flex: 1 1 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.search-submit {
+  height: 40px;
+  padding: 0 1.25rem;
+  flex-shrink: 0;
+}
+
+.search-field {
+  position: relative;
+  flex: 0 1 560px;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+
+  .search-icon {
+    position: absolute;
+    left: 0.85rem;
+    width: 17px;
+    height: 17px;
+    color: var(--text-muted);
+    pointer-events: none;
+  }
+
+  input {
+    box-sizing: border-box;
+    width: 100%;
+    height: 40px;
+    padding: 0 2.2rem 0 2.5rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+    color: var(--text-primary);
+    font-size: 0.92rem;
+    outline: none;
+    transition: border-color 0.15s, box-shadow 0.15s;
+
+    &:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-glow);
+    }
+
+    /* the field has its own clear button */
+    &::-webkit-search-cancel-button {
+      appearance: none;
+    }
+  }
+
+  .clear-search {
+    position: absolute;
+    right: 0.65rem;
+    display: flex;
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    cursor: pointer;
+  }
+}
+
+.search-section {
+  margin-bottom: 1.75rem;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.65rem;
+
+  h2 {
+    margin: 0;
+    font-size: 1.05rem;
+  }
+}
+
+.section-count {
+  margin-left: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.search-hint {
+  gap: 0.6rem;
+  color: var(--text-secondary);
+}
+
+.search-capped {
+  margin: 0.6rem 0 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* a phone: the field takes what the button leaves */
+@media (max-width: 759px) {
+  .search-field {
+    flex: 1 1 auto;
+  }
+}

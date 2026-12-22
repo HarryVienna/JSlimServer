@@ -1,0 +1,32 @@
+// the styles of this component only; the tokens and shared patterns are global (src/styles)
+
+.folder-list {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.folder-row {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.8rem 1.1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  cursor: pointer;
+
+  &:hover {
+    background: var(--bg-hover);
+  }
+
+  .f-icon {
+    font-size: 1.25rem;
+  }
+  .f-info {
+    flex: 1;
+    .f-name { font-weight: 600; font-size: 0.9rem; }
+    .f-meta { font-size: 0.75rem; color: var(--text-secondary); }
+  }
+}

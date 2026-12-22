@@ -1,0 +1,67 @@
+PLUGIN_RADIOBROWSER_MODULE_NAME
+	DE	Radio Browser
+	EN	Radio Browser
+
+PLUGIN_RADIOBROWSER_DESC
+	DE	Zehntausende Internetradio-Sender aus dem Verzeichnis <a href="https://www.radio-browser.info" target="_blank">radio-browser.info</a> — offen, ohne Konto, von einer Gemeinschaft gepflegt.
+	EN	Tens of thousands of internet radio stations from the directory <a href="https://www.radio-browser.info" target="_blank">radio-browser.info</a> — open, without an account, maintained by a community.
+
+PLUGIN_RADIOBROWSER_SEARCH
+	DE	Sender suchen
+	EN	Search stations
+
+PLUGIN_RADIOBROWSER_POPULAR
+	DE	Beliebt
+	EN	Popular
+
+PLUGIN_RADIOBROWSER_MY_COUNTRY
+	DE	Mein Land
+	EN	My country
+
+PLUGIN_RADIOBROWSER_BY_COUNTRY
+	DE	Nach Land
+	EN	By country
+
+PLUGIN_RADIOBROWSER_BY_GENRE
+	DE	Nach Genre
+	EN	By genre
+
+PLUGIN_RADIOBROWSER_BY_LANGUAGE
+	DE	Nach Sprache
+	EN	By language
+
+PLUGIN_RADIOBROWSER_UNREACHABLE
+	DE	Radio Browser ist gerade nicht erreichbar.
+	EN	Radio Browser cannot be reached right now.
+
+PLUGIN_RADIOBROWSER_COUNTRY
+	DE	Mein Land (ISO-Code, z. B. DE oder AT)
+	EN	My country (ISO code, e.g. DE or GB)
+
+PLUGIN_RADIOBROWSER_COUNTRY_DESC
+	DE	Die Sender dieses Landes stehen unter „Mein Land“. Leer: das Land des Servers.
+	EN	The stations of this country are under "My country". Empty: the country of the server.
+
+PLUGIN_RADIOBROWSER_HIDE_BROKEN
+	DE	Gestörte Sender ausblenden
+	EN	Hide broken stations
+
+PLUGIN_RADIOBROWSER_HIDE_BROKEN_DESC
+	DE	Sender, die bei der letzten Prüfung von Radio Browser nicht liefen, werden nicht gezeigt.
+	EN	Stations that did not work at Radio Browser's last check are not shown.
+
+PLUGIN_RADIOBROWSER_LIST_SIZE
+	DE	Sender je Liste
+	EN	Stations per list
+
+PLUGIN_RADIOBROWSER_MIN_TAG_STATIONS
+	DE	Mindestzahl der Sender eines Genres
+	EN	Least number of stations of a genre
+
+PLUGIN_RADIOBROWSER_MIN_TAG_STATIONS_DESC
+	DE	Nur Genres mit mindestens so vielen Sendern stehen unter „Nach Genre“.
+	EN	Only genres with at least as many stations are listed under "By genre".
+
+PLUGIN_RADIOBROWSER_MENU
+	DE	Radio
+	EN	Radio

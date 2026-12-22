@@ -1,0 +1,41 @@
+# ==================== Build ====================
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# ==================== Maven Wrapper ====================
+# Keep the wrapper properties, ignore the downloaded jar
+.mvn/wrapper/maven-wrapper.jar
+
+# ==================== IntelliJ IDEA ====================
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ==================== Database (H2) ====================
+*.db
+*.db-shm
+*.db-wal
+
+# ==================== Logs ====================
+logs/
+*.log
+
+# ==================== OS ====================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==================== Python ====================
+__pycache__/
+*.pyc
+
+# ffmpeg builds per platform (bin/<OS>_<arch>/), too big for GitHub — see bin/README.md
+bin/*/ff*
+
+

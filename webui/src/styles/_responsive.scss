@@ -1,0 +1,236 @@
+/* --------------------------------------------------------------------------
+   8. SMARTPHONE & TABLET
+   ≥ 1200px: side bar, view, queue as columns.
+   760–1199px: side bar and view; the queue lies over the view (queue-drawer).
+   < 760px: the view alone; navigation at the bottom, the side bar as a drawer from the left ("More"), a small
+   player bar. The backdrop closes what lies over the view.
+   -------------------------------------------------------------------------- */
+.app-shell {
+  --player-h: 86px;
+}
+
+.drawer-backdrop {
+  display: none;
+}
+
+@media (max-width: 1199px) {
+  .app-shell.queue-open .drawer-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0 0 var(--player-h) 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 65;
+  }
+}
+
+/* only on a phone (shown below) */
+.mobile-bottom-nav,
+.mobile-only {
+  display: none;
+}
+
+@media (max-width: 759px) {
+  .app-shell {
+    --player-h: 132px;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 68px 64px;
+  }
+
+  .workspace {
+    grid-column: 1 / -1;
+  }
+
+  /* the side bar: a drawer from the left */
+  .sidebar {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: min(300px, 85vw);
+    z-index: 90;
+    transform: translateX(-105%);
+    transition: transform 0.22s ease;
+    box-shadow: 12px 0 32px rgba(0, 0, 0, 0.45);
+  }
+
+  .app-shell.sidebar-open {
+    .sidebar {
+      transform: none;
+    }
+
+    .drawer-backdrop {
+      display: block;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.45);
+      z-index: 85;
+    }
+  }
+
+  .mobile-only {
+    display: inline-flex;
+  }
+
+  .mobile-bottom-nav {
+    grid-row: 3 / 4;
+    grid-column: 1 / -1;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    background: var(--bg-surface);
+    border-top: 1px solid var(--border-subtle);
+    padding-bottom: env(safe-area-inset-bottom);
+    z-index: 45;
+
+    button {
+      border: none;
+      background: transparent;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.2rem;
+      min-height: 48px;
+      color: var(--text-secondary);
+      font-size: 1.2rem;
+
+      small {
+        font-size: 0.68rem;
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      &.active {
+        color: var(--accent);
+        font-weight: 600;
+      }
+    }
+  }
+
+  /* the views: less padding, bigger targets */
+  .sticky-head {
+    padding: 0.85rem 1rem 0.75rem;
+  }
+
+  .view-scroll-body {
+    padding: 1rem 1rem 2rem;
+  }
+
+  .view-toolbar h1 {
+    font-size: 1.3rem;
+  }
+
+  .list-row {
+    min-height: 56px;
+
+    /* the title needs the room: no year or tags, of the actions only play (the others on the page behind the row) */
+    .list-meta,
+    .t-tech-pill {
+      display: none;
+    }
+
+    .list-actions > :not(:has(app-icon[name="play"])) {
+      display: none;
+    }
+  }
+
+  /* a track of an album or a playlist on two lines: the title over the whole width, below it the artist, the
+     format, the duration and the actions */
+  .track-row {
+    display: grid;
+    grid-template-columns: 24px minmax(0, 1fr) auto auto auto;
+    column-gap: 0.6rem;
+    row-gap: 0.2rem;
+    padding: 0.65rem 0.9rem;
+
+    .t-num { grid-row: 1 / 3; }
+    .t-main { display: contents; }
+    .t-main .t-title { grid-column: 2 / -1; grid-row: 1; }
+    .t-main .t-artist {
+      grid-column: 2;
+      grid-row: 2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .t-tech-pill { grid-column: 3; grid-row: 2; }
+    .t-dur { grid-column: 4; grid-row: 2; width: auto; }
+    .t-actions { grid-column: 5; grid-row: 2; }
+  }
+
+  .settings-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* the album filters fold behind a button, never on a desktop */
+.filters-toggle {
+  display: none;
+}
+
+@media (max-width: 759px) {
+  /* album filters: one button "Filter" next to the sort; opened, the three selects in a grid below */
+  .filters-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    box-sizing: border-box;
+    height: var(--control-h, 34px);
+    padding: 0 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+    color: var(--text-primary);
+    font: inherit;
+    font-size: 0.85rem;
+
+    &.active { border-color: var(--accent); color: var(--accent); }
+  }
+
+  .filters-badge {
+    min-width: 18px;
+    height: 18px;
+    padding: 0 5px;
+    border-radius: 9px;
+    background: var(--accent);
+    color: #0b1220;
+    font-size: 0.72rem;
+    font-weight: 700;
+    line-height: 18px;
+    text-align: center;
+  }
+
+  .head-filters {
+    flex-wrap: wrap;
+
+    .faceted-filter-bar { display: none; }
+    .head-spacer { display: none; }
+    .sort-select-wrap { margin-left: auto; }
+
+    &.filters-open .faceted-filter-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      order: 3;
+      width: 100%;
+
+      .filter-dropdown-wrap { min-width: 0; width: 100%; }
+      .filter-select { min-width: 0; width: 100%; }
+      .reset-filters-btn { grid-column: 1 / -1; justify-self: start; }
+    }
+  }
+
+  /* artist roles: one row that scrolls sideways instead of words breaking inside the buttons */
+  .sort-pills {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-width: 100%;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar { display: none; }
+
+    button { white-space: nowrap; flex: 0 0 auto; }
+  }
+}

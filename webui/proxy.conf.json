@@ -1,0 +1,26 @@
+{
+  "/jsonrpc.js": {
+    "target": "http://localhost:8080",
+    "secure": false
+  },
+  "/cometd": {
+    "target": "http://localhost:8080",
+    "secure": false
+  },
+  "/music": {
+    "target": "http://localhost:8080",
+    "secure": false
+  },
+  "/imageproxy": {
+    "target": "http://localhost:8080",
+    "secure": false
+  },
+  "/html": {
+    "target": "http://localhost:8080",
+    "secure": false
+  },
+  "/plugins": {
+    "target": "http://localhost:8080",
+    "secure": false
+  }
+}

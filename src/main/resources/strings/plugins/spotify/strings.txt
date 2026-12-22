@@ -1,0 +1,176 @@
+PLUGIN_SPOTIFY_MODULE_NAME
+	DE	Spotify Connect
+	EN	Spotify Connect
+
+PLUGIN_SPOTIFY_DESC
+	DE	Macht Squeezebox-Player über das offizielle Spotify-Soloist-Binary und PipeWire (ohne C-Code) als Spotify-Connect-Geräte in der Spotify-App sichtbar.
+	EN	Exposes Squeezebox players as Spotify Connect devices in the official Spotify app using Spotify Soloist and PipeWire (no C code).
+
+PLUGIN_SPOTIFY_API_KEY
+	DE	Spotify Soloist API-Key
+	EN	Spotify Soloist API key
+
+PLUGIN_SPOTIFY_API_KEY_DESC
+	DE	Persönlicher API-Key aus dem Spotify Developer Portal für das Soloist-Binary.
+	EN	Personal API key from the Spotify Developer Portal for the Soloist binary.
+
+PLUGIN_SPOTIFY_SOLOIST_BINARY
+	DE	Pfad zum Soloist-Binary
+	EN	Path to Soloist binary
+
+PLUGIN_SPOTIFY_SOLOIST_BINARY_DESC
+	DE	Absoluter Pfad zum soloist-Binary (z. B. /opt/jslimserver/soloist/soloist). Liegt im selben Ordner ein ausführbares update-soloist.sh, aktualisiert das Plugin Soloist automatisch vor Ablauf der 90-Tage-Frist.
+	EN	Absolute path to the soloist binary (e.g. /opt/jslimserver/soloist/soloist). If an executable update-soloist.sh sits in the same folder, the plugin renews Soloist automatically before the 90-day expiry.
+
+PLUGIN_SPOTIFY_DATA_DIR
+	DE	Datenverzeichnis (optional)
+	EN	Data directory (optional)
+
+PLUGIN_SPOTIFY_DATA_DIR_DESC
+	DE	Speicherort für Soloist-Anmeldedaten und Cache pro Player. Leer: Unterordner im JSlimServer-Konfigurationsverzeichnis.
+	EN	Directory for per-player Soloist credentials and cache. Empty: subfolder inside JSlimServer's configuration directory.
+
+PLUGIN_SPOTIFY_AUDIO_FORMAT
+	DE	Audio-Aufnahmeformat (PipeWire)
+	EN	Audio capture format (PipeWire)
+
+PLUGIN_SPOTIFY_AUDIO_FORMAT_DESC
+	DE	Raw-PCM-Format für pw-record. S24_44100 bewahrt Spotify Lossless (24 Bit / 44,1 kHz); S16_44100 spart Bandbreite auf älteren Systemen.
+	EN	Raw PCM format for pw-record. S24_44100 preserves Spotify Lossless (24-bit / 44.1 kHz); S16_44100 reduces bandwidth on older systems.
+
+PLUGIN_SPOTIFY_FORMAT_S16_44100
+	DE	16 Bit / 44,1 kHz (CD-Qualität)
+	EN	16-bit / 44.1 kHz (CD quality)
+
+PLUGIN_SPOTIFY_FORMAT_S24_44100
+	DE	24 Bit / 44,1 kHz (Spotify Lossless)
+	EN	24-bit / 44.1 kHz (Spotify Lossless)
+
+PLUGIN_SPOTIFY_FORMAT_S24_48000
+	DE	24 Bit / 48 kHz (Hi-Res)
+	EN	24-bit / 48 kHz (Hi-Res)
+
+PLUGIN_SPOTIFY_CACHE_SIZE_MB
+	DE	Maximaler Cache pro Player (MB)
+	EN	Maximum cache per player (MB)
+
+PLUGIN_SPOTIFY_CACHE_SIZE_MB_DESC
+	DE	Obergrenze für den lokalen Soloist-Audiocache je Player (100 bis 10000 MB).
+	EN	Upper limit for the local Soloist audio cache per player (100 to 10000 MB).
+
+PLUGIN_SPOTIFY_PW_RECORD_BINARY
+	DE	pw-record-Programm
+	EN	pw-record executable
+
+PLUGIN_SPOTIFY_PW_RECORD_BINARY_DESC
+	DE	Pfad oder Name von pw-record aus dem Paket pipewire-bin (Standard: pw-record).
+	EN	Path or executable name of pw-record from package pipewire-bin (default: pw-record).
+
+PLUGIN_SPOTIFY_PACTL_BINARY
+	DE	pactl-Programm
+	EN	pactl executable
+
+PLUGIN_SPOTIFY_PACTL_BINARY_DESC
+	DE	Pfad oder Name von pactl aus dem Paket pulseaudio-utils (Standard: pactl).
+	EN	Path or executable name of pactl from package pulseaudio-utils (default: pactl).
+
+PLUGIN_SPOTIFY_PLAYER_ENABLED
+	DE	Spotify Connect für diesen Player aktivieren
+	EN	Enable Spotify Connect for this player
+
+PLUGIN_SPOTIFY_PLAYER_ENABLED_DESC
+	DE	Wenn aktiv, erscheint dieser Player als eigenes Spotify-Connect-Gerät in der Spotify-App.
+	EN	When enabled, this player appears as a Spotify Connect device in the Spotify app.
+
+PLUGIN_SPOTIFY_PLAYER_DEVICE_NAME
+	DE	Abweichender Gerätename (optional)
+	EN	Custom device name (optional)
+
+PLUGIN_SPOTIFY_PLAYER_DEVICE_NAME_DESC
+	DE	Name dieses Players in der Spotify-App. Leer: regulärer Player-Name aus den Player-Einstellungen.
+	EN	Name shown for this player in the Spotify app. Empty: regular player name from player settings.
+
+PLUGIN_SPOTIFY_ACTION_SET_API_KEY
+	DE	Spotify-Soloist-API-Key setzen
+	EN	Set Spotify Soloist API key
+
+PLUGIN_SPOTIFY_API_KEY_SAVED
+	DE	Spotify-Soloist-API-Key gespeichert.
+	EN	Spotify Soloist API key saved.
+
+PLUGIN_SPOTIFY_ACTION_CLEAR_API_KEY
+	DE	Spotify-Soloist-API-Key entfernen
+	EN	Remove Spotify Soloist API key
+
+PLUGIN_SPOTIFY_API_KEY_CLEARED
+	DE	Spotify-Soloist-API-Key entfernt.
+	EN	Spotify Soloist API key removed.
+
+PLUGIN_SPOTIFY_ACTION_RESTART
+	DE	Spotify-Connect-Sitzungen neu starten
+	EN	Restart Spotify Connect sessions
+
+PLUGIN_SPOTIFY_RESTARTED
+	DE	Spotify-Connect-Sitzungen werden neu gestartet.
+	EN	Restarting Spotify Connect sessions.
+
+PLUGIN_SPOTIFY_ACTION_STATUS
+	DE	Spotify-Connect-Status prüfen
+	EN	Check Spotify Connect status
+
+PLUGIN_SPOTIFY_STATUS_PASSIVE
+	DE	Spotify Connect ist auf diesem Betriebssystem passiv (erfordert Linux mit PipeWire).
+	EN	Spotify Connect is passive on this operating system (requires Linux with PipeWire).
+
+PLUGIN_SPOTIFY_STATUS_NO_API_KEY
+	DE	Kein Spotify-Soloist-API-Key konfiguriert.
+	EN	No Spotify Soloist API key configured.
+
+PLUGIN_SPOTIFY_STATUS_EXPIRED
+	DE	Das Spotify-Soloist-Binary ist abgelaufen (%s Sitzung(en) betroffen). Bitte ein aktuelles Binary herunterladen.
+	EN	The Spotify Soloist binary has expired (%s session(s) affected). Please download a fresh binary.
+
+PLUGIN_SPOTIFY_STATUS_OK
+	DE	%s von %s Spotify-Connect-Sitzung(en) verbunden.
+	EN	%s of %s Spotify Connect session(s) connected.
+
+PLUGIN_SPOTIFY_STATUS_OK_EXPIRY
+	DE	%s von %s Spotify-Connect-Sitzung(en) verbunden (Soloist-Binary läuft in %s Tagen ab).
+	EN	%s of %s Spotify Connect session(s) connected (Soloist binary expires in %s days).
+
+PLUGIN_SPOTIFY_ACTION_UPDATE
+	DE	Soloist-Binary aktualisieren
+	EN	Update Soloist binary
+
+PLUGIN_SPOTIFY_UPDATE_OK
+	DE	Spotify Soloist aktualisiert: %s
+	EN	Spotify Soloist updated: %s
+
+PLUGIN_SPOTIFY_UPDATE_OK_PLAIN
+	DE	Spotify Soloist erfolgreich aktualisiert.
+	EN	Spotify Soloist updated successfully.
+
+PLUGIN_SPOTIFY_UPDATE_NO_SCRIPT
+	DE	Update-Skript nicht gefunden: %s
+	EN	Update script not found: %s
+
+PLUGIN_SPOTIFY_UPDATE_NOT_EXECUTABLE
+	DE	Update-Skript ist nicht ausführbar (chmod +x): %s
+	EN	Update script is not executable (chmod +x): %s
+
+PLUGIN_SPOTIFY_UPDATE_FAILED
+	DE	Soloist-Update fehlgeschlagen: %s
+	EN	Soloist update failed: %s
+
+PLUGIN_SPOTIFY_ERROR_NOT_ENABLED
+	DE	Spotify Connect ist für diesen Player nicht aktiviert
+	EN	Spotify Connect is not enabled for this player
+
+PLUGIN_SPOTIFY_ERROR_NOT_LOGGED_IN
+	DE	Dieser Player ist nicht bei Spotify angemeldet
+	EN	This player is not logged in to Spotify
+
+PLUGIN_SPOTIFY_ERROR_PLAY_FAILED
+	DE	Spotify-Wiedergabe konnte nicht gestartet werden
+	EN	Could not start Spotify playback
+

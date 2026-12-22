@@ -1,0 +1,36 @@
+<div class="app-shell" [class.sidebar-open]="ui.sidebarOpen()" [class.queue-open]="ui.queueOpen()">
+  <!-- 1. DESKTOP LEFT SIDEBAR -->
+  <app-sidebar />
+
+  <!-- 2. CENTER WORKSPACE (TOPBAR + MAIN CONTENT + RIGHT QUEUE) -->
+  <div class="workspace">
+    <app-topbar />
+
+    <div class="content-area">
+      <main class="main-view">
+        <router-outlet />
+      </main>
+
+      <!-- 3. RIGHT LIVE PLAY-QUEUE SIDEBAR (COLLAPSIBLE) -->
+      <app-queue-drawer />
+    </div>
+  </div>
+
+  <!-- what lies over the view (queue below 1200px, the side bar on a phone) closes with a tap beside it -->
+  <div class="drawer-backdrop" (click)="ui.closeDrawers()"></div>
+
+  <!-- 4. PERSISTENT BOTTOM GLASS PLAYER BAR + MOBILE BOTTOM NAV -->
+  <app-player-bar />
+
+  <!-- 5. FULLSCREEN NOW-PLAYING OVERLAY -->
+  <app-now-playing-overlay />
+
+  <!-- 6. THE PLAYER SWITCHER OF BOTH PILLS (side bar, top row on a phone) -->
+  <app-player-popover />
+
+  <!-- 7. MODALS & TOAST NOTIFICATIONS -->
+  <app-modals />
+
+  <!-- 8. THE SERVER CANNOT BE REACHED -->
+  <app-connection-banner />
+</div>

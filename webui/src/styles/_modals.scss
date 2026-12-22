@@ -1,0 +1,87 @@
+/* --------------------------------------------------------------------------
+   7. FLOATING MODALS, BUTTONS & TOAST
+   -------------------------------------------------------------------------- */
+.floating-modal {
+  position: fixed;
+  bottom: 100px;
+  right: 24px;
+  width: min(340px, calc(100vw - 32px));
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 16px;
+  padding: 1.15rem;
+  box-shadow: var(--shadow-lg);
+  z-index: 120;
+
+  .modal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    h3 { margin: 0; font-size: 0.95rem; }
+  }
+}
+
+/* a phone: the whole width less a margin, above the player bar and the navigation */
+@media (max-width: 759px) {
+  .floating-modal {
+    left: 16px;
+    right: 16px;
+    width: auto;
+    bottom: calc(var(--player-h) + 12px);
+  }
+}
+
+.btn-primary {
+  border: none;
+  background: var(--accent);
+  color: #090d16;
+  font-weight: 700;
+  font-size: 0.86rem;
+  padding: 0.62rem 1.15rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.86rem;
+  padding: 0.62rem 1.1rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.btn-secondary-sm {
+  border: 1px solid var(--border-strong);
+  background: var(--bg-base);
+  padding: 0.35rem 0.7rem;
+  border-radius: 7px;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.icon-btn-sm, .row-btn {
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  &.power-btn.on {
+    color: var(--success);
+    border-color: rgba(16, 185, 129, 0.4);
+  }
+}
+
+/* a primary button that deletes */
+.btn-primary.danger {
+  background: var(--danger);
+  color: #fff;
+}

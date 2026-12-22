@@ -1,0 +1,82 @@
+.monitor-toolbar-actions, .monitor-state { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+.monitor-state { justify-content: center; padding: 3rem 1rem; color: var(--text-secondary); }
+
+.live-pill {
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  padding: 0.3rem 0.7rem; border-radius: 999px; font-size: 0.78rem; font-weight: 500;
+  color: var(--text-secondary); background: var(--bg-surface); border: 1px solid var(--border-subtle);
+  &.active { color: var(--success); border-color: var(--success); }
+}
+
+.live-dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+
+.range-group {
+  display: inline-flex; background: var(--bg-surface); border: 1px solid var(--border-subtle);
+  border-radius: 8px; padding: 2px;
+}
+
+.range-btn {
+  border: 0; background: transparent; color: var(--text-secondary);
+  font-size: 0.78rem; font-weight: 500; padding: 0.3rem 0.65rem; border-radius: 6px; cursor: pointer;
+  &:hover { color: var(--text-primary); }
+  &.active { background: var(--bg-active); color: var(--accent); }
+}
+
+.monitor-body { display: flex; flex-direction: column; gap: 1.1rem; padding-bottom: 2rem; }
+.kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.9rem; }
+.charts-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.mounts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.9rem; }
+
+.kpi-card, .chart-card, .panel-card {
+  background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 1rem 1.1rem;
+}
+
+.kpi-head, .chart-head, .panel-head, .mount-head { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.chart-head, .panel-head { margin-bottom: 0.65rem; }
+h3 { margin: 0; font-size: 0.95rem; font-weight: 600; }
+.mono, .chart-sub, .kpi-value { font-variant-numeric: tabular-nums; }
+.chart-sub, .mount-size, .mount-path, .proc-detail, .panel-desc { font-size: 0.76rem; color: var(--text-secondary); }
+.panel-desc { margin: 0.2rem 0 0; }
+
+.kpi-label, th { font-size: 0.74rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-secondary); }
+.kpi-tag, .temp-badge, .role-badge {
+  display: inline-block; font-size: 0.73rem; font-weight: 600; padding: 0.14rem 0.46rem;
+  border-radius: 6px; background: var(--bg-elevated); color: var(--text-secondary);
+}
+.temp-badge { color: var(--accent); }
+.warm { color: var(--warning); }
+.hot { color: var(--danger); }
+[data-role='server'] { color: var(--accent); }
+[data-role='transcode'] { color: var(--warning); }
+[data-role='spotify'] { color: var(--success); }
+[data-role='capture'], [data-role='audio'] { color: var(--accent-secondary); }
+
+.kpi-value { margin-top: 0.4rem; font-size: 1.45rem; font-weight: 700; line-height: 1.2; }
+.kpi-unit { font-size: 0.85rem; font-weight: 500; color: var(--text-secondary); }
+
+.kpi-bar, .mini-bar { height: 5px; border-radius: 999px; background: var(--bg-elevated); overflow: hidden; }
+.kpi-bar { margin: 0.5rem 0; }
+.mini-bar { width: 46px; }
+.kpi-bar-fill, .mini-bar-fill { height: 100%; border-radius: 999px; background: var(--accent); }
+.secondary { background: var(--accent-secondary); }
+.success { background: var(--success); }
+
+.kpi-meta { display: flex; flex-direction: column; gap: 0.2rem; margin-top: 0.4rem; font-size: 0.78rem; color: var(--text-secondary); }
+strong { color: var(--text-primary); }
+
+.proc-table-wrap { overflow-x: auto; }
+table { width: 100%; min-width: 960px; table-layout: fixed; border-collapse: collapse; font-size: 0.84rem; }
+th, td { padding: 0.52rem 0.6rem; text-align: left; border-bottom: 1px solid var(--border-subtle); white-space: nowrap; }
+.num { text-align: right; }
+tr:hover { background: var(--bg-hover); }
+.server-row { background: var(--bg-active); }
+tfoot td { border-bottom: 0; border-top: 1px solid var(--border-strong); padding-top: 0.65rem; }
+
+.proc-name, .mount-label { font-weight: 600; }
+.cpu-cell { display: flex; align-items: center; justify-content: flex-end; gap: 0.45rem; }
+.mount-item { padding: 0.65rem 0.8rem; border-radius: 8px; background: var(--bg-hover); }
+td, .proc-name, .proc-detail, .mount-path { overflow: hidden; text-overflow: ellipsis; }
+
+@media (max-width: 1100px) { .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 820px) { .charts-grid { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .kpi-grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,50 @@
+application:
+  tcpPort: 3483
+  udpPort: 3483
+  autoStart: false
+
+jslimserver:
+  # tests never touch the real data directory (user.dir: the module directory Maven runs the tests in;
+  # H2 needs an absolute path)
+  data-dir: ${user.dir}/target/test-data
+  prefs-dir: ${jslimserver.data-dir}/prefs
+  db-dir: ${jslimserver.data-dir}/db
+  log-dir: ${jslimserver.data-dir}/logs
+
+spring:
+  application:
+    name: JSlimServer
+  web:
+    resources:
+      add-mappings: false
+  datasource:
+    # async: (AsynchronousFileChannel) — a thread interrupted while H2 reads does not close the file for everyone,
+    # as the default FileChannel does (ClosedByInterruptException)
+    url: jdbc:h2:async:${jslimserver.db-dir}/jslimserver;AUTO_SERVER=TRUE;NON_KEYWORDS=VALUE
+    username: sa
+    password: password
+    driverClassName: org.h2.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      # the schema comes from the Flyway migrations (db/migration); Hibernate only checks it
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          batch_size: 50
+        order_inserts: true
+        order_updates: true
+
+server:
+    port: 8080
+
+logging:
+  file:
+    name: ${jslimserver.log-dir}/server.log
+  pattern:
+    console: "%d %-5level %logger : %msg%n"
+    file: "%d %-5level [%thread] %logger : %msg%n"
+  level:
+    ROOT: INFO
+    net.haraldkreuzer: DEBUG

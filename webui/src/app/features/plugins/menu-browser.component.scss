@@ -1,0 +1,240 @@
+// the styles of this component only; the tokens and shared patterns are global (src/styles)
+
+.head-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+
+  input {
+    box-sizing: border-box;
+    height: var(--control-h, 34px);
+    width: 280px;
+    padding: 0 2rem 0 0.85rem;
+    border-radius: 10px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+    color: var(--text-primary);
+    font-size: 0.82rem;
+    outline: none;
+
+    &:focus {
+      border-color: var(--accent);
+    }
+  }
+
+  button {
+    position: absolute;
+    right: 0.5rem;
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    cursor: pointer;
+  }
+}
+
+/* Plugin Tree Browser (Radio Directory & Future Plugins) */
+.plugin-search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+
+  input {
+    width: 280px;
+    padding: 0.45rem 2rem 0.45rem 0.85rem;
+    border-radius: 9px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg-surface);
+    color: var(--text-primary);
+    font-size: 0.82rem;
+    outline: none;
+
+    &:focus {
+      border-color: var(--accent);
+    }
+  }
+
+  button {
+    position: absolute;
+    right: 0.5rem;
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    cursor: pointer;
+  }
+}
+
+.plugin-node-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.plugin-node-card {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1rem 1.1rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  cursor: pointer;
+  transition: border-color 0.15s, transform 0.15s;
+
+  &:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+  }
+
+  .pn-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: var(--bg-base);
+    border: 1px solid var(--border-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.45rem;
+    flex-shrink: 0;
+  }
+
+  .pn-body {
+    flex: 1;
+    min-width: 0;
+
+    .pn-title {
+      font-weight: 600;
+      font-size: 0.94rem;
+    }
+
+    .pn-sub {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      margin-top: 0.15rem;
+    }
+  }
+
+  .pn-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .pn-chevron {
+    color: var(--text-muted);
+    font-weight: 700;
+  }
+}
+
+.plugin-search-card,
+.plugin-search-row {
+  cursor: default;
+
+  /* the search field fills what the icon leaves, never more (a tile is narrower than the 280px of a toolbar) */
+  .plugin-search-box {
+    flex: 1;
+    min-width: 0;
+
+    input {
+      width: 100%;
+      min-width: 0;
+      box-sizing: border-box;
+    }
+  }
+}
+
+.stream-detail {
+  display: flex;
+  gap: 1.75rem;
+  align-items: flex-start;
+  padding: 0.5rem 0 1.5rem;
+}
+
+.stream-detail-art {
+  width: 180px;
+  height: 180px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  font-size: 4rem;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+.stream-detail-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.stream-detail-desc {
+  margin: 0 0 1rem;
+  color: var(--text-secondary);
+}
+
+.stream-detail-facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.45rem 1.25rem;
+  margin: 0 0 1.4rem;
+  font-size: 0.88rem;
+
+  dt {
+    color: var(--text-muted);
+  }
+
+  dd {
+    margin: 0;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  a {
+    color: var(--accent);
+  }
+}
+
+.stream-detail-url {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.genre-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.genre-chip {
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
+  background: var(--bg-active);
+  color: var(--accent);
+  font-size: 0.78rem;
+}
+
+.stream-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+@media (max-width: 960px) {
+  .stream-detail {
+      flex-direction: column;
+    }
+}
+
+.genre-more {
+  border: 1px dashed var(--accent);
+  background: transparent;
+  cursor: pointer;
+}

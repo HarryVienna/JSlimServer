@@ -124,6 +124,8 @@ public class SoloistManager implements SoloistSession.Callbacks {
     private final ConcurrentHashMap<PlayerId, SoloistSession> sessions = new ConcurrentHashMap<>();
     private final ConcurrentHashMap<PlayerId, ScheduledFuture<?>> pendingDisconnects = new ConcurrentHashMap<>();
     private final ConcurrentHashMap<PlayerId, PendingPlay> pendingPlays = new ConcurrentHashMap<>();
+    /** The check after {@link SoloistSession#PLAYER_VOLUME_HOLD} that Soloist is at the player's volume */
+    private final ConcurrentHashMap<PlayerId, ScheduledFuture<?>> volumeChecks = new ConcurrentHashMap<>();
     private final Object reconcileLock = new Object();
     private final ExecutorService lifecycleExecutor = Executors.newSingleThreadExecutor(
             Thread.ofVirtual().name("spotify-lifecycle-", 0).factory());
@@ -446,6 +448,8 @@ public class SoloistManager implements SoloistSession.Callbacks {
             closeAllSessions();
         }
         pendingPlays.clear();
+        volumeChecks.values().forEach(check -> check.cancel(false));
+        volumeChecks.clear();
     }
 
     private void scheduleGraceStop(PlayerId playerId) {
@@ -548,6 +552,8 @@ public class SoloistManager implements SoloistSession.Callbacks {
 
     void stopPlayer(PlayerId playerId) {
         SoloistSession removed = sessions.remove(playerId);
+        ScheduledFuture<?> volumeCheck = volumeChecks.remove(playerId);
+        if (volumeCheck != null) volumeCheck.cancel(false);
         if (removed != null) {
             removed.close();
             if (!shuttingDown.get()) {
@@ -785,6 +791,12 @@ public class SoloistManager implements SoloistSession.Callbacks {
     public void onVolumeChanged(PlayerId playerId, int volume) {
         mailboxes.of(playerId).post(() -> {
             if (spotifyStatus(playerId, SpotifyProtocol.url(playerId)).isEmpty()) return;
+            // checked here, not when it arrived: a report already on its way when the player sent its volume (the
+            // app's old volume at a start from the server) is processed after it
+            if (session(playerId).filter(SoloistSession::holdsPlayerVolume).isPresent()) {
+                LOGGER.debug("{}: Spotify volume {} ignored, the player's holds", playerId, volume);
+                return;
+            }
             // the stored volume: a muted player (negative) is unmuted by a change in the app, as by any volume change
             if (playerSettings.get(PlayerSettings.AREA, playerId).audio().volume() == volume) return;
             executePlugin(playerId, new PlayerCommand.SetVolume(volume, false));
@@ -808,11 +820,31 @@ public class SoloistManager implements SoloistSession.Callbacks {
     }
 
     /**
-     * Spotify starts (again) on the player: the app shows the player's volume — the player's wins, so a high volume
-     * left in the app from before never gets loud here
+     * The app shows the player's volume: when Spotify starts (again) on the player — the player's wins, so a high
+     * volume left in the app from before never gets loud here — and when the player's volume changes (knob, alarm,
+     * WebUI). Once the hold is over, Soloist is checked to be at the player's volume.
      */
-    private void showPlayerVolume(PlayerId playerId) {
-        session(playerId).ifPresent(session -> session.setVolume(playerVolume(playerId)));
+    void showPlayerVolume(PlayerId playerId) {
+        session(playerId).ifPresent(session -> {
+            session.setVolume(playerVolume(playerId));
+            if (session.holdsPlayerVolume()) checkVolumeAfterHold(playerId);
+        });
+    }
+
+    /**
+     * A report of an older volume that came late kept Soloist (and the app) there: it gets the player's once more.
+     * One check per player, a newer one replaces it — turning the knob makes one, not twenty.
+     */
+    private void checkVolumeAfterHold(PlayerId playerId) {
+        ScheduledFuture<?> check = mailboxes.of(playerId).schedule(() -> {
+            volumeChecks.remove(playerId);
+            // the player went on to something else meanwhile (a radio station), its volume is not Spotify's
+            if (spotifyStatus(playerId, SpotifyProtocol.url(playerId)).isEmpty()) return;
+            session(playerId).filter(session -> session.state().active())
+                    .ifPresent(session -> session.setVolume(playerVolume(playerId)));
+        }, SoloistSession.PLAYER_VOLUME_HOLD);
+        ScheduledFuture<?> replaced = volumeChecks.put(playerId, check);
+        if (replaced != null) replaced.cancel(false);
     }
 
     /** Pushes the player's current shuffle and repeat settings to Soloist (used when JSlimServer initiates playback). */

@@ -35,9 +35,11 @@ import java.time.Clock;
 import java.time.Duration;
 import java.time.Instant;
 import java.time.ZoneOffset;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
+import java.util.concurrent.ScheduledFuture;
 import java.util.concurrent.atomic.AtomicReference;
 
 import static org.assertj.core.api.Assertions.assertThat;
@@ -81,6 +83,15 @@ class SpotifyIntegrationTest {
     private SpotifyProtocol protocol;
     private SpotifyCommandBridge bridge;
     private final AtomicReference<SoloistSession> createdSession = new AtomicReference<>();
+    /** The sessions' clock, advanced by the tests ({@link #advance}) */
+    private Instant now = FIXED_CLOCK.instant();
+    private final Clock clock = new Clock() {
+        @Override public java.time.ZoneId getZone() { return ZoneOffset.UTC; }
+        @Override public Clock withZone(java.time.ZoneId zone) { return this; }
+        @Override public Instant instant() { return now; }
+    };
+    /** The timers set in the player's mailbox, in order */
+    private final List<Runnable> timers = new ArrayList<>();
 
     private PlayerSettings currentPlayerSettings;
     private PlayerSpotifySettings currentSpotifyPlayerSettings;
@@ -106,6 +117,10 @@ class SpotifyIntegrationTest {
             inv.<Runnable>getArgument(0).run();
             return null;
         }).when(mailbox).post(any());
+        when(mailbox.schedule(any(), any())).thenAnswer(inv -> {
+            timers.add(inv.getArgument(0));
+            return mock(ScheduledFuture.class);
+        });
 
         when(settingsStore.directory()).thenReturn(tempDir);
         when(settingsStore.get(SpotifySettings.AREA))
@@ -124,7 +139,7 @@ class SpotifyIntegrationTest {
         SoloistManager.SessionFactory factory = (id, config, settings, callbacks) -> {
             SoloistSession session = new SoloistSession(id, config, audioCapture, callbacks,
                     (cmd, env) -> cmd.contains("setup-api-key") ? immediateSuccessProcess() : idleProcess(),
-                    Map.of(), FIXED_CLOCK, Duration.ofMillis(10), Duration.ofMillis(50), wsClient);
+                    Map.of(), clock, Duration.ofMillis(10), Duration.ofMillis(50), wsClient);
             createdSession.set(session);
             return session;
         };
@@ -237,6 +252,89 @@ class SpotifyIntegrationTest {
         verify(audioCapture).close();
     }
 
+    private void advance(Duration duration) {
+        now = now.plus(duration);
+    }
+
+    private void verifyPlayerVolumeSet(int volume, int times) {
+        verify(control, times(times)).execute(PLAYER_ID, new PlayerCommand.Internal(PlayerCommand.Source.PLUGIN,
+                new PlayerCommand.SetVolume(volume, false)));
+    }
+
+    /**
+     * Soloist confirms each volume late and out of order. Reports while the player's volume holds are echoes: they
+     * neither turn the player back nor make the alarm loud; after the hold Soloist gets the player's volume again.
+     * (Seen on a Radio: alarm at 21 went to 100, turning the knob down jumped 28 → 39 → 28 → 47.)
+     */
+    @Test
+    void lateReportsOfOlderVolumes_doNotTurnThePlayerBack() {
+        currentPlayerSettings = currentPlayerSettings.withAudio(currentPlayerSettings.audio().withVolume(21));
+        manager.reconcilePlayer(PLAYER_ID);
+        SoloistSession session = createdSession.get();
+
+        // The alarm starts Spotify at 21; the app was at 100, and its report of that comes after the takeover
+        when(queries.status(PLAYER_ID)).thenReturn(statusWith(PlayerStatus.Mode.STOP, 21, false, 0));
+        session.handleEvent(new SoloistEvent.PlaybackState(SoloistEvent.Status.PLAYING, null,
+                new SoloistEvent.Position(0L, FIXED_CLOCK.millis(), 1.0), 100, true, true));
+        verify(wsClient).send(SoloistCommand.setVolume(21));
+        when(queries.status(PLAYER_ID)).thenReturn(statusWith(PlayerStatus.Mode.PLAY, 21, false, 1));
+        when(queries.queued(PLAYER_ID, 0)).thenReturn(Optional.of(RemoteEntry.of(SPOTIFY_URL)));
+        when(playback.currentEntry()).thenReturn(Optional.of(RemoteEntry.of(SPOTIFY_URL)));
+        session.handleEvent(new SoloistEvent.VolumeChanged(100));
+        verifyPlayerVolumeSet(100, 0);
+
+        // The knob turns 45 → 28: late confirmations of 39, and of 47 700 ms later, are no changes in the app
+        advance(Duration.ofSeconds(60));
+        for (int volume : new int[]{45, 39, 28}) {
+            currentPlayerSettings = currentPlayerSettings.withAudio(currentPlayerSettings.audio().withVolume(volume));
+            bridge.executed(player, new PlayerCommand.SetVolume(volume, false), Optional.empty());
+            advance(Duration.ofMillis(20));
+        }
+        session.handleEvent(new SoloistEvent.VolumeChanged(39));
+        advance(Duration.ofMillis(700));
+        session.handleEvent(new SoloistEvent.VolumeChanged(47));
+        verifyPlayerVolumeSet(39, 0);
+        verifyPlayerVolumeSet(47, 0);
+
+        // After the hold Soloist is at 47: it gets the player's 28 once more
+        advance(SoloistSession.PLAYER_VOLUME_HOLD);
+        timers.getLast().run();
+        verify(wsClient, times(2)).send(SoloistCommand.setVolume(28));
+
+        // Its echo changes nothing; a change in the app after that is the app's
+        session.handleEvent(new SoloistEvent.VolumeChanged(28));
+        advance(SoloistSession.PLAYER_VOLUME_HOLD);
+        session.handleEvent(new SoloistEvent.VolumeChanged(60));
+        verifyPlayerVolumeSet(60, 1);
+
+        manager.shutdown();
+    }
+
+    /** The player taking the app's volume sends nothing, so it starts no hold: quick clicks in the app all arrive */
+    @Test
+    void quickClicksInTheApp_allArrive() {
+        currentPlayerSettings = currentPlayerSettings.withAudio(currentPlayerSettings.audio().withVolume(30));
+        manager.reconcilePlayer(PLAYER_ID);
+        SoloistSession session = createdSession.get();
+        when(queries.status(PLAYER_ID)).thenReturn(statusWith(PlayerStatus.Mode.STOP, 30, false, 0));
+        session.handleEvent(new SoloistEvent.PlaybackState(SoloistEvent.Status.PLAYING, null,
+                new SoloistEvent.Position(0L, FIXED_CLOCK.millis(), 1.0), 30, true, true));
+        when(queries.status(PLAYER_ID)).thenReturn(statusWith(PlayerStatus.Mode.PLAY, 30, false, 1));
+        when(queries.queued(PLAYER_ID, 0)).thenReturn(Optional.of(RemoteEntry.of(SPOTIFY_URL)));
+        when(playback.currentEntry()).thenReturn(Optional.of(RemoteEntry.of(SPOTIFY_URL)));
+
+        for (int volume : new int[]{35, 40, 45}) {
+            session.handleEvent(new SoloistEvent.VolumeChanged(volume));
+            verifyPlayerVolumeSet(volume, 1);
+            currentPlayerSettings = currentPlayerSettings.withAudio(currentPlayerSettings.audio().withVolume(volume));
+            bridge.executed(player, new PlayerCommand.SetVolume(volume, false), Optional.of(PlayerCommand.Source.PLUGIN));
+            advance(Duration.ofMillis(100));
+        }
+        verify(wsClient, never()).send(SoloistCommand.setVolume(45));
+
+        manager.shutdown();
+    }
+
     @Test
     void volumeIsThePlayersAndTheSpotifyAppControlsIt() {
         currentPlayerSettings = currentPlayerSettings.withAudio(currentPlayerSettings.audio().withVolume(30));
@@ -258,6 +356,7 @@ class SpotifyIntegrationTest {
                 new PlayerCommand.SetVolume(30, false)));
 
         // The app changes the volume: the player takes it (as PLUGIN, so the bridge sends nothing back)
+        advance(SoloistSession.PLAYER_VOLUME_HOLD);
         session.handleEvent(new SoloistEvent.VolumeChanged(62));
         verify(control).execute(PLAYER_ID, new PlayerCommand.Internal(PlayerCommand.Source.PLUGIN,
                 new PlayerCommand.SetVolume(62, false)));
@@ -287,6 +386,7 @@ class SpotifyIntegrationTest {
         verify(wsClient).send(SoloistCommand.setVolume(45));
 
         // Muted: a change in the app to the muted level still is a change (it unmutes, like any volume change)
+        advance(SoloistSession.PLAYER_VOLUME_HOLD);
         session.handleEvent(new SoloistEvent.VolumeChanged(50));
         currentPlayerSettings = currentPlayerSettings.withAudio(currentPlayerSettings.audio().withVolume(-45));
         session.handleEvent(new SoloistEvent.VolumeChanged(45));
@@ -811,6 +911,7 @@ class SpotifyIntegrationTest {
             inv.<Runnable>getArgument(0).run();
             return null;
         }).when(mailbox2).post(any());
+        when(mailbox2.schedule(any(), any())).thenReturn(mock(ScheduledFuture.class));
         when(playerSettingsService.get(PlayerSettings.AREA, player2Id)).thenReturn(settings2);
         when(playerSettingsService.get(PlayerSpotifySettings.AREA, player2Id)).thenReturn(PlayerSpotifySettings.DEFAULTS);
 

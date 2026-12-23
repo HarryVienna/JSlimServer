@@ -114,9 +114,7 @@ public class SpotifyCommandBridge implements CommandListener {
             case PlayerCommand.Play _ -> session.play();
             case PlayerCommand.SetVolume _ -> {
                 // not while another device has Spotify; the volume follows when Spotify starts here again
-                if (session.state().active()) {
-                    session.setVolume(Math.abs(playerSettings.get(PlayerSettings.AREA, player.id()).audio().volume()));
-                }
+                if (session.state().active()) manager.showPlayerVolume(player.id());
             }
             case PlayerCommand.SetShuffle _ -> {
                 if (session.state().active()) {

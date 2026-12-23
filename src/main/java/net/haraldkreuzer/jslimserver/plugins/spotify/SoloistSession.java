@@ -51,6 +51,12 @@ public final class SoloistSession implements AutoCloseable {
      * effect (measured on the Pi).
      */
     static final String PIPEWIRE_PROPS = "{ channelmix.lock-volumes = true }";
+    /**
+     * How long after the player sent Soloist a new volume Soloist's reports count as echoes: Soloist confirms each
+     * {@code set_volume} late and out of order (through Spotify's servers), so a report of an older value would turn
+     * the player back
+     */
+    static final Duration PLAYER_VOLUME_HOLD = Duration.ofSeconds(2);
     private static final long HEALTHY_UPTIME_MS = 60_000L;
     private static final Duration SETUP_API_KEY_TIMEOUT = Duration.ofSeconds(5);
     private static final Duration STOP_TIMEOUT = Duration.ofSeconds(2);
@@ -122,6 +128,8 @@ public final class SoloistSession implements AutoCloseable {
      * volume it was given) end here.
      */
     private final AtomicReference<Integer> soloistVolume = new AtomicReference<>();
+    /** Until when the volume the player sent holds ({@link #holdsPlayerVolume()}) */
+    private volatile Instant playerVolumeHeldUntil = Instant.MIN;
     private final AtomicReference<Boolean> soloistShuffle = new AtomicReference<>();
     private final AtomicReference<SoloistEvent.RepeatMode> soloistRepeat = new AtomicReference<>();
 
@@ -228,8 +236,21 @@ public final class SoloistSession implements AutoCloseable {
         if (Objects.equals(known, clamped)) return true;
         boolean sent = wsClient.send(SoloistCommand.setVolume(clamped));
         // not sent: Soloist's volume is still the one known before, so the same value is tried again next time
-        if (!sent) soloistVolume.compareAndSet(clamped, known);
+        if (sent) {
+            playerVolumeHeldUntil = clock.instant().plus(PLAYER_VOLUME_HOLD);
+        } else {
+            soloistVolume.compareAndSet(clamped, known);
+        }
         return sent;
+    }
+
+    /**
+     * Whether the player sent Soloist a new volume less than {@link #PLAYER_VOLUME_HOLD} ago: Soloist's volume reports
+     * are then echoes, not changes in the Spotify app. Only a volume actually sent starts it; the player taking the
+     * app's volume sends nothing, so quick clicks in the app all arrive.
+     */
+    public boolean holdsPlayerVolume() {
+        return clock.instant().isBefore(playerVolumeHeldUntil);
     }
 
     /** Sends the player's shuffle flag to Soloist unless Soloist already has the same value. */
@@ -285,6 +306,7 @@ public final class SoloistSession implements AutoCloseable {
         LOGGER.debug("{}: disconnected from Soloist WebSocket ({})", playerId, config.deviceName());
         ConnectTrackState prev = state.getAndSet(ConnectTrackState.empty());
         soloistVolume.set(null);
+        playerVolumeHeldUntil = Instant.MIN;
         soloistShuffle.set(null);
         soloistRepeat.set(null);
         if (!closed.get() && prev.active()) {
@@ -308,6 +330,7 @@ public final class SoloistSession implements AutoCloseable {
 
         if (prev.active() && !next.active()) {
             soloistVolume.set(null);
+            playerVolumeHeldUntil = Instant.MIN;
             soloistShuffle.set(null);
             soloistRepeat.set(null);
             callbacks.onDeviceDeactivated(playerId);

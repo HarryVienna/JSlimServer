@@ -60,7 +60,8 @@ class QueueSongSourceTest {
 
     /** The audio of the stream; knows whether it was closed */
     private static final class ClosingInput extends ByteArrayInputStream {
-        boolean closed;
+        volatile boolean closed;
+        private final CountDownLatch closing = new CountDownLatch(1);
 
         ClosingInput() {
             super(new byte[0]);
@@ -69,6 +70,12 @@ class QueueSongSourceTest {
         @Override
         public void close() {
             closed = true;
+            closing.countDown();
+        }
+
+        /** For a close on another thread: the mailbox closes after the task it runs in has gone on */
+        boolean awaitClosed() throws InterruptedException {
+            return closing.await(2, java.util.concurrent.TimeUnit.SECONDS);
         }
     }
 
@@ -170,7 +177,8 @@ class QueueSongSourceTest {
         }, err -> done.countDown());
 
         assertThat(done.await(2, java.util.concurrent.TimeUnit.SECONDS)).isTrue();
-        assertThat(discardedAudio.closed).isTrue();
+        // the mailbox discards it after onReady, which is what counted down: wait for the close itself
+        assertThat(discardedAudio.awaitClosed()).isTrue();
     }
 
     @Test

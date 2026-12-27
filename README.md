@@ -10,6 +10,8 @@ The list of unfinished items is no longer endless. In fact, it now runs full-tim
 
 As for the name... yes, it's "J" for Java + "SlimServer" (the original name of LMS back in the day). Not exactly a creative masterpiece, but I never claimed to be good at naming things.
 
+More details you can find [on my website](https://www.haraldkreuzer.net/en/news/jslimserver-java-implementation-lyrion-music-server)
+
 <img width="1920" height="1200" alt="Screenshot (27)" src="https://github.com/user-attachments/assets/d9bcb159-9509-4dd1-bebc-f3caa699158d" />
 
 
